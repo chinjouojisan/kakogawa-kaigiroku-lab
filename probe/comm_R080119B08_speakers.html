@@ -1,0 +1,1806 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<HTML>
+<HEAD>
+<META http-equiv="Content-Type" content="text/html; charset=Shift_JIS">
+<TITLE>会議録の閲覧と検索</TITLE>
+<script language="javaScript" src="/kakogawa/style2.js?"></script>
+<script language="javascript">
+<!--
+function goList(){
+	if( parent.opener!=null ){
+		parent.opener.top.location.href='/kakogawa/cgi-bin3/ResultFrame.exe?Code=r1y25lqedea9suhnqi';
+		window.top.close();
+	}
+	else{
+		window.top.location.href='/kakogawa/cgi-bin3/ResultFrame.exe?Code=r1y25lqedea9suhnqi';
+	}
+}
+function checkall(){
+  var chen = -1;
+	for (var i=0;i<document.download.elements.length;i++){
+	    var e = document.download.elements[i];
+	    if (e.name == 'downloadPos'){
+	      if( chen<0 ){
+	        e.checked = ! e.checked;
+	        chen = i;
+	      }
+	      else{
+	        e.checked = document.download.elements[chen].checked;
+	      }
+      }
+    }
+}
+function checkalltarget(){
+	for (var i=0;i<document.viewtree.elements.length;i++){
+	    var e = document.viewtree.elements[i];
+	    if (e.name == 'eTarget')
+	      e.checked = document.viewtree.alltarget.checked;
+  }
+}
+var view=0;
+function viewTop(){
+  browserName = navigator.appName;
+  browserVer = parseInt(navigator.appVersion);
+  
+  if( browserName == "Microsoft Internet Explorer" ){
+  	n = navigator.appVersion.indexOf("MSIE",0);
+  	browserVer = parseInt(navigator.appVersion.substring(n+4));	
+  }
+  if( browserVer<5 ){
+		return;
+  }
+  var v;
+  if( view ){
+    v = 'none';
+    view = 0;
+    document.swbutton.src='/kakogawa/image/button34.gif';
+  }
+  else{
+    v = 'block';
+    view = 1;
+    document.swbutton.src='/kakogawa/image/button35.gif';
+  }
+  for (var i=1;i<138;i++){
+	  setVisible(document.getElementById('span'+i),v);
+  }
+}
+function setVisible(obj,v){
+  if(obj){
+    obj.style.display = v;
+  }
+}
+function downloadcheck(){
+  var ret = 0;
+	for (var i=0;i<document.download.elements.length;i++){
+	    var e = document.download.elements[i];
+	    if (e.name == 'downloadPos' && e.checked )
+	      ret = 1;
+  }
+  if( ret ){
+    document.download.submit();
+  }
+  else{
+    alert("ダウンロード対象を選択してください。");
+  }
+}
+//-->
+</script>
+</HEAD>
+<BODY bgColor=#ffffff>
+<table width=100%><tr>
+<td nowrap></td>
+<td nowrap align=right><A href="/kakogawa/cgi-bin3/Search2.exe?Code=r1y25lqedea9suhnqi" target="_top"><IMG src="/kakogawa/image/button02.gif" alt="検索画面へ" border=0></a></td>
+</tr></table>
+<FORM NAME="download" ACTION="/kakogawa/cgi-bin3/GetPerson.exe" METHOD="POST" target="_top">
+<INPUT type="hidden" name="Code" value="r1y25lqedea9suhnqi">
+<INPUT type="hidden" name="fileName" value="R080119B08">
+<A href="javascript:downloadcheck()">
+<IMG src="/kakogawa/image/button06.gif" alt="ダウンロード" border=0></a>
+<A href="javascript:checkall()">
+<IMG src="/kakogawa/image/button22.gif" alt="すべてチェック" border=0></a>
+<br>
+<a href="javascript:viewTop()"><img name="swbutton" src="/kakogawa/image/button34.gif" alt="冒頭表示切替" border=0></a><br>
+<table>
+<tr><td nowrap>
+<IMG src="/kakogawa/image/point.gif" border=0></td>
+<td nowrap colspan=3><A href="/kakogawa/cgi-bin3/r_Speakers.exe?Code=r1y25lqedea9suhnqi&speaker=&keyMode=10&searchMode=1&dMode=4&speakerMode=1&sTarget=8191:0Code=r1y25lqedea9suhnqi&speaker=&keyMode=10&searchMode=1&dMode=4&speakerMode=1&sTarget=8191:0&treedepth=%97%DF%98%61%20%38%94%4E">
+<font class="TEXT5">令和 8年</font></a></td></tr>
+<tr><td></td><td nowrap>
+<IMG src="/kakogawa/image/point2.gif" border=0></td>
+<td nowrap colspan=2><A href="/kakogawa/cgi-bin3/r_Speakers.exe?Code=r1y25lqedea9suhnqi&speaker=&keyMode=10&searchMode=1&dMode=4&speakerMode=1&sTarget=8191:0Code=r1y25lqedea9suhnqi&speaker=&keyMode=10&searchMode=1&dMode=4&speakerMode=1&sTarget=8191:0&treedepth=%97%DF%98%61%20%38%94%4E%20%97%DF%98%61%20%38%94%4E%91%8D%96%B1%8F%ED%94%43%88%CF%88%F5%89%EF%20">
+<font class="TEXT5">総務常任委員会</font></a><tr><td colspan=2></td><td nowrap>
+<IMG src="/kakogawa/image/point2.gif" border=0></td>
+<td nowrap><A href="/kakogawa/cgi-bin3/r_Speakers.exe?r1y25lqedea9suhnqi/R080119B08/0/0//10/1/8191:0/1393/1//0/0/0">
+<font class="TEXT5">（ 1月19日）</font></a><br></td></tr>
+</table>
+<table>
+<tr>
+<td></td>
+<td><input type="checkbox" name="downloadPos" value="54" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/54/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">議事日程<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr>
+<td nowrap><font class="TEXT5">No.1</font></td><td><input type="checkbox" name="downloadPos" value="764" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/764/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">落合誠委員長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span1" style="color:#808080;display:none;">　ただいまから総務常任委員会を開会いたします。それでは、日程</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.2</font></td><td><input type="checkbox" name="downloadPos" value="1360" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/1360/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">落合誠委員長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span2" style="color:#808080;display:none;">　それでは、質問事項の聴取は以上といたします。理事者入替えの</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.3</font></td><td><input type="checkbox" name="downloadPos" value="1579" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/1579/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">落合誠委員長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span3" style="color:#808080;display:none;">
+　　　◎所管事務調査　加古川市と兵庫ヤクルト販売株式会社と</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.4</font></td><td><input type="checkbox" name="downloadPos" value="1850" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/1850/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">植田企画部長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span4" style="color:#808080;display:none;">　加古川市と兵庫ヤクルト販売株式会社で地域活性化に関します包</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.5</font></td><td><input type="checkbox" name="downloadPos" value="2002" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/2002/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">藤原企画広報課副課長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span5" style="color:#808080;display:none;">　（資料により報告）
+
+</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.6</font></td><td><input type="checkbox" name="downloadPos" value="2052" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/2052/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">落合誠委員長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span6" style="color:#808080;display:none;">　理事者からの報告は終わりました。ただいまの報告につきまして</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.7</font></td><td><input type="checkbox" name="downloadPos" value="2164" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/2164/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">橋本和彦委員<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span7" style="color:#808080;display:none;">　教えていただきたいのが、ほかにも飲料水とかいろいろな会社が</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.8</font></td><td><input type="checkbox" name="downloadPos" value="2352" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/2352/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">藤原企画広報課副課長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span8" style="color:#808080;display:none;">　こちらの包括連携協定に関しましては、基本的には事業者様のほ</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.9</font></td><td><input type="checkbox" name="downloadPos" value="2696" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/2696/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">橋本和彦委員<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span9" style="color:#808080;display:none;">　飲料水などは最低限必要なものだから、六甲のおいしい水とかい</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.10</font></td><td><input type="checkbox" name="downloadPos" value="2860" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/2860/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">藤原企画広報課副課長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span10" style="color:#808080;display:none;">　各個別事業を行う中で担当課のほうで必要に応じて働きかけ等は</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.11</font></td><td><input type="checkbox" name="downloadPos" value="3342" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/3342/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">山本賢吾委員<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span11" style="color:#808080;display:none;">　これは包括連携だから大体言っていることは分かりますが、ヤク</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.12</font></td><td><input type="checkbox" name="downloadPos" value="4186" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/4186/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">藤原企画広報課副課長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span12" style="color:#808080;display:none;">　まず、個別の事業に関しましては、各担当課のほうで事業を実施</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.13</font></td><td><input type="checkbox" name="downloadPos" value="5184" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/5184/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">山本賢吾委員<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span13" style="color:#808080;display:none;">　常任委員会の調査事項で自主防災組織について調査しているんで</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.14</font></td><td><input type="checkbox" name="downloadPos" value="5548" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/5548/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">藤原企画広報課副課長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span14" style="color:#808080;display:none;">　防災に関しましても、包括連携協定の項目の６番目としまして、</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.15</font></td><td><input type="checkbox" name="downloadPos" value="6238" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/6238/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">織田正樹委員<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span15" style="color:#808080;display:none;">　２月２日にはこの七つの協力事項に加えて細目が出てきて協定を</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.16</font></td><td><input type="checkbox" name="downloadPos" value="6398" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/6398/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">藤原企画広報課副課長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span16" style="color:#808080;display:none;">　２月２日の協定書に記載する項目に関しましては、基本的には本</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.17</font></td><td><input type="checkbox" name="downloadPos" value="6700" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/6700/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">織田正樹委員<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span17" style="color:#808080;display:none;">　その都度、具体化に向けて情報交換や協議を進めるということで</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.18</font></td><td><input type="checkbox" name="downloadPos" value="6788" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/6788/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">藤原企画広報課副課長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span18" style="color:#808080;display:none;">　これまでも、地域見守り活動に関しまして進めていただいておる</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.19</font></td><td><input type="checkbox" name="downloadPos" value="7382" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/7382/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">谷真康委員<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span19" style="color:#808080;display:none;">　アプリを活用した見守り活動ということですけれど、まだ細かい</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.20</font></td><td><input type="checkbox" name="downloadPos" value="7506" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/7506/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">藤原企画広報課副課長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span20" style="color:#808080;display:none;">　みまもりアプリを活用した見守りボランティアについては、これ</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.21</font></td><td><input type="checkbox" name="downloadPos" value="7808" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/7808/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">谷真康委員<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span21" style="color:#808080;display:none;">　そうしたら、市内に販売される販売員全ての皆さんが見守りボラ</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.22</font></td><td><input type="checkbox" name="downloadPos" value="7944" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/7944/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">藤原企画広報課副課長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span22" style="color:#808080;display:none;">　現在、市内でご活躍いただいているヤクルトレディーさんは80名</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.23</font></td><td><input type="checkbox" name="downloadPos" value="8270" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/8270/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">小林直樹委員<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span23" style="color:#808080;display:none;">　ヤクルトレディーさんが持たれているタブレットに入れるという</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.24</font></td><td><input type="checkbox" name="downloadPos" value="8472" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/8472/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">藤原企画広報課副課長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span24" style="color:#808080;display:none;">　個人のスマホではなくて、会社から支給されているタブレットの</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.25</font></td><td><input type="checkbox" name="downloadPos" value="8632" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/8632/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">小林直樹委員<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span25" style="color:#808080;display:none;">　担当部署が違うのでなかなか答えにくいことはあるかもしれませ</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.26</font></td><td><input type="checkbox" name="downloadPos" value="9138" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/9138/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">藤原企画広報課副課長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span26" style="color:#808080;display:none;">　検知器をつけていただくのか、それともアプリのほうかというと</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.27</font></td><td><input type="checkbox" name="downloadPos" value="9392" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/9392/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">落合誠委員長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span27" style="color:#808080;display:none;">　それでは、この件につきましてのご質問等は、これで終結いたし</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.28</font></td><td><input type="checkbox" name="downloadPos" value="9631" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/9631/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">落合誠委員長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span28" style="color:#808080;display:none;">
+　　　◎所管事務調査　令和７年の火災・救急・救助概要につい</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.29</font></td><td><input type="checkbox" name="downloadPos" value="9802" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/9802/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">田渊消防長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span29" style="color:#808080;display:none;">　令和７年の火災・救急・救助資料を基に説明させていただきます</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.30</font></td><td><input type="checkbox" name="downloadPos" value="9884" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/9884/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">西尾警防課副課長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span30" style="color:#808080;display:none;">　（資料により報告）
+
+</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.31</font></td><td><input type="checkbox" name="downloadPos" value="9930" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/9930/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">落合誠委員長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span31" style="color:#808080;display:none;">　理事者からの報告は終わりました。ただいまの報告につきまして</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.32</font></td><td><input type="checkbox" name="downloadPos" value="10042" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/10042/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">橋本和彦委員<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span32" style="color:#808080;display:none;">　誤報ということで報告があって、減数30件となっているのですけ</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.33</font></td><td><input type="checkbox" name="downloadPos" value="10354" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/10354/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">西尾警防課副課長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span33" style="color:#808080;display:none;">　その他災害の誤報につきまして、多く減ったところは誤作動とい</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.34</font></td><td><input type="checkbox" name="downloadPos" value="10778" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/10778/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">橋本和彦委員<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span34" style="color:#808080;display:none;">　その下に、事後に知り得た災害事故調査というのがプラス２件に</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.35</font></td><td><input type="checkbox" name="downloadPos" value="10924" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/10924/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">西尾警防課副課長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span35" style="color:#808080;display:none;">　こちらの調査に関しまして一つの例としましては、例えば、枕が</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.36</font></td><td><input type="checkbox" name="downloadPos" value="11174" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/11174/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">織田正樹委員<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span36" style="color:#808080;display:none;">　報告いただいたのですけれども、結果として、人員とか資機材が</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.37</font></td><td><input type="checkbox" name="downloadPos" value="11368" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/11368/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">西尾警防課副課長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span37" style="color:#808080;display:none;">　人員や資機材の面ですが、常備消防のほうでは限られた人員や資</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.38</font></td><td><input type="checkbox" name="downloadPos" value="11828" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/11828/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">織田正樹委員<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span38" style="color:#808080;display:none;">　取り組んでいただいているのはいいのですけれども、人員とかい</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.39</font></td><td><input type="checkbox" name="downloadPos" value="12346" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/12346/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">西尾警防課副課長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span39" style="color:#808080;display:none;">　人員や資機材の件に関しましては、委員のおっしゃるとおり、こ</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.40</font></td><td><input type="checkbox" name="downloadPos" value="12514" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/12514/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">大野恭平委員<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span40" style="color:#808080;display:none;">　12月の議会でも質問させていただいた件なのですけれど、救急出</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.41</font></td><td><input type="checkbox" name="downloadPos" value="12766" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/12766/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">木下救急課副課長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span41" style="color:#808080;display:none;">　昨年の７月11日から県下全域で♯７１１９の運用が開始されまし</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.42</font></td><td><input type="checkbox" name="downloadPos" value="13471" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/13471/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">大野恭平委員<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span42" style="color:#808080;display:none;">　今のご答弁やったらちょっと微妙というか、♯７１１９の効果を</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.43</font></td><td><input type="checkbox" name="downloadPos" value="13963" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/13963/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">木下救急課副課長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span43" style="color:#808080;display:none;">　広報につきましては、これまでも消防本部内でＳＮＳへの投稿で</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.44</font></td><td><input type="checkbox" name="downloadPos" value="14359" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/14359/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">大野恭平委員<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span44" style="color:#808080;display:none;">　ぜひお願いしたいと思います。また、消防本部はインスタグラム</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.45</font></td><td><input type="checkbox" name="downloadPos" value="14527" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/14527/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">木下救急課副課長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span45" style="color:#808080;display:none;">　そのとおりです。積極的に行っていきたいと思っています。
+
+</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.46</font></td><td><input type="checkbox" name="downloadPos" value="14609" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/14609/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">山本賢吾委員<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span46" style="color:#808080;display:none;">　ＰＲの関係で確認ですけど、救急車の後ろに、迷ったときは♯７</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.47</font></td><td><input type="checkbox" name="downloadPos" value="14717" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/14717/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">木下救急課副課長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span47" style="color:#808080;display:none;">　現在のところ本市では行っていないんですけども、県内の他市消</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.48</font></td><td><input type="checkbox" name="downloadPos" value="14899" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/14899/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">山本賢吾委員<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span48" style="color:#808080;display:none;">　たしかポートアイランドで見た記憶があるので、本市もしている</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.49</font></td><td><input type="checkbox" name="downloadPos" value="15053" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/15053/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">小林直樹委員<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span49" style="color:#808080;display:none;">　♯７１１９であるとかマイナ保険証について以前に報告をもらっ</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.50</font></td><td><input type="checkbox" name="downloadPos" value="15311" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/15311/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">木下救急課副課長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span50" style="color:#808080;display:none;">　そちらにつきましても検討していきたいと思います。
+
+</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.51</font></td><td><input type="checkbox" name="downloadPos" value="15387" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/15387/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">小林直樹委員<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span51" style="color:#808080;display:none;">　できる範囲でよろしくお願いします。あと、るる報告いただいて</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.52</font></td><td><input type="checkbox" name="downloadPos" value="15761" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/15761/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">西尾警防課副課長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span52" style="color:#808080;display:none;">　令和７年にありました林野火災の５件につきましては、全て合わ</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.53</font></td><td><input type="checkbox" name="downloadPos" value="15883" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/15883/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">小林直樹委員<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span53" style="color:#808080;display:none;">　過去には大規模林野火災で高御位山の西側が消失したり、最近で</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.54</font></td><td><input type="checkbox" name="downloadPos" value="16361" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/16361/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">西尾警防課副課長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span54" style="color:#808080;display:none;">　林野火災に関する対策につきまして、令和７年の年初めに大船渡</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.55</font></td><td><input type="checkbox" name="downloadPos" value="16963" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/16963/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">小林直樹委員<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span55" style="color:#808080;display:none;">　林野火災が起こると建物もそうですけれど、財産とか被害が本当</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.56</font></td><td><input type="checkbox" name="downloadPos" value="17249" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/17249/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">弘川予防課副課長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span56" style="color:#808080;display:none;">　加古川市火災予防条例中に、火災と紛らわしい煙または火炎を発</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.57</font></td><td><input type="checkbox" name="downloadPos" value="17481" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/17481/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">井上恭子委員<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span57" style="color:#808080;display:none;">　参考資料の119番通報受信件数のところにあるいたずらなのです</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.58</font></td><td><input type="checkbox" name="downloadPos" value="17672" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/17672/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">南海指令課２部副課長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span58" style="color:#808080;display:none;">　いたずらの減少、間違いの増加の理由ですけれども、近年はスマ</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.59</font></td><td><input type="checkbox" name="downloadPos" value="18254" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/18254/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">井上恭子委員<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span59" style="color:#808080;display:none;">　そうしたら、令和５年が586件で、令和６年が370件、ここから33</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.60</font></td><td><input type="checkbox" name="downloadPos" value="18492" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/18492/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">小松指令課指令システム整備担当課長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span60" style="color:#808080;display:none;">　いたずらの判断基準というところでございます。これは通信指令</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.61</font></td><td><input type="checkbox" name="downloadPos" value="18906" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/18906/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">谷真康委員<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span61" style="color:#808080;display:none;">　携帯電話の衝撃感知でいたずら・間違いということを言われたの</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.62</font></td><td><input type="checkbox" name="downloadPos" value="19104" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/19104/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">南海指令課２部副課長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span62" style="color:#808080;display:none;">　衝撃感知の件数なのですけれども、令和６年に関しては34件、令</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.63</font></td><td><input type="checkbox" name="downloadPos" value="19260" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/19260/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">谷真康委員<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span63" style="color:#808080;display:none;">　もう少し詳細に、本当に呼ばないといけない緊急事態の場合と先</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.64</font></td><td><input type="checkbox" name="downloadPos" value="19410" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/19410/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">小松指令課指令システム整備担当課長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span64" style="color:#808080;display:none;">　先ほど紹介しました件数につきましては、実際に衝撃感知の機能</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.65</font></td><td><input type="checkbox" name="downloadPos" value="19762" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/19762/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">落合誠委員長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span65" style="color:#808080;display:none;">　この件についてのご質問等はこれで終結いたします。理事者入替</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.66</font></td><td><input type="checkbox" name="downloadPos" value="19985" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/19985/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">落合誠委員長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span66" style="color:#808080;display:none;">
+　　　◎所管事務調査　専決処分の報告のこと（損害賠償の額を</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.67</font></td><td><input type="checkbox" name="downloadPos" value="20212" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/20212/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">中嶋税務部長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span67" style="color:#808080;display:none;">　損害賠償の額を定めること及び和解のことに係る専決処分を行い</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.68</font></td><td><input type="checkbox" name="downloadPos" value="20354" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/20354/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">神吉資産税課長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span68" style="color:#808080;display:none;">　（資料により報告）
+
+</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.69</font></td><td><input type="checkbox" name="downloadPos" value="20398" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/20398/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">落合誠委員長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span69" style="color:#808080;display:none;">　理事者からの報告は終わりました。ただいまの報告につきまして</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.70</font></td><td><input type="checkbox" name="downloadPos" value="20510" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/20510/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">橋本和彦委員<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span70" style="color:#808080;display:none;">　誰も壊そうとか当てようとするわけではないのだけれど、注意が</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.71</font></td><td><input type="checkbox" name="downloadPos" value="20826" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/20826/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">岡田資産税課副課長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span71" style="color:#808080;display:none;">　調査につきましては２名１班体制になっており、訪問するときは</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.72</font></td><td><input type="checkbox" name="downloadPos" value="20944" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/20944/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">橋本和彦委員<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span72" style="color:#808080;display:none;">　ということは、助手席に乗っているわけだから見やすいと思うの</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.73</font></td><td><input type="checkbox" name="downloadPos" value="21074" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/21074/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">岡田資産税課副課長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span73" style="color:#808080;display:none;">　本来であれば、２名おりますので発進時に周囲の確認等を行うべ</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.74</font></td><td><input type="checkbox" name="downloadPos" value="21324" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/21324/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">橋本和彦委員<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span74" style="color:#808080;display:none;">　職員に対して、萎縮するのではなしに、少しゆとりを持った業務</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.75</font></td><td><input type="checkbox" name="downloadPos" value="21574" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/21574/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">岡田資産税課副課長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span75" style="color:#808080;display:none;">　時間的には余裕はあると思うのですけれども、例えば、１日に１</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.76</font></td><td><input type="checkbox" name="downloadPos" value="21884" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/21884/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">山本賢吾委員<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span76" style="color:#808080;display:none;">　これは相手方がここに入れてと言われたんですか。それとも勝手</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.77</font></td><td><input type="checkbox" name="downloadPos" value="21984" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/21984/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">岡田資産税課副課長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span77" style="color:#808080;display:none;">　調査につきましては、公共施設等があればそちらに止めることを</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.78</font></td><td><input type="checkbox" name="downloadPos" value="22274" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/22274/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">山本賢吾委員<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span78" style="color:#808080;display:none;">　向こうがここに入れてと言われたわけですね。ここにマンホール</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.79</font></td><td><input type="checkbox" name="downloadPos" value="22704" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/22704/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">岡田資産税課副課長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span79" style="color:#808080;display:none;">　直すものにつきましては保険会社を通じてになりますので、その</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.80</font></td><td><input type="checkbox" name="downloadPos" value="22983" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/22983/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">山本賢吾委員<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span80" style="color:#808080;display:none;">　例えば、止めていいと言われたときには何かあっても賠償しませ</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.81</font></td><td><input type="checkbox" name="downloadPos" value="23309" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/23309/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">小林直樹委員<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span81" style="color:#808080;display:none;">　確認ですが、よくバキュームカーがプラスチックの蓋を踏んで壊</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.82</font></td><td><input type="checkbox" name="downloadPos" value="23583" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/23583/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">岡田資産税課副課長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span82" style="color:#808080;display:none;">　今回の汚水ますにつきましては、地面から少し出っ張っているよ</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.83</font></td><td><input type="checkbox" name="downloadPos" value="23727" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/23727/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">小林直樹委員<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span83" style="color:#808080;display:none;">　汚水ますが破損するぐらいだから、車両は傷やタイヤ破損はなか</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.84</font></td><td><input type="checkbox" name="downloadPos" value="23831" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/23831/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">岡田資産税課副課長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span84" style="color:#808080;display:none;">　公用車につきましてはタイヤをこすっているのですが、そこまで</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.85</font></td><td><input type="checkbox" name="downloadPos" value="23961" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/23961/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">小林直樹委員<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span85" style="color:#808080;display:none;">　先ほど橋本委員も聞かれていましたが、このあたりの対策という</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.86</font></td><td><input type="checkbox" name="downloadPos" value="24137" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/24137/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">岡田資産税課副課長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span86" style="color:#808080;display:none;">　そういうのが追って通知があった場合、関係しそうなところにつ</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.87</font></td><td><input type="checkbox" name="downloadPos" value="24297" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/24297/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">山本賢吾委員<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span87" style="color:#808080;display:none;">　監査事務局が監査において見受けられた事例を出しているので、</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.88</font></td><td><input type="checkbox" name="downloadPos" value="24491" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/24491/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">落合誠委員長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span88" style="color:#808080;display:none;">　それでは、この件についてのご質問等はこれで終結いたします。</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.89</font></td><td><input type="checkbox" name="downloadPos" value="24725" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/24725/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">落合誠委員長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span89" style="color:#808080;display:none;">　再開いたします。
+
+</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.90</font></td><td><input type="checkbox" name="downloadPos" value="24765" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/24765/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">田渊消防長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span90" style="color:#808080;display:none;">　先ほど消防本部から説明させていただきました統計報告の中で一</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.91</font></td><td><input type="checkbox" name="downloadPos" value="24927" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/24927/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">小松指令課指令システム整備担当課長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span91" style="color:#808080;display:none;">　先ほどの統計報告の中で谷委員からの質問にあったスマートフォ</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.92</font></td><td><input type="checkbox" name="downloadPos" value="25480" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/25480/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">落合誠委員長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span92" style="color:#808080;display:none;">
+　　　◎所管事務調査　自主防災組織について
+
+　所管事務調査</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.93</font></td><td><input type="checkbox" name="downloadPos" value="27059" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/27059/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">小林直樹委員<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span93" style="color:#808080;display:none;">　まず、職員の負担軽減ということで、出前講座が土日や夜にもあ</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.94</font></td><td><input type="checkbox" name="downloadPos" value="27405" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/27405/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">永吉防災対策課副課長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span94" style="color:#808080;display:none;">　兵庫県に確認しましたところ、県及び東播磨県民局においては総</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.95</font></td><td><input type="checkbox" name="downloadPos" value="28033" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/28033/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">小林直樹委員<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span95" style="color:#808080;display:none;">　負担が増えてくる中で県の事業を紹介しているということですが</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.96</font></td><td><input type="checkbox" name="downloadPos" value="28179" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/28179/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">永吉防災対策課副課長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span96" style="color:#808080;display:none;">　ひょうご防災特別推進員の派遣につきましては、ひょうご安全の</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.97</font></td><td><input type="checkbox" name="downloadPos" value="28833" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/28833/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">小林直樹委員<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span97" style="color:#808080;display:none;">　ということは、出前講座に出向く負担というのは、なかなか今の</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.98</font></td><td><input type="checkbox" name="downloadPos" value="29053" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/29053/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">永吉防災対策課副課長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span98" style="color:#808080;display:none;">　ご提案のあったような防災士会であるとか兵庫県や県民局といっ</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.99</font></td><td><input type="checkbox" name="downloadPos" value="29235" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/29235/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">山本賢吾委員<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span99" style="color:#808080;display:none;">　出前講座はたしか年間で100回というふうに聞いたんですけれど</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.100</font></td><td><input type="checkbox" name="downloadPos" value="30392" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/30392/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">永吉防災対策課副課長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span100" style="color:#808080;display:none;">　まず、どのような団体にというところでございますが、自主防災</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.101</font></td><td><input type="checkbox" name="downloadPos" value="31404" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/31404/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">山本賢吾委員<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span101" style="color:#808080;display:none;">　もう一点だけ確認しますけれども、申込みがあった団体に対して</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.102</font></td><td><input type="checkbox" name="downloadPos" value="31680" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/31680/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">永吉防災対策課副課長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span102" style="color:#808080;display:none;">　おっしゃるとおりでございまして、リスクを把握していただくと</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.103</font></td><td><input type="checkbox" name="downloadPos" value="31966" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/31966/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">山本賢吾委員<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span103" style="color:#808080;display:none;">　言い方はきついですけれども、市はこれしかできませんよという</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.104</font></td><td><input type="checkbox" name="downloadPos" value="32084" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/32084/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">永吉防災対策課副課長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span104" style="color:#808080;display:none;">　最近の出前講座におきましては、公助の限界であったり、備蓄品</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.105</font></td><td><input type="checkbox" name="downloadPos" value="32254" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/32254/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">大野恭平委員<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span105" style="color:#808080;display:none;">　先日、寺家町の防災研修のときにちょっと気になったのが、自主</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.106</font></td><td><input type="checkbox" name="downloadPos" value="32696" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/32696/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">永吉防災対策課副課長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span106" style="color:#808080;display:none;">　まず、市におきまして自主防災組織の訓練を全て把握しているわ</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.107</font></td><td><input type="checkbox" name="downloadPos" value="33600" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/33600/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">大野恭平委員<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span107" style="color:#808080;display:none;">　消防団員に対して強く出席を求めるというのはなかなか難しいで</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.108</font></td><td><input type="checkbox" name="downloadPos" value="33788" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/33788/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">中谷消防本部総務課消防団担当課長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span108" style="color:#808080;display:none;">　地域の消防団と自主防災組織の協力関係ですが、年間を通じまし</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.109</font></td><td><input type="checkbox" name="downloadPos" value="34407" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/34407/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">橋本和彦委員<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span109" style="color:#808080;display:none;">　教えていただきたいのですが、町内会の消防団の方々が要支援者</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.110</font></td><td><input type="checkbox" name="downloadPos" value="34621" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/34621/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">永吉防災対策課副課長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span110" style="color:#808080;display:none;">　町内会や自主防災組織についての補償の面についてお答えいたし</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.111</font></td><td><input type="checkbox" name="downloadPos" value="34839" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/34839/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">橋本和彦委員<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span111" style="color:#808080;display:none;">　手助けをして事故とかに遭ったときに自分の責任になるからそう</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.112</font></td><td><input type="checkbox" name="downloadPos" value="35153" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/35153/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">永吉防災対策課副課長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span112" style="color:#808080;display:none;">　本市においてはそういった制度や仕組みはございません。先進の</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.113</font></td><td><input type="checkbox" name="downloadPos" value="35387" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/35387/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">山本賢吾委員<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span113" style="color:#808080;display:none;">　消防団の活動の中に、訓練のことだったかどうか分からないけれ</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.114</font></td><td><input type="checkbox" name="downloadPos" value="35547" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/35547/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">中谷消防本部総務課消防団担当課長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span114" style="color:#808080;display:none;">　自主防災組織と消防団員の訓練に関しましては、初期消火訓練で</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.115</font></td><td><input type="checkbox" name="downloadPos" value="35815" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/35815/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">山本賢吾委員<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span115" style="color:#808080;display:none;">　消防団の人が消防団の職務をされる分については、例えば第三者</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.116</font></td><td><input type="checkbox" name="downloadPos" value="36017" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/36017/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">中谷消防本部総務課消防団担当課長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span116" style="color:#808080;display:none;">　そのとおりです。補償の対象になるということです。
+
+</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.117</font></td><td><input type="checkbox" name="downloadPos" value="36109" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/36109/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">井上恭子委員<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span117" style="color:#808080;display:none;">　自主防災組織と言ったら、災害が起こる前の防災に関する組織と</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.118</font></td><td><input type="checkbox" name="downloadPos" value="37361" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/37361/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">永吉防災対策課副課長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span118" style="color:#808080;display:none;">　自主防災組織のそれぞれの組織体制につきましては、法にも、自</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.119</font></td><td><input type="checkbox" name="downloadPos" value="38097" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/38097/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">落合誠委員長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span119" style="color:#808080;display:none;">　ほかにご質問はないようですので、内容の確認は以上とします。</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.120</font></td><td><input type="checkbox" name="downloadPos" value="38331" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/38331/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">落合誠委員長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span120" style="color:#808080;display:none;">　再開いたします。委員会としての意見をまとめたいと思いますの</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.121</font></td><td><input type="checkbox" name="downloadPos" value="38631" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/38631/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">橋本和彦委員<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span121" style="color:#808080;display:none;">　若者を対象にこういう世代継承をしていきたい、だから担い手不</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.122</font></td><td><input type="checkbox" name="downloadPos" value="39177" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/39177/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">落合誠委員長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span122" style="color:#808080;display:none;">　若者を巻き込んでいかないといけないのだけれども、保険面とか</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.123</font></td><td><input type="checkbox" name="downloadPos" value="39357" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/39357/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">岩本泰典委員<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span123" style="color:#808080;display:none;">　確認ですが、調査事項の最終は要望書に近い感覚ですか。
+
+</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.124</font></td><td><input type="checkbox" name="downloadPos" value="39433" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/39433/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">落合誠委員長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span124" style="color:#808080;display:none;">　要望書というよりも、自主防災組織について、今後の改善という</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.125</font></td><td><input type="checkbox" name="downloadPos" value="40117" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/40117/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">岩本泰典委員<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span125" style="color:#808080;display:none;">　今日の話を聞くと、出前講座を委託するというのが割と困難であ</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.126</font></td><td><input type="checkbox" name="downloadPos" value="40897" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/40897/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">山本賢吾委員<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span126" style="color:#808080;display:none;">　自主防災組織をつくることを努めるように国のほうから来ている</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.127</font></td><td><input type="checkbox" name="downloadPos" value="41969" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/41969/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">大野恭平委員<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span127" style="color:#808080;display:none;">　公助でできることが限られているので、自助・共助をしっかりや</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.128</font></td><td><input type="checkbox" name="downloadPos" value="42213" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/42213/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">井上恭子委員<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span128" style="color:#808080;display:none;">　最初に思っていたものとはちょっと感覚的には変わってきたとい</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.129</font></td><td><input type="checkbox" name="downloadPos" value="42947" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/42947/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">谷真康委員<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span129" style="color:#808080;display:none;">　人材発掘というか、多分、市内にやる気のある人は探したら結構</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.130</font></td><td><input type="checkbox" name="downloadPos" value="43915" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/43915/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">小林直樹委員<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span130" style="color:#808080;display:none;">　井上委員がおっしゃったように、スタートからちょっと変わって</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.131</font></td><td><input type="checkbox" name="downloadPos" value="44623" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/44623/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">織田正樹委員<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span131" style="color:#808080;display:none;">　まず、自主防災組織とは何ぞやというので、市のほうも補助対象</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.132</font></td><td><input type="checkbox" name="downloadPos" value="45833" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/45833/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">山﨑兼次委員<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span132" style="color:#808080;display:none;">　もう皆さんが言われているとおりだと思いますが、確かに、視察</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.133</font></td><td><input type="checkbox" name="downloadPos" value="46919" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/46919/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">落合誠委員長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span133" style="color:#808080;display:none;">　ありがとうございます。そもそもの自主防災組織の在り方という</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.134</font></td><td><input type="checkbox" name="downloadPos" value="49303" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/49303/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">落合誠委員長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span134" style="color:#808080;display:none;">　ご異議なしでございますので、そのように進めさせていただいて</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.135</font></td><td><input type="checkbox" name="downloadPos" value="49875" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/49875/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">落合誠委員長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span135" style="color:#808080;display:none;">　再開します。後ほど確認させていただきますが、２月は急を要す</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.136</font></td><td><input type="checkbox" name="downloadPos" value="50347" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/50347/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">落合誠委員長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span136" style="color:#808080;display:none;">　ご異議なしでございます。それでは、そのように決定させていた</div>
+</td></tr>
+<tr>
+<td nowrap><font class="TEXT5">No.137</font></td><td><input type="checkbox" name="downloadPos" value="50687" ></td>
+<td nowrap>
+</td>
+<td nowrap>
+<A HREF="/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/50687/0//10/1/1393//0/0/0" TARGET="TEXTW"><font class="TEXT5">落合誠委員長<font></A>
+</td>
+<td></td>
+<td width=100%>&nbsp;</td>
+</tr>
+<tr><td colspan=3></td><td nowrap colspan=3><div id="span137" style="color:#808080;display:none;">　ご異議なしでございます。それでは、そのようにさせていただき</div>
+</td></tr>
+</TABLE>
+<A href="javascript:downloadcheck()">
+<IMG src="/kakogawa/image/button06.gif" alt="ダウンロード" border=0></a><br><br>
+</FORM>
+<script language="javascript">
+<!--
+parent.TEXTW.location.href='/kakogawa/cgi-bin3/r_TextFrame.exe?r1y25lqedea9suhnqi/R080119B08/0/0//10/1/1393//0/0/0';
+//-->
+</script>
+<A HREF="/kakogawa/sapphire.html" target="_top"><IMG src="/kakogawa/image/button21.gif" alt="ホームへ戻る" border=0></a><br>
+<A HREF="javascript:history.back()" target="_top"><IMG src="/kakogawa/image/button31.gif" alt="前へ戻る" border=0></a><br>
+</BODY>
+</HTML>

@@ -1,0 +1,5 @@
+<form name="viewtree" action="/kakogawa/cgi-bin3/See.exe" method="POST">
+<input type="hidden" name="Code" value="r1y25lqedea9suhnqi">
+<input type="hidden" name="treedepth" value="令和 8年">
+<input type="hidden" name="page">
+<input type="hidden" name="fileName">
