@@ -1,0 +1,99 @@
+name: backfill
+# 1つの期(約4年)の会議録を、取得 → 解析 → パック生成 → 全期の入口 → チェック まで、1回の操作で行う。
+# 取得は、未取得の会議日がなくなるまで自動で繰り返す(1回120日ずつ。進みが止まったら失敗にして止まる)。
+# 前任期の初期値が入っています。そのまま Run workflow を押してください(所要は2〜3時間)。
+# 別の期を取るときは、入力を書き換えます(例: その前の期)。
+on:
+  workflow_dispatch:
+    inputs:
+      date_from:
+        description: "期の始まり"
+        default: "2022-07-25"
+      date_to:
+        description: "期の終わり(次の期の始まりの前日)"
+        default: "2026-07-24"
+      term_label:
+        description: "パックの見出しに入れる期の名前"
+        default: "前任期(令和4年7月〜令和8年7月)"
+      pack_dir:
+        description: "出力フォルダ名(期の開始年月)。packs/ の下に作られます"
+        default: "2022-07"
+permissions:
+  contents: write
+concurrency:
+  group: kakogawa-data
+  cancel-in-progress: false
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: fetch until done
+        env:
+          DATE_FROM: ${{ inputs.date_from }}
+          DATE_TO: ${{ inputs.date_to }}
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          for i in 1 2 3 4 5 6 7 8; do
+            echo "=== 取得 $i 回目 ==="
+            set +e
+            python kakogawa_fetch.py --from "$DATE_FROM" --to "$DATE_TO" --max-days 120 --remaining-exit 10
+            rc=$?
+            set -e
+            git add raw
+            git commit -m "backfill: fetch minutes ($i)" || echo "no changes"
+            git pull --rebase --autostash || true
+            git push || true
+            if [ "$rc" -eq 0 ]; then echo "取得が完了しました"; exit 0; fi
+            if [ "$rc" -ne 10 ]; then echo "取得が止まりました(終了コード $rc)。ログを確認してください"; exit "$rc"; fi
+          done
+          echo "8回繰り返しても終わりませんでした。もう一度実行すると続きから進みます"
+          exit 1
+      - name: parse and build
+        env:
+          DATE_FROM: ${{ inputs.date_from }}
+          DATE_TO: ${{ inputs.date_to }}
+          TERM_LABEL: ${{ inputs.term_label }}
+          PACK_DIR: ${{ inputs.pack_dir }}
+        run: |
+          python kakogawa_parse.py --from "$DATE_FROM" --to "$DATE_TO" --out "data/packs/$PACK_DIR" --registry data/members_registry.json
+          rm -rf "packs/$PACK_DIR"
+          python build_pack.py --data "data/packs/$PACK_DIR" --out "packs/$PACK_DIR" --term-label "$TERM_LABEL" --date-from "$DATE_FROM" --date-to "$DATE_TO" --base "https://raw.githubusercontent.com/${{ github.repository }}/main/packs/$PACK_DIR"
+          python build_all.py --repo "${{ github.repository }}"
+      - name: validate
+        id: val
+        continue-on-error: true
+        env:
+          PACK_DIR: ${{ inputs.pack_dir }}
+        run: python validate.py --pack-dir "packs/$PACK_DIR" --data-dir "data/packs/$PACK_DIR" --report "reports/backfill_$PACK_DIR.md"
+      - name: show report
+        if: always()
+        env:
+          PACK_DIR: ${{ inputs.pack_dir }}
+        run: cat "reports/backfill_$PACK_DIR.md" >> "$GITHUB_STEP_SUMMARY" || true
+      - name: commit report
+        if: always()
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add reports
+          git commit -m "backfill: report" || echo "no changes"
+          git pull --rebase --autostash || true
+          git push || true
+      - name: publish (only when validation passed)
+        if: steps.val.outcome == 'success'
+        run: |
+          git add data packs all
+          git commit -m "backfill: pack and all-terms entry" || echo "no changes"
+          git pull --rebase --autostash || true
+          git push
+      - name: fail when validation failed
+        if: steps.val.outcome != 'success'
+        run: |
+          echo "検証に失敗したため公開していません。reports/backfill_*.md を確認してください(取得した原本は保存済みです)。"
+          exit 1
