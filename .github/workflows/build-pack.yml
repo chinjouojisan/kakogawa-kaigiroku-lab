@@ -1,0 +1,50 @@
+name: build-pack
+on:
+  workflow_dispatch:
+    inputs:
+      date_from:
+        description: "対象期間の始まり(例 2026-09-01)"
+        default: "2026-09-01"
+      date_to:
+        description: "対象期間の終わり(例 2099-12-31)"
+        default: "2099-12-31"
+      term_label:
+        description: "パックの見出しに入れる期の名前"
+        default: "令和8年9月〜(現任期)"
+      pack_dir:
+        description: "出力フォルダ名(現任期は pack)"
+        default: "pack"
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: parse minutes
+        env:
+          DATE_FROM: ${{ inputs.date_from }}
+          DATE_TO: ${{ inputs.date_to }}
+          PACK_DIR: ${{ inputs.pack_dir }}
+        run: |
+          python kakogawa_parse.py --from "$DATE_FROM" --to "$DATE_TO" --out "data/$PACK_DIR" --registry data/members_registry.json
+      - name: build pack
+        env:
+          TERM_LABEL: ${{ inputs.term_label }}
+          PACK_DIR: ${{ inputs.pack_dir }}
+        run: |
+          rm -rf "$PACK_DIR"
+          python build_pack.py --data "data/$PACK_DIR" --out "$PACK_DIR" --term-label "$TERM_LABEL" --base "https://raw.githubusercontent.com/${{ github.repository }}/main/$PACK_DIR"
+      - name: commit results
+        env:
+          PACK_DIR: ${{ inputs.pack_dir }}
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add data "$PACK_DIR"
+          git commit -m "build pack ($PACK_DIR)" || echo "no changes"
+          git pull --rebase || true
+          git push
