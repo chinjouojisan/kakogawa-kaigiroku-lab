@@ -26,6 +26,8 @@ ap = argparse.ArgumentParser()
 ap.add_argument("--from", dest="date_from", default="2026-07-25")
 ap.add_argument("--to", dest="date_to", default="2099-12-31")
 ap.add_argument("--max-days", type=int, default=50)
+ap.add_argument("--remaining-exit", type=int, default=0,
+                help="未取得の会議日が残ったまま終わるときの終了コード(既定0)。backfill.yml が、続きを繰り返すために10を指定する")
 args = ap.parse_args()
 D_FROM = datetime.date.fromisoformat(args.date_from)
 D_TO = datetime.date.fromisoformat(args.date_to)
@@ -75,7 +77,7 @@ def request(url, data=None, referer=INDEX):
     global REQUESTS, ERRORS_IN_ROW
     if REQUESTS >= MAX_REQUESTS:
         log("取得件数の上限に達したため、ここで終了します")
-        finish(0)
+        finish(args.remaining_exit)
     if not rp.can_fetch(UA, url):
         log("robots.txt で禁止されているため停止: " + url)
         finish(1)
@@ -275,4 +277,7 @@ for r in todo:
 remaining = len([r for r in total if not (MIN / (r["fileName"] + ".txt")).exists()])
 log("今回の取得 %d日 / 取得回数 %d / 未取得 %d日(残りがあれば、もう一度実行すると続きから進みます)" % (done, REQUESTS, remaining))
 log("完了")
+if remaining > 0 and args.remaining_exit:
+    # 進みがあれば「続きあり」、1日も進まなかったら止まっているので失敗にする(無限に繰り返さない)
+    finish(args.remaining_exit if done > 0 else 1)
 finish(0)
