@@ -23,7 +23,7 @@ UA = "kakogawa-giin-map-research/1.0 (civic data research, low rate)"
 WAIT = 5
 
 ap = argparse.ArgumentParser()
-ap.add_argument("--from", dest="date_from", default="2026-09-01")
+ap.add_argument("--from", dest="date_from", default="2026-07-25")
 ap.add_argument("--to", dest="date_to", default="2099-12-31")
 ap.add_argument("--max-days", type=int, default=50)
 args = ap.parse_args()

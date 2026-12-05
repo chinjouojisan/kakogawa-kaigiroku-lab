@@ -4,7 +4,7 @@
 出力: --out 以下に README_FOR_AI.md, index.md, all_questions.md, keyword_index.md, committee_index.md,
       members/Kxxx.md, q/<質問ID>.md, committee/<fileName>.md, term/<先頭1文字>.md
 質問・委員会の本文は会議録から機械的に切り出す(要約・評価はしない)。
-使い方: python build_pack.py --out pack --term-label "令和8年9月〜(現任期)"
+使い方: python build_pack.py --out pack --term-label "令和8年7月〜(現任期)"
 """
 import argparse
 import collections
@@ -27,7 +27,7 @@ ap.add_argument("--out", default="pack")
 ap.add_argument("--city", default="加古川市")
 ap.add_argument("--date-from", default="")
 ap.add_argument("--date-to", default="")
-ap.add_argument("--term-label", default="令和8年9月〜(現任期)")
+ap.add_argument("--term-label", default="令和8年7月〜(現任期)")
 ap.add_argument("--base", default="https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/pack")
 a = ap.parse_args()
 

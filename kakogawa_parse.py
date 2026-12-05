@@ -372,7 +372,7 @@ def main():
     ap.add_argument("--minutes", default="raw/minutes")
     ap.add_argument("--out", default="data")
     ap.add_argument("--registry", default="data/members_registry.json")
-    ap.add_argument("--from", dest="date_from", default="2026-09-01")
+    ap.add_argument("--from", dest="date_from", default="2026-07-25")
     ap.add_argument("--to", dest="date_to", default="2099-12-31")
     a = ap.parse_args()
     d_from = datetime.date.fromisoformat(a.date_from)
