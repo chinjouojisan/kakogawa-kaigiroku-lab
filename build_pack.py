@@ -25,6 +25,8 @@ ap.add_argument("--minutes", default="raw/minutes")
 ap.add_argument("--data", default="data")
 ap.add_argument("--out", default="pack")
 ap.add_argument("--city", default="加古川市")
+ap.add_argument("--date-from", default="")
+ap.add_argument("--date-to", default="")
 ap.add_argument("--term-label", default="令和8年9月〜(現任期)")
 ap.add_argument("--base", default="https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/pack")
 a = ap.parse_args()
@@ -34,10 +36,11 @@ D = pathlib.Path(a.data)
 M = json.loads((D / "members.json").read_text(encoding="utf-8"))
 Q = json.loads((D / "questions.json").read_text(encoding="utf-8"))
 C = json.loads((D / "committees.json").read_text(encoding="utf-8"))
+P = json.loads((D / "plenary_days.json").read_text(encoding="utf-8")) if (D / "plenary_days.json").exists() else []
 mem = {m["id"]: m for m in M}
 mname = lambda mid: mem[mid]["name"] if mid in mem else mid  # noqa: E731
 out = pathlib.Path(a.out)
-for d in ("q", "members", "committee", "term"):
+for d in ("q", "members", "committee", "plenary", "term"):
     (out / d).mkdir(parents=True, exist_ok=True)
 
 # ---- 質問の本文を切り出す(元の行をそのまま) ----
@@ -108,6 +111,29 @@ source: 会議録検索システム {a.city}議会 / 会議録ファイル名 {q
 
 """
     (out / "q" / (q["id"] + ".md")).write_text(meta + body + "\n", encoding="utf-8")
+
+# ---- plenary/<fileName>.md と plenary_index.md(本会議の全日の全文) ----
+nq_by_day = collections.Counter(q["minutes_file"] for q in Q)
+PL = ["# 本会議の会議日の一覧(日付順。議案の審議・質疑・討論・採決を含め、その日の会議録の全文があります)\n",
+      "各行のファイルが、その日の会議録の全文です(plenary/<ファイル名>.md)。議事日程は、会議録の冒頭の「議事日程」から機械的に抜いたもので、長い議案名は折り返しをつないであります。一般質問・代表質問は、質問ごとにも q/<質問ID>.md として切り出してあります。\n"]
+for d in P:
+    fn = d["fileName"]
+    text = pathlib.Path(a.minutes, fn + ".txt").read_text(encoding="utf-8").strip()
+    ag = [x for x in d["agenda"] if not re.match(r"^第\s*\d+ (会議録署名議員の指名|諸報告)$", x)]
+    meta = f"""---
+file: {fn}
+kind: 本会議
+date: {d['date']}
+meeting: {d['meeting']}{d.get('number') and (' ' + d['number']) or ''}
+questions_in_this_day: {nq_by_day.get(fn, 0)}
+source: 会議録検索システム {a.city}議会 / 会議録ファイル名 {fn}(本文はそのまま。要約ではない)
+---
+# {d['meeting']} {d.get('number', '')} {d['date']}
+
+"""
+    (out / "plenary" / (fn + ".md")).write_text(meta + text + "\n", encoding="utf-8")
+    PL.append(f"- {d['date']} {d['meeting']}{d.get('number') and (' ' + d['number']) or ''} [{fn}](plenary/{fn}.md)({d['chars']}字、質問{nq_by_day.get(fn, 0)}件) 議事:{' / '.join(ag)[:420]}")
+(out / "plenary_index.md").write_text("\n".join(PL) + "\n", encoding="utf-8")
 
 # ---- committee/<fileName>.md と committee_index.md ----
 CL = ["# 委員会・議員協議会の一覧(日付順)\n",
@@ -221,9 +247,10 @@ for mid, m in sorted(mem.items(), key=lambda x: x[1]["name"]):
 I += ["", "## 他の索引",
       "- [語索引(語の最初の1文字のページから、その語が出る質問を探す)](term/index.md)",
       "- [全質問一覧(1行1質問・頻出語つき。語で探すならまずここ)](all_questions.md)",
+      "- [本会議の会議日の一覧(議事日程つき。議案の審議を含む全日の全文)](plenary_index.md)",
       "- [委員会・議員協議会の一覧(議題つき)](committee_index.md)",
       "- [キーワード索引](keyword_index.md)", "- [AI向けの使い方](README_FOR_AI.md)",
-      f"\n質問は全部で {nq} 件(一般質問・代表質問)、委員会・議員協議会の記録は {len(C)} 日分です。"]
+      f"\n質問は全部で {nq} 件(一般質問・代表質問)、本会議は {len(P)} 日分、委員会・議員協議会の記録は {len(C)} 日分です。"]
 (out / "index.md").write_text("\n".join(I) + "\n", encoding="utf-8")
 
 # ---- README_FOR_AI.md ----
@@ -232,16 +259,21 @@ G = f"""# AI向けの使い方({a.city}議会データパック v0)
 あなたはこの資料を読んで、市民の質問に答えます。次の決まりを守ってください。
 1. 最初に index.md を読みます。語や話題で探すときは、all_questions.md(全質問が1行ずつ、頻出語つき)を見て、近い質問を選びます。探す語が決まっているときは、term/index.md から、その語の最初の1文字のページ(term/<文字>.md)を開くと、その語が出る質問が分かります(例:「福祉避難所」なら term/福.md)。keyword_index.md(出現回数の多い質問)や、各議員のページ(members/<ID>.md)も使えます。選んだら q/<ID>.md の全文を開いて確かめます。議員名で探すときは members/<ID>.md から入ります。
    - 全議員のページ({len(M)}件)を順に開けば、全質問の頻出語を一覧できます。一つの索引に語がなくても、探すのをやめず、他のページも確かめます。
-   - 委員会・議員協議会の記録は committee_index.md(日付・議題つき)から探し、committee/<ファイル名>.md の全文を開きます。
+   - 議案や審議の内容(質問以外)は、plenary_index.md(本会議、日付・議事日程つき)や committee_index.md(委員会・議員協議会、日付・議題つき)から探し、plenary/<ファイル名>.md か committee/<ファイル名>.md の全文を開きます。
 2. 答えは、読んだ本文にあることだけで作ります。本文にないことは「この資料では確認できません」と答えます。推測や一般知識で補いません。
 3. 質問者(議員)の発言と、市側(市長・部長など)の答弁を区別します。答弁を議員の主張として書きません。委員会では、委員(議員)と、説明・答弁する市の職員を区別します。
 4. 引用は本文の一字一句をそのまま使い、必ず質問ID(例 R080904A-01)または会議録ファイル名と、日付を添えます。
 5. 議員を評価・採点しません。「良い・悪い」と言わず、事実の整理と要約にとどめます。
 6. この資料は公式の記録ではありません。会議録検索システム(会議録ファイル名で探せます)の原本で確認するよう、答えの最後に一言添えます。
 7. この資料の外(ウェブ検索や、あなたの知識)で答えを補いません。資料で見つけられないときは、見つけられなかったと正直に答えます。
-8. 範囲: {a.city}議会の {period} の、一般質問・代表質問(本会議。質問者ごとに全文)と、委員会・議員協議会の記録(会議日ごとに全文)。議案の採決結果や討論は、質問ごとのファイルには含みません。
+8. 範囲: {a.city}議会の {period} の、本会議の全日の会議録(plenary/<ファイル名>.md。議案の質疑・討論・採決を含む)、一般質問・代表質問(質問者ごとの全文 q/<質問ID>.md)、委員会・議員協議会の記録(会議日ごとに全文)。議案の審議は plenary_index.md(日ごとの議事日程)と committee_index.md(委員会の議題)から探します。
 9. 質問の「会派」は、議員が冒頭で名乗った会派名、または議事日程の記載から機械的に拾ったもので、空欄のものがあります。会派を断定せず、「名乗りでは〜」と書いてください。
 10. 委員会の会議録は要点筆記です。発言の一字一句ではなく、要約された文章である場合があることを、引用のときに添えてください。
 """
 (out / "README_FOR_AI.md").write_text(G, encoding="utf-8")
+(out / "term.json").write_text(json.dumps({
+    "label": a.term_label, "date_from": a.date_from, "date_to": a.date_to, "folder": out.as_posix(),
+    "questions": len(Q), "plenary_days": len(P), "committee_days": len(C), "members": len(M),
+    "first_date": min([x["date"] for x in P + C if x.get("date")] or [""]), "last_date": max([x["date"] for x in P + C if x.get("date")] or [""]),
+}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 print("questions", len(Q), "committees", len(C), "members", len(M), "term shards", len(SH), "terms", len(inv))

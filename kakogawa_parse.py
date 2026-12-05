@@ -307,6 +307,24 @@ def analyze_plenary(fn, text, reg, roster, w_unm):
     return blocks, {"seats": seats, "head": head, "agenda": [a["type"] + ":" + a["name"] for a in aq], "nspeech": len(sp)}
 
 
+def plenary_agenda_items(agenda_body):
+    """本会議の議事日程から「第N …」の項目を、空白を整えて返す。長い議案名の折り返し行はつなぐ。"""
+    items = []
+    for ln in agenda_body.split("\n"):
+        t = nfkc(ln)
+        if "会議に出席した議員" in t:
+            break
+        if re.match(r"^\s*第\s*\d+\s", t):
+            it = re.sub(r"\s+", " ", t).strip()
+            mm = re.match(r"^(第\s*\d+) (.*)$", it)
+            if mm and re.fullmatch(r"(?:\S )+\S", mm.group(2)):  # 「一 般 質 問」のような字間の空き
+                it = mm.group(1) + " " + mm.group(2).replace(" ", "")
+            items.append(it)
+        elif items and re.match(r"^\s{4,}\S", t) and "議員" not in t and not re.match(r"^\s*[（(]", t) and "号）" not in t and "令和" not in t[:12]:
+            items[-1] += re.sub(r"\s+", "", t)
+    return items
+
+
 COM_ROLE = {"委員長": "委員長", "副委員長": "副委員長", "委員": "委員"}
 
 
@@ -394,8 +412,10 @@ def main():
     for key, r in roster.items():
         reg.add(key, r["name"])
     say("議席表の議員 %d人" % len(roster))
+    if len(roster) > 34:
+        say("警告: 議席表の人数が定数(31)を大きく超えています。期間に、前の期や次の期の会議が混ざっている可能性があります(期の境目の日付を確認してください)")
     # 2) 本会議の質問、委員会
-    qs, coms = [], []
+    qs, coms, pdays = [], [], []
     with open(out / "unmatched.csv", "w", newline="", encoding="utf-8-sig") as fu:
         w_unm = csv.writer(fu)
         w_unm.writerow(["fileName", "開催日", "理由", "詳細"])
@@ -406,6 +426,13 @@ def main():
                 if k == "本会議":
                     blocks, info = analyze_plenary(fn, t, reg, roster, w_unm)
                     session = info.get("head", {}).get("会議名", "") if info else ""
+                    _l, _h, _sp = split_speeches(t)
+                    pdays.append({
+                        "fileName": fn, "date": file_date(fn).isoformat(), "kind": "本会議",
+                        "meeting": re.sub(r"[（(].*$", "", nfkc(session)), "number": (re.search(r"第\d+号", nfkc(session)) or [""])[0] if re.search(r"第\d+号", nfkc(session)) else "",
+                        "agenda": plenary_agenda_items(_sp[0]["body"]) if _sp and classify(_sp[0]["label"])[0] == "agenda" else [],
+                        "speeches": len(_sp), "chars": len(t),
+                    })
                     for b in blocks:
                         key = b["name_key"]
                         mid = reg.get(key) or reg.add(key, key)
@@ -435,6 +462,8 @@ def main():
             have.add(q["member"])
     qs.sort(key=lambda q: (q["date"], q["id"]))
     coms.sort(key=lambda c: (c["date"], c["fileName"]))
+    pdays.sort(key=lambda c: (c["date"], c["fileName"]))
+    (out / "plenary_days.json").write_text(json.dumps(pdays, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     (out / "members.json").write_text(json.dumps(members, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     (out / "questions.json").write_text(json.dumps(qs, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     (out / "committees.json").write_text(json.dumps(coms, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
