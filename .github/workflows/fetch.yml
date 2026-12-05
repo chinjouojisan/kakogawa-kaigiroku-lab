@@ -13,6 +13,9 @@ on:
         default: "120"
 permissions:
   contents: write
+concurrency:
+  group: kakogawa-data
+  cancel-in-progress: false
 jobs:
   fetch:
     runs-on: ubuntu-latest

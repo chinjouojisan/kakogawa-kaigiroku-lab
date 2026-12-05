@@ -16,6 +16,9 @@ on:
         default: "2026-07"
 permissions:
   contents: write
+concurrency:
+  group: kakogawa-data
+  cancel-in-progress: false
 jobs:
   build:
     runs-on: ubuntu-latest

@@ -1,0 +1,91 @@
+name: update
+# 月1回(毎月11日 午前3時ごろ・日本時間)、現任期の新しい会議録を取り込んで、パックと全期の入口を作り直す。
+# 規則のチェック(validate.py)に合格したときだけ公開する。失敗したら公開せず、GitHubからメールが届く。
+# 画面から手動で動かすこともできる(Actions → update → Run workflow)。
+on:
+  schedule:
+    - cron: "0 18 10 * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: kakogawa-data
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: read config
+        id: cfg
+        run: |
+          echo "date_from=$(jq -r .current_term.date_from config.json)" >> "$GITHUB_OUTPUT"
+          echo "date_to=$(jq -r .current_term.date_to config.json)" >> "$GITHUB_OUTPUT"
+          echo "term_label=$(jq -r .current_term.term_label config.json)" >> "$GITHUB_OUTPUT"
+          echo "pack_dir=$(jq -r .current_term.pack_dir config.json)" >> "$GITHUB_OUTPUT"
+      - name: fetch new minutes
+        env:
+          DATE_FROM: ${{ steps.cfg.outputs.date_from }}
+          DATE_TO: ${{ steps.cfg.outputs.date_to }}
+        run: python kakogawa_fetch.py --from "$DATE_FROM" --to "$DATE_TO" --max-days 60
+      - name: commit raw
+        if: always()
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add raw
+          git commit -m "update: fetch minutes" || echo "no changes"
+          git pull --rebase --autostash || true
+          git push || true
+      - name: snapshot previous results
+        env:
+          PACK_DIR: ${{ steps.cfg.outputs.pack_dir }}
+        run: |
+          mkdir -p /tmp/old
+          cp "packs/$PACK_DIR/term.json" /tmp/old/term.json || true
+          cp "data/packs/$PACK_DIR/questions.json" /tmp/old/questions.json || true
+      - name: parse and build
+        env:
+          DATE_FROM: ${{ steps.cfg.outputs.date_from }}
+          DATE_TO: ${{ steps.cfg.outputs.date_to }}
+          TERM_LABEL: ${{ steps.cfg.outputs.term_label }}
+          PACK_DIR: ${{ steps.cfg.outputs.pack_dir }}
+        run: |
+          python kakogawa_parse.py --from "$DATE_FROM" --to "$DATE_TO" --out "data/packs/$PACK_DIR" --registry data/members_registry.json
+          rm -rf "packs/$PACK_DIR"
+          python build_pack.py --data "data/packs/$PACK_DIR" --out "packs/$PACK_DIR" --term-label "$TERM_LABEL" --date-from "$DATE_FROM" --date-to "$DATE_TO" --base "https://raw.githubusercontent.com/${{ github.repository }}/main/packs/$PACK_DIR"
+          python build_all.py --repo "${{ github.repository }}"
+      - name: validate
+        id: val
+        continue-on-error: true
+        env:
+          PACK_DIR: ${{ steps.cfg.outputs.pack_dir }}
+        run: python validate.py --pack-dir "packs/$PACK_DIR" --data-dir "data/packs/$PACK_DIR" --old-term /tmp/old/term.json --old-questions /tmp/old/questions.json
+      - name: show report
+        if: always()
+        run: cat reports/latest.md >> "$GITHUB_STEP_SUMMARY" || true
+      - name: commit report
+        if: always()
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add reports
+          git commit -m "update: report" || echo "no changes"
+          git pull --rebase --autostash || true
+          git push || true
+      - name: publish (only when validation passed)
+        if: steps.val.outcome == 'success'
+        run: |
+          git add data packs all
+          git commit -m "update: pack and all-terms entry" || echo "no changes"
+          git pull --rebase --autostash || true
+          git push
+      - name: fail when validation failed
+        if: steps.val.outcome != 'success'
+        run: |
+          echo "検証に失敗したため公開していません。reports/latest.md を確認してください。"
+          exit 1
