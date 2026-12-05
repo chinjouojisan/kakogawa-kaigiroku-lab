@@ -3,17 +3,17 @@ on:
   workflow_dispatch:
     inputs:
       date_from:
-        description: "対象期間の始まり(例 2026-09-01)"
+        description: "この期の始まり(例 2026-09-01)"
         default: "2026-09-01"
       date_to:
-        description: "対象期間の終わり(例 2099-12-31)"
+        description: "この期の終わり(例 2099-12-31。前の期なら次の期の前日)"
         default: "2099-12-31"
       term_label:
         description: "パックの見出しに入れる期の名前"
         default: "令和8年9月〜(現任期)"
       pack_dir:
-        description: "出力フォルダ名(現任期は pack)"
-        default: "pack"
+        description: "出力フォルダ名(期の開始年月。現任期は 2026-09)。packs/ の下に作られます"
+        default: "2026-09"
 permissions:
   contents: write
 jobs:
@@ -30,21 +30,23 @@ jobs:
           DATE_TO: ${{ inputs.date_to }}
           PACK_DIR: ${{ inputs.pack_dir }}
         run: |
-          python kakogawa_parse.py --from "$DATE_FROM" --to "$DATE_TO" --out "data/$PACK_DIR" --registry data/members_registry.json
+          python kakogawa_parse.py --from "$DATE_FROM" --to "$DATE_TO" --out "data/packs/$PACK_DIR" --registry data/members_registry.json
       - name: build pack
         env:
+          DATE_FROM: ${{ inputs.date_from }}
+          DATE_TO: ${{ inputs.date_to }}
           TERM_LABEL: ${{ inputs.term_label }}
           PACK_DIR: ${{ inputs.pack_dir }}
         run: |
-          rm -rf "$PACK_DIR"
-          python build_pack.py --data "data/$PACK_DIR" --out "$PACK_DIR" --term-label "$TERM_LABEL" --base "https://raw.githubusercontent.com/${{ github.repository }}/main/$PACK_DIR"
+          rm -rf "packs/$PACK_DIR"
+          python build_pack.py --data "data/packs/$PACK_DIR" --out "packs/$PACK_DIR" --term-label "$TERM_LABEL" --date-from "$DATE_FROM" --date-to "$DATE_TO" --base "https://raw.githubusercontent.com/${{ github.repository }}/main/packs/$PACK_DIR"
+      - name: build all-terms entry
+        run: python build_all.py --repo "${{ github.repository }}"
       - name: commit results
-        env:
-          PACK_DIR: ${{ inputs.pack_dir }}
         run: |
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
-          git add data "$PACK_DIR"
-          git commit -m "build pack ($PACK_DIR)" || echo "no changes"
+          git add data packs all
+          git commit -m "build pack (${{ inputs.pack_dir }}) and all-terms entry" || echo "no changes"
           git pull --rebase || true
           git push

@@ -10,7 +10,7 @@ on:
         default: "2099-12-31"
       max_days:
         description: "1回の実行で取得する会議日の最大数"
-        default: "50"
+        default: "120"
 permissions:
   contents: write
 jobs:
