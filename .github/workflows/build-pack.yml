@@ -3,17 +3,17 @@ on:
   workflow_dispatch:
     inputs:
       date_from:
-        description: "この期の始まり(例 2026-09-01)"
-        default: "2026-09-01"
+        description: "この期の始まり(例 2026-07-25)"
+        default: "2026-07-25"
       date_to:
         description: "この期の終わり(例 2099-12-31。前の期なら次の期の前日)"
         default: "2099-12-31"
       term_label:
         description: "パックの見出しに入れる期の名前"
-        default: "令和8年9月〜(現任期)"
+        default: "令和8年7月〜(現任期)"
       pack_dir:
-        description: "出力フォルダ名(期の開始年月。現任期は 2026-09)。packs/ の下に作られます"
-        default: "2026-09"
+        description: "出力フォルダ名(期の開始年月。現任期は 2026-07)。packs/ の下に作られます"
+        default: "2026-07"
 permissions:
   contents: write
 jobs:

@@ -3,8 +3,8 @@ on:
   workflow_dispatch:
     inputs:
       date_from:
-        description: "取得する期間の始まり(例 2026-09-01)"
-        default: "2026-09-01"
+        description: "取得する期間の始まり(例 2026-07-25)"
+        default: "2026-07-25"
       date_to:
         description: "取得する期間の終わり(例 2099-12-31)"
         default: "2099-12-31"

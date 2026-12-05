@@ -1,0 +1,19 @@
+name: cleanup
+# 1回だけ実行する整理用。決まった古いファイル・フォルダだけを消します(入力はありません)。
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: remove old files
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git rm -r -q --ignore-unmatch pack data/pack packs/2026-09 data/packs/2026-09 probe probe2 probe_kakogawa.py probe2_kakogawa.py
+          git commit -m "cleanup old probe and old pack folders" || echo "nothing to remove"
+          git pull --rebase || true
+          git push
