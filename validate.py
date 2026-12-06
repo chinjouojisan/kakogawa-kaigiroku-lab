@@ -109,7 +109,7 @@ if mp.exists():
         allq += json.loads(qp.read_text(encoding="utf-8"))
     mine = {}
     for q in allq:
-        mine.setdefault((q["date"], nf(q["member_name"])), []).append(q)
+        mine.setdefault((q["date"][:7], nf(q["member_name"])), []).append(q)
     rows = []
     with open(mp, encoding="utf-8-sig", newline="") as f:
         for r in csv.DictReader(f):
@@ -118,18 +118,18 @@ if mp.exists():
     hit, miss = 0, []
     for r in rows:
         d = unicodedata.normalize("NFKC", r["日付"]).strip().replace("/", "-")
-        m = re.match(r"^(\d{4})-(\d{1,2})-(\d{1,2})$", d)
-        key = ("%s-%02d-%02d" % (m.group(1), int(m.group(2)), int(m.group(3))) if m else d, nf(r["議員名"]))
+        m = re.match(r"^(\d{4})-(\d{1,2})", d)
+        key = ("%s-%02d" % (m.group(1), int(m.group(2))) if m else d, nf(r["議員名"]))
         if key in mine:
             hit += 1
         else:
             miss.append("%s %s" % key)
-    in_range = {(q["date"], nf(q["member_name"])) for q in allq}
+    in_range = {(q["date"][:7], nf(q["member_name"])) for q in allq}
     rows_keys = set()
     for r in rows:
         d = unicodedata.normalize("NFKC", r["日付"]).strip().replace("/", "-")
-        m = re.match(r"^(\d{4})-(\d{1,2})-(\d{1,2})$", d)
-        rows_keys.add(("%s-%02d-%02d" % (m.group(1), int(m.group(2)), int(m.group(3))) if m else d, nf(r["議員名"])))
+        m = re.match(r"^(\d{4})-(\d{1,2})", d)
+        rows_keys.add(("%s-%02d" % (m.group(1), int(m.group(2))) if m else d, nf(r["議員名"])))
     dates = sorted({k[0] for k in rows_keys})
     lo, hi = (dates[0], dates[-1]) if dates else ("", "")
     extra = sorted(k for k in in_range if lo <= k[0] <= hi and k not in rows_keys)
