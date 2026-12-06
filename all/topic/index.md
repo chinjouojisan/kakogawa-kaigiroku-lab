@@ -4,7 +4,8 @@
 
 ここにない話題は、語索引(all/term/index.md)で語を引いてください。
 
-- [学校給食・給食費](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/kyushoku.md) (語: 給食 / 該当 129 項目)
+- [学校給食・給食費](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/kyushoku.md) (語: 給食、喫食、残食、食材料費、除去食 / 該当 129 項目)
+- [無償化・負担軽減(給食・医療・保育など)](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/musyoka.md) (語: 無償化、負担軽減 / 該当 65 項目)
 - [有機農業・オーガニック](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/organic.md) (語: 有機農業、オーガニック、有機野菜、有機農産物 / 該当 9 項目)
 - [防災・避難所](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/bosai.md) (語: 防災、避難所、避難行動 / 該当 161 項目)
 - [水害・浸水・治水](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/suigai.md) (語: 浸水、内水、洪水、治水、ハザードマップ / 該当 27 項目)
