@@ -67,12 +67,58 @@ for t in terms:
         cache[("p", p["fileName"])] = nf(f.read_text(encoding="utf-8")) if f.exists() else ""
 
 
+ITEM = re.compile(r"(議案|請願|陳情|認定|諮問|承認|同意|発議|報告)\s*第\s*(\d+)\s*号")
+DECIDE = re.compile(r"(と決定|決定しました|決定いたしました|可決|否決|不採択|採択|認定されました|承認されました|同意されました|賛成多数|賛成少数|全会一致|挙手多数|挙手少数)")
+STRICT = re.compile(r"(決定|可決|否決|不採択|採択|賛成多数です|賛成少数です|賛成多数でございます|賛成少数でございます|挙手多数|挙手少数)")
+
+
+def extract_results(text, kind):
+    """会議録の本文から、件名(議案第N号・請願第N号など)ごとの「結果の文」を、本文のまま集める。
+    直前に出てきた件名に、決定の文を結びつける機械的な方法。まとめて審議した件は、ずれることがある。"""
+    res = {}
+    cur = None
+    lines = text.split("\n")
+    start_item = re.compile(r"^\s*(?:○[^\s　]*[\s　]+)?(議案|請願|陳情|認定|諮問|承認|同意|発議|報告)\s*第\s*(\d+)\s*号\s*[、,]")
+    vote_item = re.compile(r"(議案|請願|陳情|認定|諮問|承認|同意|発議|報告)\s*第\s*(\d+)\s*号[^。]{0,12}(について|を採決|を議題)")
+    decision = re.compile(r"^(よって|したがって|従って|委員会は|本[案件請陳議]|賛成多数|賛成少数|挙手多数|挙手少数|全会一致|異議なし)")
+    for i, ln in enumerate(lines):
+        body = re.sub(r"^○[^\s　]*[\s　]+", "", ln).strip()
+        m = start_item.match(ln) or vote_item.search(ln)
+        if m:
+            cur = (m.group(1), int(m.group(2)))
+        elif kind == "c" and body.startswith("◎"):
+            mm = ITEM.search(body)
+            cur = (mm.group(1), int(mm.group(2))) if mm else None
+        if cur is None or not body:
+            continue
+        if not decision.match(body) or len(body) > 130:
+            continue
+        if "採決します" in body or "賛成の方は" in body:
+            continue
+        if not re.search(r"(決定|可決|否決|採択|認定|承認|同意|賛成多数|賛成少数|全会一致|挙手多数|挙手少数)", body):
+            continue
+        txt = body
+        if re.match(r"^(賛成多数|賛成少数|挙手多数|挙手少数)", body) and "決定" not in body and i + 1 < len(lines):
+            nxt = lines[i + 1].strip()
+            if nxt and not nxt.startswith("○"):
+                txt = body + " " + nxt
+        lst = res.setdefault(cur, [])
+        if txt not in lst:
+            lst.append(txt)
+    return res
+
+
 def agenda_lines(day):
     ag = day.get("agenda") or []
     if isinstance(ag, str):
         ag = [ag]
     return [nf(x).strip() for x in ag if x and nf(x).strip()]
 
+
+RES = {}
+for (k, fid), txt in cache.items():
+    if k in ("c", "p") and txt:
+        RES[(k, fid)] = extract_results(txt, k)
 
 index = []
 for tp in T:
@@ -81,7 +127,8 @@ for tp in T:
          f"- 検索に使った語(どれか1つでも本文に出れば該当): {'、'.join(tp['keywords'])}",
          "- これは語の一致による機械的な一覧です。要約・評価・AIの解釈は入っていません。語を含まない言い換えの発言は拾えていません。",
          f"- 数字は、本文にその語(上のどれか)が出る回数です。質問は{Q_MIN}回以上、委員会は{C_MIN}回以上、本会議の日は{P_MIN}回以上のものを載せています。",
-         "- 並びは日付順です。リンク先が本文の全文です。\n"]
+         "- 並びは日付順です。リンク先が本文の全文です。",
+         "- 議題の行の「【結果の文】」は、その会議録の本文から、直前に出てきた件名に結びつけて機械的に抜いた決定の文です(要約ではなく、本文のまま)。まとめて審議した件では、別の件の結果が混じることがあるので、必ずリンク先の本文で確かめてください。\n"]
     total = 0
     for t in terms:
         d = t["dir"]
@@ -94,8 +141,14 @@ for tp in T:
                 hit = [x for x in agenda_lines(day) if any(k in x for k in kws)]
                 if hit:
                     sub = "plenary" if kind == "本会議" else "committee"
+                    rr = RES.get(("p" if kind == "本会議" else "c", day["fileName"]), {})
+                    texts = []
+                    for x in hit[:4]:
+                        mi = ITEM.search(x)
+                        r = rr.get((mi.group(1), int(mi.group(2)))) if mi else None
+                        texts.append(x + (" 【結果の文: " + " ／ ".join(r[:3]) + "】" if r else ""))
                     ag_rows.append((day["date"], day["fileName"], f"- {day['date']} {kind} {day.get('committee') or day.get('meeting', '')} "
-                                    f"[{day['fileName']}]({link(rel + '/' + sub + '/' + day['fileName'] + '.md')}) 議題: " + " / ".join(hit[:4])))
+                                    f"[{day['fileName']}]({link(rel + '/' + sub + '/' + day['fileName'] + '.md')}) 議題: " + " / ".join(texts)))
         if ag_rows:
             sec.append(f"### 議題(件名)に出る会議日 {len(ag_rows)} 日")
             sec += [r[2] for r in sorted(ag_rows)]
