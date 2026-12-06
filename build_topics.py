@@ -67,7 +67,7 @@ for t in terms:
         cache[("p", p["fileName"])] = nf(f.read_text(encoding="utf-8")) if f.exists() else ""
 
 
-ITEM = re.compile(r"(議案|請願|陳情|認定|諮問|承認|同意|発議|報告)\s*第\s*(\d+)\s*号")
+ITEM = re.compile(r"(議案|請願|陳情|認定|諮問|承認|同意|発議|報告|意見書案|決議案|発議案)\s*第\s*(\d+)\s*号")
 DECIDE = re.compile(r"(と決定|決定しました|決定いたしました|可決|否決|不採択|採択|認定されました|承認されました|同意されました|賛成多数|賛成少数|全会一致|挙手多数|挙手少数)")
 STRICT = re.compile(r"(決定|可決|否決|不採択|採択|賛成多数です|賛成少数です|賛成多数でございます|賛成少数でございます|挙手多数|挙手少数)")
 
@@ -78,8 +78,8 @@ def extract_results(text, kind):
     res = {}
     cur = None
     lines = text.split("\n")
-    start_item = re.compile(r"^\s*(?:○[^\s　]*[\s　]+)?(議案|請願|陳情|認定|諮問|承認|同意|発議|報告)\s*第\s*(\d+)\s*号\s*[、,]")
-    vote_item = re.compile(r"(議案|請願|陳情|認定|諮問|承認|同意|発議|報告)\s*第\s*(\d+)\s*号[^。]{0,12}(について|を採決|を議題)")
+    start_item = re.compile(r"^\s*(?:○[^\s　]*[\s　]+)?(議案|請願|陳情|認定|諮問|承認|同意|発議|報告|意見書案|決議案|発議案)\s*第\s*(\d+)\s*号\s*[、,]")
+    vote_item = re.compile(r"(議案|請願|陳情|認定|諮問|承認|同意|発議|報告|意見書案|決議案|発議案)\s*第\s*(\d+)\s*号[^。]{0,12}(について|を採決|を議題)")
     decision = re.compile(r"^(よって|したがって|従って|委員会は|本[案件請陳議]|賛成多数|賛成少数|挙手多数|挙手少数|全会一致|異議なし)")
     for i, ln in enumerate(lines):
         body = re.sub(r"^○[^\s　]*[\s　]+", "", ln).strip()
