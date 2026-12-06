@@ -153,12 +153,12 @@ SH = []
 for ch, items in sorted(shards.items()):
     items.sort(key=lambda x: x[0])
     L = [f"# 全期の語索引「{ch}」で始まる語(各期の本文で2回以上出る語。要約ではなく機械的な一覧)\n",
-         "書式: 語(質問数) [期] 議員名 日付 質問ID(回数)。期ごとに、回数の多い順に最大3件。全文は、期のフォルダの q/<質問ID>.md(各期のフォルダ名は index.md にあります)。\n"]
+         "書式: 語(質問数) [期] 議員名 日付 質問ID(回数)。期ごとに、回数の多い順に最大12件(質問数が12を超える語は、載っていない質問があります。その場合は、年別ページ years/<年>.md や期フォルダの all_questions.md も確かめてください)。全文は、期のフォルダの q/<質問ID>.md(各期のフォルダ名は index.md にあります)。\n"]
     for w, per in items:
         tot = sum(len(v) for v in per.values())
         segs = []
         for t in terms:
-            v = sorted(per.get(t["label"], []), reverse=True)[:3]
+            v = sorted(per.get(t["label"], []), reverse=True)[:12]
             if v:
                 segs.append(f"[{t['label']}] " + "、".join(f"{qinfo[i]['q']['member_name']} {qinfo[i]['q']['date']} {i}({n})" for n, i in v))
         L.append(f"- {w}({tot}質問): " + " ／ ".join(segs))
