@@ -217,6 +217,7 @@ I = [f"# {a.city}議会 会議録データパック(全期の入口)\n",
 for t in terms:
     I.append(f"| {t['label']} | [{t['dir'].as_posix()}]({t['rel']}/index.md) | {t.get('first_date', '')}〜{t.get('last_date', '')} | {t['questions']} | {t['plenary_days']} | {t['committee_days']} | {t['members']} |")
 I += ["", "## 話題・議案から探す(全期)",
+      "- [委員会の配付資料(PDF)の索引(会議日ごとのリンク。会議録と結びつけてあります。ファイルがあるときだけ作られます)](materials/index.md)",
       "- [話題ページ(給食・防災・子育てなど、話題ごとに質問・委員会・請願や議案の件名・本会議の日を日付順に並べたもの)](topic/index.md)",
       "- [全期の語索引(語の最初の1文字のページから、その語が出る質問を期別に探す)](term/index.md)",
       "- 年別の一覧(その年の全質問と全会議日)と、議案・報告の一覧(件名と日付):"]
@@ -256,7 +257,7 @@ G = f"""# AI向けの使い方({a.city}議会データパック 全期の入口)
 13. 答えの冒頭に、「索引で○件が該当し、うち○件の本文を読んだ」と書きます。読んでいない質問があれば、その件数とIDを書きます。賛成・反対など立場が分かれる話題は、双方の質問を拾い、立場の違いを書き分けます。
 14. 話題ページの議題行にある「結果の文」は、本文から機械的に抜いた決定の文です。結果を書くときは、その会議録(リンク先)で、委員会の結果と本会議の採決を、別々に確かめます。まとめて審議した件では、別の件の結果が混じることがあります。
 15. 一度で読み切れないときは、答えの最後に「続き用メモ」を付けます。内容は、(a)読んだ質問・会議録のID、(b)読めていないIDと理由、(c)次に調べる語や話題ページです。利用者が前回の「続き用メモ」を貼ったら、読んだものは読み直さず、(b)と(c)から続けて、前回の答えに足します。
-16. この資料にないものがあります。次の点は、答えの中で「この資料には含まれない」と明記してください。(a)委員会などの配付資料(会議録とは別に、PDFで公開されています)。(b)電子採決での議員ごとの賛否(会議録には、賛成多数・賛成少数のような結果だけが載ります。個人別の賛否は、開示請求で得られる資料です)。(c)会議録にない、市や議員の発言以外の情報。
+16. この資料にないものがあります。次の点は、答えの中で「この資料には含まれない」と明記してください。(a)委員会などの配付資料(会議録とは別に、PDFで公開されています。リンクは materials/index.md にあり、PDFの中身はこの資料に含まれません)。(b)電子採決での議員ごとの賛否(会議録には、賛成多数・賛成少数のような結果だけが載ります。個人別の賛否は、開示請求で得られる資料です)。(c)会議録にない、市や議員の発言以外の情報。
 """
 (out / "README_FOR_AI.md").write_text(G, encoding="utf-8")
 # ---- 話題ページ(別スクリプト。あれば実行) ----
@@ -264,6 +265,9 @@ import subprocess
 import sys
 if pathlib.Path("build_topics.py").exists() and pathlib.Path("topics.json").exists():
     subprocess.run([sys.executable, "build_topics.py", "--repo", a.repo, "--packs", a.packs, "--data", a.data, "--out", str(out)], check=True)
+
+if pathlib.Path("build_materials.py").exists() and pathlib.Path("raw/materials.csv").exists():
+    subprocess.run([sys.executable, "build_materials.py", "--repo", a.repo, "--packs", a.packs, "--data", a.data, "--out", str(out)], check=True)
 
 # ---- 相対リンクを絶対URLに直す(AIの取得ツールは、相対パスを開けないことがあるため) ----
 import posixpath
