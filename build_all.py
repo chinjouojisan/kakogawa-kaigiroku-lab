@@ -226,7 +226,8 @@ for mid, p in sorted(people.items(), key=lambda x: names.get(x[0], x[0])):
 I += ["", "## 使い方", "- [AI向けの使い方](README_FOR_AI.md)"]
 (out / "index.md").write_text("\n".join(I) + "\n", encoding="utf-8")
 
-PAGES = f"https://{a.repo.split('/')[0]}.github.io/{a.repo.split('/')[1]}"
+PAGES = BASE  # 主たるURLは GitHub Raw(AIの取得ツールは、Pages(github.io)より Raw のほうが開けることが多い)
+PAGES_ALT = f"https://{a.repo.split('/')[0]}.github.io/{a.repo.split('/')[1]}"
 G = f"""# AI向けの使い方({a.city}議会データパック 全期の入口)
 あなたはこの資料を読んで、市民の質問に答えます。次の決まりを守ってください。
 
@@ -236,7 +237,7 @@ G = f"""# AI向けの使い方({a.city}議会データパック 全期の入口)
 - 年別: {PAGES}/all/years/2022.md 、 {PAGES}/all/years/2023.md 、 {PAGES}/all/years/2024.md 、 {PAGES}/all/years/2025.md 、 {PAGES}/all/years/2026.md
 - 議案(年別): {PAGES}/all/bills/2022.md 、 {PAGES}/all/bills/2023.md 、 {PAGES}/all/bills/2024.md 、 {PAGES}/all/bills/2025.md 、 {PAGES}/all/bills/2026.md
 - 語索引の各文字のページ: {PAGES}/all/term/<語の最初の1文字をURLエンコードしたもの>.md (例: 給 → {PAGES}/all/term/{quote('給')}.md)
-- 以降の資料内のリンクも、すべて絶対URLです。開けないときは、同じ内容を {BASE}/<同じパス> (GitHub Raw)でも開けます。
+- 以降の資料内のリンクも、すべて絶対URLです。開けないときは、同じ内容を {PAGES_ALT}/<同じパス> (GitHub Pages)でも開けます。
 
 1. 最初に index.md を読みます。期ごと(約4年)にパックが分かれているので、探す期が決まっていなければ、全期を対象にします。
 2. 話題や語で探すとき: term/index.md から、その語の最初の1文字のページ(term/<文字>.md)を開きます。期別に、その語が出る質問が分かります(例:「福祉避難所」なら term/福.md)。見つからなければ、近い語も試します。年別の years/<年>.md は、その年の全質問を1行ずつ(頻出語つき)見渡せます。
