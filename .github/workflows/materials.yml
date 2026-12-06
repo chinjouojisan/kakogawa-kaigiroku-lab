@@ -1,0 +1,32 @@
+name: materials
+# 市議会サイトの「常任委員会資料」ページから、資料PDFのリンクを集めます(PDF自体は取りません)。
+# 続けて all/materials/ の索引を作り直します。
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: kakogawa-data
+  cancel-in-progress: false
+jobs:
+  materials:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: fetch materials links
+        run: python fetch_materials.py
+      - name: build all
+        run: python build_all.py --repo "${{ github.repository }}"
+      - name: commit
+        if: always()
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add raw all
+          git commit -m "materials: links to committee documents" || echo "no changes"
+          git pull --rebase --autostash || true
+          git push
