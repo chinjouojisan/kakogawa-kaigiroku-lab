@@ -1,0 +1,210 @@
+# 話題: 水道・下水道
+
+- 検索に使った語(どれか1つでも本文に出れば該当): 水道、下水道
+- これは語の一致による機械的な一覧です。要約・評価・AIの解釈は入っていません。語を含まない言い換えの発言は拾えていません。
+- 数字は、本文にその語(上のどれか)が出る回数です。質問は2回以上、委員会は5回以上、本会議の日は12回以上のものを載せています。
+- 並びは日付順です。リンク先が本文の全文です。
+
+## 前任期(令和4年7月〜令和8年7月)
+
+### 議題(件名)に出る会議日 70 日
+- 2022-08-19 委員会 建設経済常任委員会 [R040819B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R040819B03.md) 議題: 【上下水道局】 / ・令和4年度上下水道局事業評価の実施結果について
+- 2022-09-06 本会議 令和 4年第4回定例会 [R040906A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R040906A.md) 議題: 第15 議案第76号 令和3年度加古川市水道事業会計利益の処分及び決算の認定について / 第16 議案第77号 令和3年度加古川市下水道事業会計利益の処分及び決算の認定について
+- 2022-09-15 委員会 建設経済常任委員会 [R040915B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R040915B03.md) 議題: ・議案第76号 令和3年度加古川市水道事業会計利益の処分及び決算の認定について / ・議案第77号 令和3年度加古川市下水道事業会計利益の処分及び決算の認定について
+- 2022-09-28 本会議 令和 4年第4回定例会 [R040928A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R040928A.md) 議題: 第29 議案第 76号 令和3年度加古川市水道事業会計利益の処分及び決算の認定について / 第30 議案第 77号 令和3年度加古川市下水道事業会計利益の処分及び決算の認定について
+- 2022-12-01 本会議 令和 4年第6回定例会 [R041201A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R041201A.md) 議題: 第10 議案第108号 令和4年度加古川市水道事業会計補正予算(第2回) / 第11 議案第109号 令和4年度加古川市下水道事業会計補正予算(第2回)
+- 2022-12-09 委員会 建設経済常任委員会 [R041209B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R041209B03.md) 議題: ・議案第108号 令和4年度加古川市水道事業会計補正予算(第2回) / ・議案第109号 令和4年度加古川市下水道事業会計補正予算(第2回)
+- 2022-12-19 本会議 令和 4年第6回定例会 [R041219A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R041219A.md) 議題: 第27 議案第108号 令和4年度加古川市水道事業会計補正予算(第2回) / 第28 議案第109号 令和4年度加古川市下水道事業会計補正予算(第2回)
+- 2023-02-21 本会議 令和 5年第1回定例会 [R050221A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R050221A.md) 議題: 第14 議案第10号 令和4年度加古川市水道事業会計補正予算(第3回) / 第15 議案第11号 令和4年度加古川市下水道事業会計補正予算(第3回) / 第29 議案第22号 令和5年度加古川市水道事業会計予算 / 第30 議案第23号 令和5年度加古川市下水道事業会計予算
+- 2023-02-28 委員会 建設経済常任委員会 [R050228B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R050228B03.md) 議題: ・議案第10号 令和4年度加古川市水道事業会計補正予算(第3回) / ・議案第11号 令和4年度加古川市下水道事業会計補正予算(第3回) / 【上下水道局】 / ・令和5年度上下水道局機構改革について
+- 2023-03-08 本会議 令和 5年第1回定例会 [R050308A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R050308A.md) 議題: 第14 議案第10号 令和4年度加古川市水道事業会計補正予算(第3回) / 第15 議案第11号 令和4年度加古川市下水道事業会計補正予算(第3回) / 第27 議案第22号 令和5年度加古川市水道事業会計予算 / 第28 議案第23号 令和5年度加古川市下水道事業会計予算
+- 2023-03-14 委員会 建設経済常任委員会 [R050314B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R050314B03.md) 議題: ・議案第22号 令和5年度加古川市水道事業会計予算 / ・議案第23号 令和5年度加古川市下水道事業会計予算
+- 2023-03-24 本会議 令和 5年第1回定例会 [R050324A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R050324A.md) 議題: 第31 議案第 22号 令和5年度加古川市水道事業会計予算 / 第32 議案第 23号 令和5年度加古川市下水道事業会計予算
+- 2023-04-21 委員会 建設経済常任委員会 [R050421B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R050421B03.md) 議題: 【上下水道局】
+- 2023-07-20 委員会 建設経済常任委員会 [R050720B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R050720B03.md) 議題: 【上下水道局】 / ・令和5年度上下水道局事業評価の実施結果について / ・水道料金等のキャッシュレス決済の導入について
+- 2023-08-21 委員会 建設経済常任委員会 [R050821B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R050821B03.md) 議題: 【上下水道局】
+- 2023-09-06 本会議 令和 5年第4回定例会 [R050906A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R050906A.md) 議題: 第14 認定第84号 令和4年度加古川市水道事業会計利益の処分及び決算の認定について / 第15 議案第85号 令和4年度加古川市下水道事業会計利益の処分及び決算の認定について / 第27 議案第97号 旧水道局庁舎解体工事請負契約締結のこと
+- 2023-09-07 委員会 建設経済常任委員会 [R050907B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R050907B03.md) 議題: ・議案第97号 旧水道局庁舎解体工事請負契約締結のこと
+- 2023-09-15 委員会 建設経済常任委員会 [R050915B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R050915B03.md) 議題: ・議案第84号 令和4年度加古川市水道事業会計利益の処分及び決算の認定について / ・議案第85号 令和4年度加古川市下水道事業会計利益の処分及び決算の認定について
+- 2023-09-27 本会議 令和 5年第4回定例会 [R050927A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R050927A.md) 議題: 第25 議案第84号 令和4年度加古川市水道事業会計利益の処分及び決算の認定について / 第26 議案第85号 令和4年度加古川市下水道事業会計利益の処分及び決算の認定について / 第28 議案第97号 旧水道局庁舎解体工事請負契約締結のこと
+- 2023-10-20 委員会 建設経済常任委員会 [R051020B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R051020B03.md) 議題: 【上下水道局】 / ・水道メーターの盗難被害の発生について
+- 2023-11-30 本会議 令和 5年第5回定例会 [R051130A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R051130A.md) 議題: 第10 議案第106号 令和5年度加古川市水道事業会計補正予算(第1回) / 第11 議案第107号 令和5年度加古川市下水道事業会計補正予算(第1回)
+- 2023-12-08 委員会 建設経済常任委員会 [R051208B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R051208B03.md) 議題: ・議案第106号 令和5年度加古川市水道事業会計補正予算(第1回) / ・議案第107号 令和5年度加古川市下水道事業会計補正予算(第1回)
+- 2023-12-18 本会議 令和 5年第5回定例会 [R051218A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R051218A.md) 議題: 第39 議案第106号 令和5年度加古川市水道事業会計補正予算(第1回) / 第40 議案第107号 令和5年度加古川市下水道事業会計補正予算(第1回)
+- 2024-01-19 委員会 建設経済常任委員会 [R060119B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R060119B03.md) 議題: 【上下水道局】
+- 2024-02-22 本会議 令和 6年第1回定例会 [R060222A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R060222A.md) 議題: 第12 議案第 9号 令和5年度加古川市水道事業会計補正予算(第2回) / 第13 議案第10号 令和5年度加古川市下水道事業会計補正予算(第2回) / 第25 議案第21号 令和6年度加古川市水道事業会計予算 / 第26 議案第22号 令和6年度加古川市下水道事業会計予算
+- 2024-02-29 委員会 建設経済常任委員会 [R060229B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R060229B03.md) 議題: ・議案第9号 令和5年度加古川市水道事業会計補正予算(第2回) / ・議案第10号 令和5年度加古川市下水道事業会計補正予算(第2回) / 【上下水道局】 / ・令和4年度上下水道事業決算「経営比較分析表」について
+- 2024-03-08 本会議 令和 6年第1回定例会 [R060308A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R060308A.md) 議題: 第10 議案第 9号 令和5年度加古川市水道事業会計補正予算(第2回) / 第11 議案第10号 令和5年度加古川市下水道事業会計補正予算(第2回) / 第22 議案第21号 令和6年度加古川市水道事業会計予算 / 第23 議案第22号 令和6年度加古川市下水道事業会計予算
+- 2024-03-11 本会議 令和 6年第1回定例会 [R060311A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R060311A.md) 議題: 第 7 議案第27号 加古川市長等の損害賠償責任の上限を定める条例及び加古川市水道事業及び下水道事業の設置等に関する条例の一部を改正する条例を定めること
+- 2024-03-12 委員会 総務教育常任委員会 [R060312B02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R060312B02.md) 議題: ・議案第27号 加古川市長等の損害賠償責任の上限を定める条例及び加古川市水道事 / 業及び下水道事業の設置等に関する条例の一部を改正する条例を定め
+- 2024-03-14 委員会 建設経済常任委員会 [R060314B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R060314B03.md) 議題: ・議案第21号 令和6年度加古川市水道事業会計予算 / ・議案第22号 令和6年度加古川市下水道事業会計予算
+- 2024-03-25 本会議 令和 6年第1回定例会 [R060325A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R060325A.md) 議題: 第 7 議案第 27号 加古川市長等の損害賠償責任の上限を定める条例及び加古川市水道事業及び下水道事業の設置等に関する条例の一部を改正する条例を定めること / 第31 議案第 21号 令和6年度加古川市水道事業会計予算 / 第32 議案第 22号 令和6年度加古川市下水道事業会計予算
+- 2024-04-19 委員会 建設経済常任委員会 [R060419B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R060419B03.md) 議題: 【上下水道局】 / ・「加古川市水道ビジョン2028」と「加古川市下水道ビジョン2028」の中間検証結果について
+- 2024-07-19 委員会 建設経済常任委員会 [R060719B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R060719B03.md) 議題: 【上下水道局】 / ・令和6年度上下水道局事業評価の実施結果について
+- 2024-08-21 委員会 産業環境常任委員会 [R060821B10](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R060821B10.md) 議題: 【上下水道局】
+- 2024-09-11 本会議 令和 6年第4回定例会 [R060911A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R060911A.md) 議題: 第14 認定第60号 令和5年度加古川市水道事業会計利益の処分及び決算の認定について / 第15 議案第61号 令和5年度加古川市下水道事業会計利益の処分及び決算の認定について / 第24 議案第70号 令和6年度加古川市水道事業会計補正予算(第1回)
+- 2024-09-12 委員会 産業環境常任委員会 [R060912B10](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R060912B10.md) 議題: ・議案第70号 令和6年度加古川市水道事業会計補正予算(第1回)
+- 2024-09-24 委員会 産業環境常任委員会 [R060924B10](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R060924B10.md) 議題: ・議案第60号 令和5年度加古川市水道事業会計利益の処分及び決算の認定について / ・議案第61号 令和5年度加古川市下水道事業会計利益の処分及び決算の認定について
+- 2024-10-03 本会議 令和 6年第4回定例会 [R061003A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R061003A.md) 議題: 第16 議案第70号 令和6年度加古川市水道事業会計補正予算(第1回) / 第27 議案第60号 令和5年度加古川市水道事業会計利益の処分及び決算の認定について / 第28 議案第61号 令和5年度加古川市下水道事業会計利益の処分及び決算の認定について
+- 2024-12-04 本会議 令和 6年第5回定例会 [R061204A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R061204A.md) 議題: 第11 議案第86号 令和6年度加古川市水道事業会計補正予算(第2回) / 第12 議案第87号 令和6年度加古川市下水道事業会計補正予算(第1回)
+- 2024-12-12 委員会 産業環境常任委員会 [R061212B10](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R061212B10.md) 議題: ・議案第86号 令和6年度加古川市水道事業会計補正予算(第2回) / ・議案第87号 令和6年度加古川市下水道事業会計補正予算(第1回)
+- 2024-12-20 本会議 令和 6年第5回定例会 [R061220A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R061220A.md) 議題: 第17 議案第 86号 令和6年度加古川市水道事業会計補正予算(第2回) / 第18 議案第 87号 令和6年度加古川市下水道事業会計補正予算(第1回) / 第28 議案第105号 令和6年度加古川市水道事業会計補正予算(第3回) / 第29 議案第106号 令和6年度加古川市下水道事業会計補正予算(第2回)
+- 2024-12-20 委員会 産業環境常任委員会 [R061220B10](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R061220B10.md) 議題: ・議案第105号 令和6年度加古川市水道事業会計補正予算(第3回) / ・議案第106号 令和6年度加古川市下水道事業会計補正予算(第2回)
+- 2025-02-20 本会議 令和 7年第1回定例会 [R070220A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R070220A.md) 議題: 第11 議案第 8号 令和6年度加古川市水道事業会計補正予算(第4回) / 第12 議案第 9号 令和6年度加古川市下水道事業会計補正予算(第3回) / 第25 議案第20号 令和7年度加古川市水道事業会計予算 / 第26 議案第21号 令和7年度加古川市下水道事業会計予算
+- 2025-02-27 委員会 産業環境常任委員会 [R070227B10](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R070227B10.md) 議題: ・議案第8号 令和6年度加古川市水道事業会計補正予算(第4回) / ・議案第9号 令和6年度加古川市下水道事業会計補正予算(第3回) / 【上下水道局】 / ・令和5年度上下水道事業決算「経営比較分析表」について
+- 2025-03-07 本会議 令和 7年第1回定例会 [R070307A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R070307A.md) 議題: 第11 議案第 8号 令和6年度加古川市水道事業会計補正予算(第4回) / 第12 議案第 9号 令和6年度加古川市下水道事業会計補正予算(第3回) / 第24 議案第20号 令和7年度加古川市水道事業会計予算 / 第25 議案第21号 令和7年度加古川市下水道事業会計予算
+- 2025-03-10 本会議 令和 7年第1回定例会 [R070310A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R070310A.md) 議題: 第15 議案第34号 加古川市水道事業の布設工事監督者の配置基準及び資格基準並びに水道技術管理者の資格基準を定める条例の一部を改正する条例を定めること
+- 2025-03-13 委員会 産業環境常任委員会 [R070313B10](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R070313B10.md) 議題: ・議案第34号 加古川市水道事業の布設工事監督者の配置基準及び資格基準並びに水道技術 / ・議案第20号 令和7年度加古川市水道事業会計予算 / ・議案第21号 令和7年度加古川市下水道事業会計予算
+- 2025-03-24 本会議 令和 7年第1回定例会 [R070324A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R070324A.md) 議題: 第18 議案第34号 加古川市水道事業の布設工事監督者の配置基準及び資格基準並びに水道技術管理者の資格基準を定める条例の一部を改正する条例を定めること / 第29 議案第20号 令和7年度加古川市水道事業会計予算 / 第30 議案第21号 令和7年度加古川市下水道事業会計予算
+- 2025-04-21 委員会 産業環境常任委員会 [R070421B10](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R070421B10.md) 議題: 【上下水道局】 / ・加古川市上下水道事業経営戦略の改定について
+- 2025-05-21 委員会 産業環境常任委員会 [R070521B10](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R070521B10.md) 議題: 【上下水道局】 / ・平岡町新在家地区の水道管布設替工事現場における水の噴出事案について
+- 2025-07-18 委員会 産業環境常任委員会 [R070718B10](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R070718B10.md) 議題: 【上下水道局】 / ・令和7年度上下水道局事業評価の実施結果について
+- 2025-08-21 委員会 産業環境常任委員会 [R070821B10](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R070821B10.md) 議題: 【上下水道局】
+- 2025-09-04 本会議 令和 7年第4回定例会 [R070904A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R070904A.md) 議題: 第14 議案第57号 令和6年度加古川市水道事業会計利益の処分及び決算の認定について / 第15 議案第58号 令和6年度加古川市下水道事業会計利益の処分及び決算の認定について / 第27 議案第70号 加古川市水道事業給水条例の一部を改正する条例を定めること / 第28 議案第71号 加古川市下水道条例の一部を改正する条例を定めること
+- 2025-09-05 委員会 産業環境常任委員会 [R070905B10](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R070905B10.md) 議題: ・議案第70号 加古川市水道事業給水条例の一部を改正する条例を定めること / ・議案第71号 加古川市下水道条例の一部を改正する条例を定めること
+- 2025-09-16 委員会 産業環境常任委員会 [R070916B10](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R070916B10.md) 議題: ・議案第57号 令和6年度加古川市水道事業会計利益の処分及び決算の認定について / ・議案第58号 令和6年度加古川市下水道事業会計利益の処分及び決算の認定について
+- 2025-09-26 本会議 令和 7年第4回定例会 [R070926A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R070926A.md) 議題: 第 7 議案第70号 加古川市水道事業給水条例の一部を改正する条例を定めること / 第 8 議案第71号 加古川市下水道条例の一部を改正する条例を定めること / 第28 議案第57号 令和6年度加古川市水道事業会計利益の処分及び決算の認定について / 第29 議案第58号 令和6年度加古川市下水道事業会計利益の処分及び決算の認定について
+- 2025-10-21 委員会 産業環境常任委員会 [R071021B10](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R071021B10.md) 議題: 【上下水道局】
+- 2025-12-03 本会議 令和 7年第5回定例会 [R071203A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R071203A.md) 議題: 第11 議案第 88号 令和7年度加古川市水道事業会計補正予算(第1回) / 第12 議案第 89号 令和7年度加古川市下水道事業会計補正予算(第1回)
+- 2025-12-11 委員会 産業環境常任委員会 [R071211B10](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R071211B10.md) 議題: ・議案第88号 令和7年度加古川市水道事業会計補正予算(第1回) / ・議案第89号 令和7年度加古川市下水道事業会計補正予算(第1回)
+- 2025-12-19 本会議 令和 7年第5回定例会 [R071219A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R071219A.md) 議題: 第37 議案第 88号 令和7年度加古川市水道事業会計補正予算(第1回) / 第38 議案第 89号 令和7年度加古川市下水道事業会計補正予算(第1回)
+- 2026-01-21 委員会 産業環境常任委員会 [R080121B10](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R080121B10.md) 議題: 【上下水道局】
+- 2026-02-20 本会議 令和 8年第1回定例会 [R080220A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R080220A.md) 議題: 第14 議案第10号 令和7年度加古川市水道事業会計補正予算(第2回) / 第15 議案第11号 令和7年度加古川市下水道事業会計補正予算(第2回) / 第28 議案第22号 令和8年度加古川市水道事業会計予算 / 第29 議案第23号 令和8年度加古川市下水道事業会計予算
+- 2026-02-27 委員会 産業環境常任委員会 [R080227B10](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R080227B10.md) 議題: ・議案第10号 令和7年度加古川市水道事業会計補正予算(第2回) / ・議案第11号 令和7年度加古川市下水道事業会計補正予算(第2回) / 【上下水道局】 / ・令和8年度上下水道局機構改革について
+- 2026-03-09 本会議 令和 8年第1回定例会 [R080309A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R080309A.md) 議題: 第11 議案第10号 令和7年度加古川市水道事業会計補正予算(第2回) / 第12 議案第11号 令和7年度加古川市下水道事業会計補正予算(第2回) / 第24 議案第22号 令和8年度加古川市水道事業会計予算 / 第25 議案第23号 令和8年度加古川市下水道事業会計予算
+- 2026-03-13 委員会 産業環境常任委員会 [R080313B10](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R080313B10.md) 議題: ・議案第22号 令和8年度加古川市水道事業会計予算 / ・議案第23号 令和8年度加古川市下水道事業会計予算
+- 2026-03-24 本会議 令和 8年第1回定例会 [R080324A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R080324A.md) 議題: 第25 議案第22号 令和8年度加古川市水道事業会計予算 / 第26 議案第23号 令和8年度加古川市下水道事業会計予算
+- 2026-04-21 委員会 産業環境常任委員会 [R080421B10](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R080421B10.md) 議題: 【上下水道局】
+- 2026-05-29 本会議 令和 8年第2回定例会 [R080529A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R080529A.md) 議題: 第 6 議案第46号 加古川市長等の損害賠償責任の上限を定める条例及び加古川市水道事業及び下水道事業の設置等に関する条例の一部を改正する条例を定めること
+- 2026-06-02 委員会 総務常任委員会 [R080602B08](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R080602B08.md) 議題: ・議案第46号 加古川市長等の損害賠償責任の上限を定める条例及び加古川市水道事業及び / 下水道事業の設置等に関する条例の一部を改正する条例を定めること
+- 2026-06-05 本会議 令和 8年第2回定例会 [R080605A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R080605A.md) 議題: 第 4 議案第46号 加古川市長等の損害賠償責任の上限を定める条例及び加古川市水道事業及び下水道事業の設置等に関する条例の一部を改正する条例を定めること
+### 一般質問・代表質問 28 件
+- 2022-09-08 山﨑兼次 一般質問 [R040908A-05](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R040908A-05.md) 3回
+- 2023-03-02 玉川英樹 代表質問 [R050302A-01](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R050302A-01.md) 2回
+- 2023-03-06 松本裕之 一般質問 [R050306A-07](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R050306A-07.md) 2回
+- 2023-06-06 山本一郎 一般質問 [R050606A-06](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R050606A-06.md) 26回
+- 2023-06-08 立花俊治 一般質問 [R050608A-06](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R050608A-06.md) 11回
+- 2023-09-11 岩本泰典 一般質問 [R050911A-02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R050911A-02.md) 2回
+- 2023-09-12 柘植厚人 一般質問 [R050912A-01](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R050912A-01.md) 2回
+- 2023-09-12 西村雅文 一般質問 [R050912A-03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R050912A-03.md) 30回
+- 2023-12-01 柘植厚人 一般質問 [R051201A-07](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R051201A-07.md) 12回
+- 2024-03-04 玉川英樹 代表質問 [R060304A-01](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R060304A-01.md) 24回
+- 2024-03-04 相良大悟 代表質問 [R060304A-02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R060304A-02.md) 2回
+- 2024-03-05 山本一郎 一般質問 [R060305A-04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R060305A-04.md) 3回
+- 2024-03-05 清水玲子 一般質問 [R060305A-05](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R060305A-05.md) 68回
+- 2024-06-07 織田正樹 一般質問 [R060607A-06](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R060607A-06.md) 2回
+- 2024-09-18 谷真康 一般質問 [R060918A-01](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R060918A-01.md) 12回
+- 2024-12-05 小林直樹 一般質問 [R061205A-01](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R061205A-01.md) 28回
+- 2024-12-05 稲次誠 一般質問 [R061205A-02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R061205A-02.md) 98回
+- 2025-03-03 山本賢吾 代表質問 [R070303A-01](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R070303A-01.md) 3回
+- 2025-03-05 桃井祥子 一般質問 [R070305A-06](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R070305A-06.md) 49回
+- 2025-06-04 山本一郎 一般質問 [R070604A-01](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R070604A-01.md) 81回
+- 2025-06-04 織田正樹 一般質問 [R070604A-02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R070604A-02.md) 85回
+- 2025-06-04 東田寿啓 一般質問 [R070604A-03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R070604A-03.md) 8回
+- 2025-09-09 木谷万里 一般質問 [R070909A-03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R070909A-03.md) 10回
+- 2025-09-10 玉川英樹 一般質問 [R070910A-01](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R070910A-01.md) 17回
+- 2025-09-10 東田寿啓 一般質問 [R070910A-04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R070910A-04.md) 128回
+- 2025-09-10 橋本和彦 一般質問 [R070910A-05](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R070910A-05.md) 11回
+- 2025-09-10 森田俊和 一般質問 [R070910A-08](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R070910A-08.md) 2回
+- 2026-03-05 松本裕之 一般質問 [R080305A-06](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R080305A-06.md) 4回
+### 委員会・協議会の記録 46 件
+- 2022-08-19 建設経済常任委員会 [R040819B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R040819B03.md) 35回(要点筆記)
+- 2022-09-15 建設経済常任委員会 [R040915B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R040915B03.md) 27回(要点筆記)
+- 2022-12-09 建設経済常任委員会 [R041209B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R041209B03.md) 9回(要点筆記)
+- 2023-01-19 福祉環境常任委員会 [R050119B04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R050119B04.md) 50回(要点筆記)
+- 2023-02-28 建設経済常任委員会 [R050228B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R050228B03.md) 41回(要点筆記)
+- 2023-03-10 総務教育常任委員会 [R050310B02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R050310B02.md) 6回(要点筆記)
+- 2023-03-14 建設経済常任委員会 [R050314B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R050314B03.md) 62回(要点筆記)
+- 2023-04-21 建設経済常任委員会 [R050421B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R050421B03.md) 21回(要点筆記)
+- 2023-07-20 建設経済常任委員会 [R050720B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R050720B03.md) 28回(要点筆記)
+- 2023-08-21 建設経済常任委員会 [R050821B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R050821B03.md) 21回(要点筆記)
+- 2023-09-07 建設経済常任委員会 [R050907B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R050907B03.md) 12回(要点筆記)
+- 2023-09-13 総務教育常任委員会 [R050913B02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R050913B02.md) 23回(要点筆記)
+- 2023-09-15 建設経済常任委員会 [R050915B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R050915B03.md) 30回(要点筆記)
+- 2023-10-20 建設経済常任委員会 [R051020B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R051020B03.md) 19回(要点筆記)
+- 2023-12-08 建設経済常任委員会 [R051208B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R051208B03.md) 9回(要点筆記)
+- 2024-01-19 建設経済常任委員会 [R060119B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R060119B03.md) 10回(要点筆記)
+- 2024-02-29 総務教育常任委員会 [R060229B02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R060229B02.md) 9回(要点筆記)
+- 2024-02-29 建設経済常任委員会 [R060229B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R060229B03.md) 31回(要点筆記)
+- 2024-03-12 総務教育常任委員会 [R060312B02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R060312B02.md) 11回(要点筆記)
+- 2024-03-14 建設経済常任委員会 [R060314B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R060314B03.md) 10回(要点筆記)
+- 2024-04-19 建設経済常任委員会 [R060419B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R060419B03.md) 65回(要点筆記)
+- 2024-07-19 建設経済常任委員会 [R060719B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R060719B03.md) 22回(要点筆記)
+- 2024-08-19 総務常任委員会 [R060819B08](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R060819B08.md) 5回(要点筆記)
+- 2024-08-21 産業環境常任委員会 [R060821B10](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R060821B10.md) 16回(要点筆記)
+- 2024-09-12 産業環境常任委員会 [R060912B10](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R060912B10.md) 6回(要点筆記)
+- 2024-09-24 産業環境常任委員会 [R060924B10](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R060924B10.md) 22回(要点筆記)
+- 2024-12-12 産業環境常任委員会 [R061212B10](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R061212B10.md) 9回(要点筆記)
+- 2024-12-20 産業環境常任委員会 [R061220B10](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R061220B10.md) 9回(要点筆記)
+- 2025-02-27 産業環境常任委員会 [R070227B10](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R070227B10.md) 47回(要点筆記)
+- 2025-03-11 総務常任委員会 [R070311B08](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R070311B08.md) 6回(要点筆記)
+- 2025-03-13 産業環境常任委員会 [R070313B10](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R070313B10.md) 40回(要点筆記)
+- 2025-04-21 産業環境常任委員会 [R070421B10](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R070421B10.md) 57回(要点筆記)
+- 2025-05-21 産業環境常任委員会 [R070521B10](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R070521B10.md) 22回(要点筆記)
+- 2025-07-18 産業環境常任委員会 [R070718B10](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R070718B10.md) 20回(要点筆記)
+- 2025-08-21 産業環境常任委員会 [R070821B10](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R070821B10.md) 6回(要点筆記)
+- 2025-09-05 産業環境常任委員会 [R070905B10](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R070905B10.md) 11回(要点筆記)
+- 2025-09-11 総務常任委員会 [R070911B08](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R070911B08.md) 17回(要点筆記)
+- 2025-09-16 産業環境常任委員会 [R070916B10](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R070916B10.md) 35回(要点筆記)
+- 2025-10-21 産業環境常任委員会 [R071021B10](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R071021B10.md) 20回(要点筆記)
+- 2025-12-11 産業環境常任委員会 [R071211B10](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R071211B10.md) 28回(要点筆記)
+- 2025-12-19 福祉教育常任委員会 [R071219B09](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R071219B09.md) 6回(要点筆記)
+- 2026-01-21 産業環境常任委員会 [R080121B10](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R080121B10.md) 16回(要点筆記)
+- 2026-02-27 産業環境常任委員会 [R080227B10](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R080227B10.md) 70回(要点筆記)
+- 2026-03-13 産業環境常任委員会 [R080313B10](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R080313B10.md) 46回(要点筆記)
+- 2026-04-21 産業環境常任委員会 [R080421B10](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R080421B10.md) 12回(要点筆記)
+- 2026-06-02 総務常任委員会 [R080602B08](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R080602B08.md) 9回(要点筆記)
+### 本会議の日(語が多く出る日。一般質問の日は複数の質問を含みます) 38 日
+- 2022-09-06 令和 4年第4回定例会 第1号 [R040906A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R040906A.md) 16回
+- 2022-09-28 令和 4年第4回定例会 第5号 [R040928A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R040928A.md) 18回
+- 2022-12-01 令和 4年第6回定例会 第1号 [R041201A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R041201A.md) 17回
+- 2023-02-21 令和 5年第1回定例会 第1号 [R050221A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R050221A.md) 47回
+- 2023-03-08 令和 5年第1回定例会 第5号 [R050308A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R050308A.md) 17回
+- 2023-03-24 令和 5年第1回定例会 第7号 [R050324A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R050324A.md) 31回
+- 2023-06-06 令和 5年第2回定例会 第1号 [R050606A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R050606A.md) 33回
+- 2023-06-08 令和 5年第2回定例会 第3号 [R050608A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R050608A.md) 13回
+- 2023-09-06 令和 5年第4回定例会 第1号 [R050906A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R050906A.md) 19回
+- 2023-09-12 令和 5年第4回定例会 第4号 [R050912A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R050912A.md) 34回
+- 2023-09-27 令和 5年第4回定例会 第5号 [R050927A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R050927A.md) 20回
+- 2023-11-30 令和 5年第5回定例会 第1号 [R051130A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R051130A.md) 22回
+- 2023-12-01 令和 5年第5回定例会 第2号 [R051201A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R051201A.md) 13回
+- 2024-02-22 令和 6年第1回定例会 第1号 [R060222A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R060222A.md) 50回
+- 2024-03-04 令和 6年第1回定例会 第2号 [R060304A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R060304A.md) 26回
+- 2024-03-05 令和 6年第1回定例会 第3号 [R060305A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R060305A.md) 72回
+- 2024-03-08 令和 6年第1回定例会 第5号 [R060308A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R060308A.md) 22回
+- 2024-03-25 令和 6年第1回定例会 第7号 [R060325A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R060325A.md) 27回
+- 2024-09-11 令和 6年第4回定例会 第1号 [R060911A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R060911A.md) 24回
+- 2024-09-18 令和 6年第4回定例会 第4号 [R060918A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R060918A.md) 17回
+- 2024-10-03 令和 6年第4回定例会 第5号 [R061003A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R061003A.md) 17回
+- 2024-12-04 令和 6年第5回定例会 第1号 [R061204A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R061204A.md) 17回
+- 2024-12-05 令和 6年第5回定例会 第2号 [R061205A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R061205A.md) 120回
+- 2024-12-20 令和 6年第5回定例会 第4号 [R061220A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R061220A.md) 31回
+- 2025-02-20 令和 7年第1回定例会 第1号 [R070220A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R070220A.md) 49回
+- 2025-03-05 令和 7年第1回定例会 第4号 [R070305A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R070305A.md) 51回
+- 2025-03-07 令和 7年第1回定例会 第5号 [R070307A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R070307A.md) 13回
+- 2025-03-24 令和 7年第1回定例会 第7号 [R070324A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R070324A.md) 27回
+- 2025-06-04 令和 7年第2回定例会 第2号 [R070604A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R070604A.md) 172回
+- 2025-09-04 令和 7年第4回定例会 第1号 [R070904A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R070904A.md) 40回
+- 2025-09-09 令和 7年第4回定例会 第3号 [R070909A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R070909A.md) 15回
+- 2025-09-10 令和 7年第4回定例会 第4号 [R070910A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R070910A.md) 155回
+- 2025-09-26 令和 7年第4回定例会 第5号 [R070926A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R070926A.md) 36回
+- 2025-12-03 令和 7年第5回定例会 第1号 [R071203A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R071203A.md) 20回
+- 2025-12-19 令和 7年第5回定例会 第4号 [R071219A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R071219A.md) 14回
+- 2026-02-20 令和 8年第1回定例会 第1号 [R080220A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R080220A.md) 36回
+- 2026-03-09 令和 8年第1回定例会 第5号 [R080309A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R080309A.md) 29回
+- 2026-03-24 令和 8年第1回定例会 第7号 [R080324A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R080324A.md) 23回
+
+## 令和8年7月〜(現任期)
+
+### 議題(件名)に出る会議日 2 日
+- 2026-09-01 本会議 令和 8年第4回定例会 [R080901A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2026-07/plenary/R080901A.md) 議題: 第14 議案第79号 令和7年度加古川市水道事業会計利益の処分及び決算の認定について / 第15 議案第80号 令和7年度加古川市下水道事業会計利益の処分及び決算の認定について
+- 2026-09-24 本会議 令和 8年第4回定例会 [R080924A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2026-07/plenary/R080924A.md) 議題: 第25 議案第79号 令和7年度加古川市水道事業会計利益の処分及び決算の認定について / 第26 議案第80号 令和7年度加古川市下水道事業会計利益の処分及び決算の認定について
+### 一般質問・代表質問 2 件
+- 2026-09-04 稲次誠 一般質問 [R080904A-07](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2026-07/q/R080904A-07.md) 30回
+- 2026-09-07 芦田伸一 一般質問 [R080907A-03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2026-07/q/R080907A-03.md) 113回
+### 本会議の日(語が多く出る日。一般質問の日は複数の質問を含みます) 4 日
+- 2026-09-01 令和 8年第4回定例会 第1号 [R080901A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2026-07/plenary/R080901A.md) 16回
+- 2026-09-04 令和 8年第4回定例会 第3号 [R080904A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2026-07/plenary/R080904A.md) 32回
+- 2026-09-07 令和 8年第4回定例会 第4号 [R080907A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2026-07/plenary/R080907A.md) 111回
+- 2026-09-24 令和 8年第4回定例会 第5号 [R080924A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2026-07/plenary/R080924A.md) 25回
+

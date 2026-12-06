@@ -1,0 +1,49 @@
+# 話題: 熱中症・猛暑対策
+
+- 検索に使った語(どれか1つでも本文に出れば該当): 熱中症、猛暑、エアコン
+- これは語の一致による機械的な一覧です。要約・評価・AIの解釈は入っていません。語を含まない言い換えの発言は拾えていません。
+- 数字は、本文にその語(上のどれか)が出る回数です。質問は2回以上、委員会は5回以上、本会議の日は12回以上のものを載せています。
+- 並びは日付順です。リンク先が本文の全文です。
+
+## 前任期(令和4年7月〜令和8年7月)
+
+### 一般質問・代表質問 12 件
+- 2022-09-08 木谷万里 一般質問 [R040908A-06](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R040908A-06.md) 27回
+- 2022-09-12 藤原みつえ 一般質問 [R040912A-04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R040912A-04.md) 2回
+- 2022-12-02 松本裕之 一般質問 [R041202A-04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R041202A-04.md) 14回
+- 2023-09-08 山本一郎 一般質問 [R050908A-05](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R050908A-05.md) 4回
+- 2024-03-04 玉川英樹 代表質問 [R060304A-01](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R060304A-01.md) 3回
+- 2024-03-04 渡辺征爾 代表質問 [R060304A-03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R060304A-03.md) 4回
+- 2024-09-18 立花俊治 一般質問 [R060918A-02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R060918A-02.md) 2回
+- 2025-03-03 相良大悟 代表質問 [R070303A-02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R070303A-02.md) 11回
+- 2025-03-05 柘植厚人 一般質問 [R070305A-01](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R070305A-01.md) 4回
+- 2025-03-05 井上恭子 一般質問 [R070305A-02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R070305A-02.md) 3回
+- 2025-09-08 谷真康 一般質問 [R070908A-06](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R070908A-06.md) 68回
+- 2026-06-01 藤原みつえ 一般質問 [R080601A-05](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R080601A-05.md) 2回
+### 委員会・協議会の記録 11 件
+- 2022-10-31 福祉環境常任委員会 [R041031B04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R041031B04.md) 8回(要点筆記)
+- 2023-03-13 福祉環境常任委員会 [R050313B04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R050313B04.md) 14回(要点筆記)
+- 2023-05-18 福祉環境常任委員会 [R050518B04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R050518B04.md) 6回(要点筆記)
+- 2023-09-14 福祉環境常任委員会 [R050914B04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R050914B04.md) 5回(要点筆記)
+- 2024-09-12 福祉教育常任委員会 [R060912B09](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R060912B09.md) 11回(要点筆記)
+- 2024-09-20 福祉教育常任委員会 [R060920B09](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R060920B09.md) 9回(要点筆記)
+- 2025-06-09 福祉教育常任委員会 [R070609B09](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R070609B09.md) 8回(要点筆記)
+- 2025-09-11 総務常任委員会 [R070911B08](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R070911B08.md) 8回(要点筆記)
+- 2025-10-20 福祉教育常任委員会 [R071020B09](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R071020B09.md) 14回(要点筆記)
+- 2026-03-12 福祉教育常任委員会 [R080312B09](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R080312B09.md) 7回(要点筆記)
+- 2026-03-13 産業環境常任委員会 [R080313B10](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R080313B10.md) 6回(要点筆記)
+### 本会議の日(語が多く出る日。一般質問の日は複数の質問を含みます) 3 日
+- 2022-09-08 令和 4年第4回定例会 第2号 [R040908A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R040908A.md) 26回
+- 2022-12-02 令和 4年第6回定例会 第2号 [R041202A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R041202A.md) 14回
+- 2025-09-08 令和 7年第4回定例会 第2号 [R070908A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R070908A.md) 65回
+
+## 令和8年7月〜(現任期)
+
+### 一般質問・代表質問 2 件
+- 2026-09-03 織田正樹 代表質問 [R080903A-01](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2026-07/q/R080903A-01.md) 2回
+- 2026-09-04 東田寿啓 一般質問 [R080904A-04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2026-07/q/R080904A-04.md) 61回
+### 委員会・協議会の記録 1 件
+- 2026-08-20 福祉教育常任委員会 [R080820B09](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2026-07/committee/R080820B09.md) 8回(要点筆記)
+### 本会議の日(語が多く出る日。一般質問の日は複数の質問を含みます) 1 日
+- 2026-09-04 令和 8年第4回定例会 第3号 [R080904A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2026-07/plenary/R080904A.md) 60回
+

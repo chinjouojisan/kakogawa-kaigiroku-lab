@@ -3,6 +3,7 @@
 
 ## 資料の場所(すべて絶対URLです。そのまま開いてください)
 - 全期の入口: https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/index.md
+- 話題ページの入口(最初に見る): https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/index.md (話題ごとに、質問・委員会・請願や議案の件名・本会議の日を日付順に並べてあります)
 - 全期の語索引の入口: https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/term/index.md (各文字のページへのリンクつき)
 - 年別: https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/years/2022.md 、 https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/years/2023.md 、 https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/years/2024.md 、 https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/years/2025.md 、 https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/years/2026.md
 - 議案(年別): https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/bills/2022.md 、 https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/bills/2023.md 、 https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/bills/2024.md 、 https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/bills/2025.md 、 https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/bills/2026.md
@@ -10,7 +11,7 @@
 - 以降の資料内のリンクも、すべて絶対URLです。開けないときは、同じ内容を https://chinjouojisan.github.io/kakogawa-kaigiroku-lab/<同じパス> (GitHub Pages)でも開けます。
 
 1. 最初に index.md を読みます。期ごと(約4年)にパックが分かれているので、探す期が決まっていなければ、全期を対象にします。
-2. 話題や語で探すとき: term/index.md から、その語の最初の1文字のページ(term/<文字>.md)を開きます。期別に、その語が出る質問が分かります(例:「福祉避難所」なら term/福.md)。見つからなければ、近い語も試します。年別の years/<年>.md は、その年の全質問を1行ずつ(頻出語つき)見渡せます。
+2. 話題や語で探すとき: まず topic/index.md に、その話題のページがあるか確かめます。あれば、そのページに質問・委員会・請願や議案の件名が日付順に並んでいるので、そこから全文を開きます。ない話題は、term/index.md から、その語の最初の1文字のページ(term/<文字>.md)を開きます。期別に、その語が出る質問が分かります(例:「福祉避難所」なら term/福.md)。見つからなければ、近い語も試します。年別の years/<年>.md は、その年の全質問を1行ずつ(頻出語つき)見渡せます。
 3. 議案や審議を探すとき: bills/<年>.md(議事日程に載った議案・報告などの件名と日付)で件名を探し、日付のリンク先(本会議の全文)を開きます。委員会の審議は、years/<年>.md の会議日(議題つき)から、委員会の全文を開きます。
 4. 議員で探すとき: members/<ID>.md で、全期の質問と委員会が分かります。人物IDは、期をまたいで同じ人です。
 5. 答えは、読んだ本文にあることだけで作ります。本文にないことは「この資料では確認できません」と答えます。推測や一般知識で補いません。

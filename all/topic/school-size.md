@@ -1,0 +1,32 @@
+# 話題: 学校規模・少人数学級・統廃合
+
+- 検索に使った語(どれか1つでも本文に出れば該当): 統廃合、少人数学級、適正規模、学校再編
+- これは語の一致による機械的な一覧です。要約・評価・AIの解釈は入っていません。語を含まない言い換えの発言は拾えていません。
+- 数字は、本文にその語(上のどれか)が出る回数です。質問は2回以上、委員会は5回以上、本会議の日は12回以上のものを載せています。
+- 並びは日付順です。リンク先が本文の全文です。
+
+## 前任期(令和4年7月〜令和8年7月)
+
+### 議題(件名)に出る会議日 4 日
+- 2022-09-07 委員会 総務教育常任委員会 [R040907B02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R040907B02.md) 議題: ・請願第2号 少人数学級・教職員定数の改善及び義務教育費国庫負担制度2分の1復元に
+- 2022-09-28 本会議 令和 4年第4回定例会 [R040928A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R040928A.md) 議題: 第 3 請願・請願第2号少人数学級・教職員定数の改善及び義務教育費国庫負担制度2分の1復元に関する件・請願第3号小・中学校・養護学校の全児童・生徒の給食費を無償化することを求める請願書・請願第4号消費税インボイス制度の実施中止を求める意見書の提出を求める請願
+- 2023-09-07 委員会 総務教育常任委員会 [R050907B02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R050907B02.md) 議題: ・請願第3号 少人数学級・教職員定数の改善及び義務教育費国庫負担制度2分の1復元に
+- 2023-09-27 本会議 令和 5年第4回定例会 [R050927A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R050927A.md) 議題: 第 3 請願・請願第3号少人数学級・教職員定数の改善及び義務教育費国庫負担制度2分の1復元に関する件・請願第4号インボイス制度の実施延期を求める意見書を政府に提出することを求める・請願第5号現行の健康保険証を存続するよう国に意見書をあげることを求める請願書
+### 一般質問・代表質問 10 件
+- 2022-09-09 山本賢吾 一般質問 [R040909A-05](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R040909A-05.md) 7回
+- 2023-03-06 山本一郎 一般質問 [R050306A-06](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R050306A-06.md) 2回
+- 2024-03-06 立花俊治 一般質問 [R060306A-04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R060306A-04.md) 12回
+- 2024-09-13 山本賢吾 代表質問 [R060913A-01](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R060913A-01.md) 14回
+- 2024-09-13 清水玲子 一般質問 [R060913A-07](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R060913A-07.md) 2回
+- 2025-03-03 山本賢吾 代表質問 [R070303A-01](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R070303A-01.md) 3回
+- 2025-03-04 岩本泰典 一般質問 [R070304A-07](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R070304A-07.md) 4回
+- 2025-09-08 織田正樹 代表質問 [R070908A-01](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R070908A-01.md) 4回
+- 2026-03-03 山本賢吾 代表質問 [R080303A-01](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R080303A-01.md) 2回
+- 2026-03-03 柘植厚人 代表質問 [R080303A-05](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R080303A-05.md) 2回
+### 委員会・協議会の記録 3 件
+- 2022-09-07 総務教育常任委員会 [R040907B02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R040907B02.md) 6回(要点筆記)
+- 2023-01-18 総務教育常任委員会 [R050118B02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R050118B02.md) 6回(要点筆記)
+- 2024-12-10 総務常任委員会 [R061210B08](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R061210B08.md) 5回(要点筆記)
+### 本会議の日(語が多く出る日。一般質問の日は複数の質問を含みます) 1 日
+- 2024-09-13 令和 6年第4回定例会 第2号 [R060913A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R060913A.md) 15回
+
