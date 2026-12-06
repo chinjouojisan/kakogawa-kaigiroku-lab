@@ -176,7 +176,7 @@ T = ["# 全期の語索引の入口(先頭の1文字ごとのページ)\n",
      f"ページの場所は {BASE}/all/term/<語の最初の1文字>.md です(例: 「福祉避難所」なら {BASE}/all/term/{quote('福')}.md)。\n",
      "語の一部(例:「避難所」)は、その語を含む長い語(例:「福祉避難所」)が別の文字のページにあります。近い語も試してください。\n",
      "本文で2回以上出る語だけを載せています。一般質問・代表質問が対象で、委員会・議案は含みません(議案は bills/<年>.md、会議日は years/<年>.md から探します)。\n",
-     "## ページがある文字(括弧内は語の数)\n", "、".join(f"{ch}({n})" for ch, n in SH)]
+     "## ページがある文字(括弧内は語の数)\n", "、".join(f"[{ch}]({quote(ch)}.md)({n})" for ch, n in SH)]
 (out / "term" / "index.md").write_text("\n".join(T) + "\n", encoding="utf-8")
 
 # ---- 議員ごと(人物IDで期をまたぐ) ----
@@ -226,8 +226,18 @@ for mid, p in sorted(people.items(), key=lambda x: names.get(x[0], x[0])):
 I += ["", "## 使い方", "- [AI向けの使い方](README_FOR_AI.md)"]
 (out / "index.md").write_text("\n".join(I) + "\n", encoding="utf-8")
 
+PAGES = f"https://{a.repo.split('/')[0]}.github.io/{a.repo.split('/')[1]}"
 G = f"""# AI向けの使い方({a.city}議会データパック 全期の入口)
 あなたはこの資料を読んで、市民の質問に答えます。次の決まりを守ってください。
+
+## 資料の場所(すべて絶対URLです。そのまま開いてください)
+- 全期の入口: {PAGES}/all/index.md
+- 全期の語索引の入口: {PAGES}/all/term/index.md (各文字のページへのリンクつき)
+- 年別: {PAGES}/all/years/2022.md 、 {PAGES}/all/years/2023.md 、 {PAGES}/all/years/2024.md 、 {PAGES}/all/years/2025.md 、 {PAGES}/all/years/2026.md
+- 議案(年別): {PAGES}/all/bills/2022.md 、 {PAGES}/all/bills/2023.md 、 {PAGES}/all/bills/2024.md 、 {PAGES}/all/bills/2025.md 、 {PAGES}/all/bills/2026.md
+- 語索引の各文字のページ: {PAGES}/all/term/<語の最初の1文字をURLエンコードしたもの>.md (例: 給 → {PAGES}/all/term/{quote('給')}.md)
+- 以降の資料内のリンクも、すべて絶対URLです。開けないときは、同じ内容を {BASE}/<同じパス> (GitHub Raw)でも開けます。
+
 1. 最初に index.md を読みます。期ごと(約4年)にパックが分かれているので、探す期が決まっていなければ、全期を対象にします。
 2. 話題や語で探すとき: term/index.md から、その語の最初の1文字のページ(term/<文字>.md)を開きます。期別に、その語が出る質問が分かります(例:「福祉避難所」なら term/福.md)。見つからなければ、近い語も試します。年別の years/<年>.md は、その年の全質問を1行ずつ(頻出語つき)見渡せます。
 3. 議案や審議を探すとき: bills/<年>.md(議事日程に載った議案・報告などの件名と日付)で件名を探し、日付のリンク先(本会議の全文)を開きます。委員会の審議は、years/<年>.md の会議日(議題つき)から、委員会の全文を開きます。
@@ -243,4 +253,30 @@ G = f"""# AI向けの使い方({a.city}議会データパック 全期の入口)
 13. 答えの冒頭に、「索引で○件が該当し、うち○件の本文を読んだ」と書きます。読んでいない質問があれば、その件数とIDを書きます。賛成・反対など立場が分かれる話題は、双方の質問を拾い、立場の違いを書き分けます。
 """
 (out / "README_FOR_AI.md").write_text(G, encoding="utf-8")
+# ---- 相対リンクを絶対URLに直す(AIの取得ツールは、相対パスを開けないことがあるため) ----
+import posixpath
+from urllib.parse import quote as _q
+_link = re.compile(r"\]\(([^)\s]+)\)")
+def _abs(md_path, root):
+    rel_file = md_path.relative_to(root).as_posix()
+    base_dir = posixpath.dirname(rel_file)
+    def rep(m):
+        u = m.group(1)
+        if re.match(r"^(https?:|#|mailto:)", u):
+            return m.group(0)
+        path = posixpath.normpath(posixpath.join(base_dir, u))
+        if path.startswith("all/packs/"):  # 深い階層(years/・members/)から ../packs/ を指す相対リンクの深さの食い違いを直す
+            path = path[len("all/"):]
+        return "](" + PAGES + "/" + _q(path, safe="/%") + ")"
+    return rep
+n_fix = 0
+for top in (out, pathlib.Path(a.packs)):
+    root = top.parent  # all/ と packs/ の親(リポジトリ直下)
+    for md in top.rglob("*.md"):
+        txt = md.read_text(encoding="utf-8")
+        new_txt = _link.sub(_abs(md, root), txt)
+        if new_txt != txt:
+            md.write_text(new_txt, encoding="utf-8")
+            n_fix += 1
+print("絶対URLに直したファイル", n_fix)
 print("terms", len(terms), "years", len(years), "questions", len(qinfo), "people", len(people), "shards", len(SH))
