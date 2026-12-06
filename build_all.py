@@ -153,7 +153,7 @@ SH = []
 for ch, items in sorted(shards.items()):
     items.sort(key=lambda x: x[0])
     L = [f"# 全期の語索引「{ch}」で始まる語(各期の本文で2回以上出る語。要約ではなく機械的な一覧)\n",
-         "書式: 語(質問数) [期] 議員名 日付 質問ID(回数)。期ごとに、回数の多い順に最大12件(質問数が12を超える語は、載っていない質問があります。その場合は、年別ページ years/<年>.md や期フォルダの all_questions.md も確かめてください)。全文は、期のフォルダの q/<質問ID>.md(各期のフォルダ名は index.md にあります)。\n"]
+         "書式: 語(質問数) [期] 議員名 日付 質問ID(回数)。期ごとに、回数の多い順に最大12件。質問数が12を超える語には、次の行に、質問IDだけの全件リストを付けています。全文は、期のフォルダの q/<質問ID>.md(各期のフォルダ名は index.md にあります)。\n"]
     for w, per in items:
         tot = sum(len(v) for v in per.values())
         segs = []
@@ -162,6 +162,14 @@ for ch, items in sorted(shards.items()):
             if v:
                 segs.append(f"[{t['label']}] " + "、".join(f"{qinfo[i]['q']['member_name']} {qinfo[i]['q']['date']} {i}({n})" for n, i in v))
         L.append(f"- {w}({tot}質問): " + " ／ ".join(segs))
+        if tot > 12:
+            # 載せきれない語は、質問IDだけの全件リストを付ける(日付順。IDの先頭が日付を表す)
+            full = []
+            for t in terms:
+                v = sorted((i for n, i in per.get(t["label"], [])), key=lambda i: (qinfo[i]["q"]["date"], i))
+                if v:
+                    full.append(f"[{t['label']}] " + "、".join(v))
+            L.append(f"  - 全件({tot}質問・日付順): " + " ／ ".join(full))
     (out / "term" / (ch + ".md")).write_text("\n".join(L) + "\n", encoding="utf-8")
     SH.append((ch, len(items)))
 T = ["# 全期の語索引の入口(先頭の1文字ごとのページ)\n",
@@ -231,6 +239,8 @@ G = f"""# AI向けの使い方({a.city}議会データパック 全期の入口)
 9. この資料は公式の記録ではありません。会議録検索システム(会議録ファイル名で探せます)の原本で確認するよう、答えの最後に一言添えます。
 10. この資料の外(ウェブ検索や、あなたの知識)で答えを補いません。資料で見つけられないときは、見つけられなかったと正直に答えます。
 11. 期が違う議論を比べるときは、期とファイルの日付を明記します。取得済みの範囲は index.md の表のとおりで、表にない期間・会議は「取得していない」ことを伝えます。
+12. 話題で探すときは、語を1つで済ませません。言い換えや関連語(例:「オーガニック」「有機」「有機農業」「金芽米」)も、それぞれ索引で引きます。語索引に「全件」の行がある語は、そのリストの質問を、漏らさず確かめます。
+13. 答えの冒頭に、「索引で○件が該当し、うち○件の本文を読んだ」と書きます。読んでいない質問があれば、その件数とIDを書きます。賛成・反対など立場が分かれる話題は、双方の質問を拾い、立場の違いを書き分けます。
 """
 (out / "README_FOR_AI.md").write_text(G, encoding="utf-8")
 print("terms", len(terms), "years", len(years), "questions", len(qinfo), "people", len(people), "shards", len(SH))
