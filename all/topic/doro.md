@@ -4,41 +4,42 @@
 - これは語の一致による機械的な一覧です。要約・評価・AIの解釈は入っていません。語を含まない言い換えの発言は拾えていません。
 - 数字は、本文にその語(上のどれか)が出る回数です。質問は2回以上、委員会は5回以上、本会議の日は12回以上のものを載せています。
 - 並びは日付順です。リンク先が本文の全文です。
+- 議題の行の「【結果の文】」は、その会議録の本文から、直前に出てきた件名に結びつけて機械的に抜いた決定の文です(要約ではなく、本文のまま)。まとめて審議した件では、別の件の結果が混じることがあるので、必ずリンク先の本文で確かめてください。
 
 ## 前任期(令和4年7月〜令和8年7月)
 
 ### 議題(件名)に出る会議日 31 日
 - 2022-07-27 本会議 令和 4年第3回臨時会 [R040727A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R040727A.md) 議題: 第 8 議案第71号 神吉中津線橋梁下部工事(その2)請負変更契約締結のこと
 - 2022-07-27 委員会 建設経済常任委員会 [R040727B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R040727B03.md) 議題: ・議案第71号 神吉中津線橋梁下部工事(その2)請負変更契約締結のこと
-- 2022-07-28 本会議 令和 4年第3回臨時会 [R040728A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R040728A.md) 議題: 第 8 議案第71号 神吉中津線橋梁下部工事(その2)請負変更契約締結のこと
-- 2022-12-01 本会議 令和 4年第6回定例会 [R041201A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R041201A.md) 議題: 第25 議案第123号 市道路線認定のこと / 第26 議案第124号 市道路線廃止のこと
+- 2022-07-28 本会議 令和 4年第3回臨時会 [R040728A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R040728A.md) 議題: 第 8 議案第71号 神吉中津線橋梁下部工事(その2)請負変更契約締結のこと 【結果の文: 本案を原案のとおり決定することにご異議ございませんか。 ／ したがって、本案は原案のとおり可決されました。 ／ したがって、以上のように決定しました。】
+- 2022-12-01 本会議 令和 4年第6回定例会 [R041201A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R041201A.md) 議題: 第25 議案第123号 市道路線認定のこと 【結果の文: 本案は、道路法第8条第2項の規定に基づき、市道に認定するために議会の議決を求めるものでございます。】 / 第26 議案第124号 市道路線廃止のこと
 - 2022-12-09 委員会 建設経済常任委員会 [R041209B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R041209B03.md) 議題: ・議案第123号 市道路線認定のこと / ・議案第124号 市道路線廃止のこと
-- 2022-12-19 本会議 令和 4年第6回定例会 [R041219A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R041219A.md) 議題: 第19 議案第123号 市道路線認定のこと / 第20 議案第124号 市道路線廃止のこと
+- 2022-12-19 本会議 令和 4年第6回定例会 [R041219A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R041219A.md) 議題: 第19 議案第123号 市道路線認定のこと 【結果の文: 委員会は、審査の結果、全会一致で原案可決と決定いたしました。 ／ 本案を原案のとおり決定することにご異議ございませんか。 ／ したがって、本案は原案のとおり可決されました。】 / 第20 議案第124号 市道路線廃止のこと 【結果の文: 本案を原案のとおり決定することにご異議ございませんか。 ／ したがって、本案は原案のとおり可決されました。】
 - 2023-02-21 本会議 令和 5年第1回定例会 [R050221A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R050221A.md) 議題: 第17 議案第40号 神吉中津線橋梁下部工事(その3)請負変更契約締結のこと
 - 2023-02-28 委員会 建設経済常任委員会 [R050228B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R050228B03.md) 議題: ・議案第40号 神吉中津線橋梁下部工事(その3)請負変更契約締結のこと
-- 2023-03-08 本会議 令和 5年第1回定例会 [R050308A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R050308A.md) 議題: 第16 議案第40号 神吉中津線橋梁下部工事(その3)請負変更契約締結のこと
+- 2023-03-08 本会議 令和 5年第1回定例会 [R050308A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R050308A.md) 議題: 第16 議案第40号 神吉中津線橋梁下部工事(その3)請負変更契約締結のこと 【結果の文: 委員会は、審査の結果、全会一致で原案可決と決定いたしました。 ／ 本案を原案のとおり決定することにご異議ございませんか。 ／ したがって、本案は原案のとおり可決されました。】
 - 2023-06-06 本会議 令和 5年第2回定例会 [R050606A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R050606A.md) 議題: 第13 議案第59号 神吉中津線橋梁下部工事(その3)請負変更契約締結のこと
 - 2023-06-13 委員会 建設経済常任委員会 [R050613B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R050613B03.md) 議題: ・議案第59号 神吉中津線橋梁下部工事(その3)請負変更契約締結のこと
-- 2023-06-20 本会議 令和 5年第2回定例会 [R050620A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R050620A.md) 議題: 第10 議案第59号 神吉中津線橋梁下部工事(その3)請負変更契約締結のこと
+- 2023-06-20 本会議 令和 5年第2回定例会 [R050620A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R050620A.md) 議題: 第10 議案第59号 神吉中津線橋梁下部工事(その3)請負変更契約締結のこと 【結果の文: 委員会は、審査の結果、全会一致で原案可決と決定いたしました。 ／ 本案を原案のとおり決定することにご異議ございませんか。 ／ したがって、本案は原案のとおり可決されました。】
 - 2023-07-20 委員会 建設経済常任委員会 [R050720B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R050720B03.md) 議題: ・LINEアプリによる道路・公園の不具合通報システムの運用について
 - 2023-10-20 委員会 建設経済常任委員会 [R051020B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R051020B03.md) 議題: ・播磨臨海地域道路(第二神明~広畑)都市計画に係る住民説明会について
-- 2023-11-30 本会議 令和 5年第5回定例会 [R051130A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R051130A.md) 議題: 第29 議案第125号 市道路線認定のこと / 第30 議案第126号 市道路線廃止のこと
+- 2023-11-30 本会議 令和 5年第5回定例会 [R051130A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R051130A.md) 議題: 第29 議案第125号 市道路線認定のこと 【結果の文: 本案は、道路法第8条第2項の規定に基づき、市道に認定するために議会の議決を求めるものでございます。】 / 第30 議案第126号 市道路線廃止のこと
 - 2023-12-08 委員会 建設経済常任委員会 [R051208B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R051208B03.md) 議題: ・議案第125号 市道路線認定のこと / ・議案第126号 市道路線廃止のこと
-- 2023-12-18 本会議 令和 5年第5回定例会 [R051218A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R051218A.md) 議題: 第31 議案第125号 市道路線認定のこと / 第32 議案第126号 市道路線廃止のこと
+- 2023-12-18 本会議 令和 5年第5回定例会 [R051218A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R051218A.md) 議題: 第31 議案第125号 市道路線認定のこと 【結果の文: 委員会は、審査の結果、全会一致で原案可決と決定しました。 ／ 本案を原案のとおり決定することにご異議ございませんか。 ／ したがって、本案は原案のとおり可決されました。】 / 第32 議案第126号 市道路線廃止のこと 【結果の文: 本案を原案のとおり決定することにご異議ございませんか。 ／ したがって、本案は原案のとおり可決されました。】
 - 2024-10-21 委員会 産業環境常任委員会 [R061021B10](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R061021B10.md) 議題: ・道路整備プログラムの改定(案)について
-- 2024-12-04 本会議 令和 6年第5回定例会 [R061204A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R061204A.md) 議題: 第15 議案第90号 市道路線認定のこと / 第16 議案第91号 市道路線廃止のこと
+- 2024-12-04 本会議 令和 6年第5回定例会 [R061204A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R061204A.md) 議題: 第15 議案第90号 市道路線認定のこと 【結果の文: 本案は、道路法第8条第2項の規定に基づき、市道に認定するために議会の議決を求めるものでございます。】 / 第16 議案第91号 市道路線廃止のこと
 - 2024-12-12 委員会 産業環境常任委員会 [R061212B10](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R061212B10.md) 議題: ・議案第90号 市道路線認定のこと / ・議案第91号 市道路線廃止のこと
-- 2024-12-20 本会議 令和 6年第5回定例会 [R061220A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R061220A.md) 議題: 第10 議案第 90号 市道路線認定のこと / 第11 議案第 91号 市道路線廃止のこと
+- 2024-12-20 本会議 令和 6年第5回定例会 [R061220A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R061220A.md) 議題: 第10 議案第 90号 市道路線認定のこと 【結果の文: 委員会は、審査の結果、全会一致で原案可決と決定いたしました。 ／ 本案を原案のとおり決定することにご異議ございませんか。 ／ したがって、本案は原案のとおり可決されました。】 / 第11 議案第 91号 市道路線廃止のこと 【結果の文: 本案を原案のとおり決定することにご異議ございませんか。 ／ したがって、本案は原案のとおり可決されました。】
 - 2025-02-20 本会議 令和 7年第1回定例会 [R070220A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R070220A.md) 議題: 第42 議案第38号 神吉中津線橋梁上部工事請負契約締結のこと
 - 2025-03-10 本会議 令和 7年第1回定例会 [R070310A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R070310A.md) 議題: 第18 議案第38号 神吉中津線橋梁上部工事請負契約締結のこと
 - 2025-03-13 委員会 産業環境常任委員会 [R070313B10](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R070313B10.md) 議題: ・議案第38号 神吉中津線橋梁上部工事請負契約締結のこと
-- 2025-03-24 本会議 令和 7年第1回定例会 [R070324A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R070324A.md) 議題: 第31 議案第38号 神吉中津線橋梁上部工事請負契約締結のこと
-- 2025-12-03 本会議 令和 7年第5回定例会 [R071203A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R071203A.md) 議題: 第27 議案第104号 市道路線認定のこと / 第28 議案第105号 市道路線廃止のこと / 第41 議案第118号 神吉中津線橋梁上部工事請負変更契約締結のこと
+- 2025-03-24 本会議 令和 7年第1回定例会 [R070324A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R070324A.md) 議題: 第31 議案第38号 神吉中津線橋梁上部工事請負契約締結のこと 【結果の文: 委員会は、審査の結果、全会一致で原案可決と決定いたしました。 ／ 委員会は、審査の結果、全会一致で原案可決と決定しました。 ／ 本案を原案のとおり決定することにご異議ございませんか。】
+- 2025-12-03 本会議 令和 7年第5回定例会 [R071203A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R071203A.md) 議題: 第27 議案第104号 市道路線認定のこと 【結果の文: 本案は、道路法第8条第2項の規定に基づき市道に認定するために、議会の議決を求めるものでございます。】 / 第28 議案第105号 市道路線廃止のこと / 第41 議案第118号 神吉中津線橋梁上部工事請負変更契約締結のこと
 - 2025-12-11 委員会 産業環境常任委員会 [R071211B10](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R071211B10.md) 議題: ・議案第104号 市道路線認定のこと / ・議案第105号 市道路線廃止のこと / ・議案第118号 神吉中津線橋梁上部工事請負変更契約締結のこと
-- 2025-12-19 本会議 令和 7年第5回定例会 [R071219A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R071219A.md) 議題: 第24 議案第104号 市道路線認定のこと / 第25 議案第105号 市道路線廃止のこと / 第41 議案第118号 神吉中津線橋梁上部工事請負変更契約締結のこと
+- 2025-12-19 本会議 令和 7年第5回定例会 [R071219A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R071219A.md) 議題: 第24 議案第104号 市道路線認定のこと 【結果の文: 委員会は、審査の結果、全会一致で原案可決と決定いたしました。 ／ 委員会は、審査の結果、賛成多数で原案可決と決定いたしました。 ／ 本案を原案のとおり決定することにご異議ございませんか。】 / 第25 議案第105号 市道路線廃止のこと 【結果の文: 本案を原案のとおり決定することにご異議ございませんか。 ／ したがって、本案は原案のとおり可決されました。】 / 第41 議案第118号 神吉中津線橋梁上部工事請負変更契約締結のこと 【結果の文: 本案を原案のとおり決定することにご異議ございませんか。 ／ したがって、本案は原案のとおり可決されました。】
 - 2026-05-29 本会議 令和 8年第2回定例会 [R080529A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R080529A.md) 議題: 第 9 議案第49号 神吉中津線橋梁上部工事請負変更契約締結のこと
 - 2026-06-02 委員会 産業環境常任委員会 [R080602B10](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R080602B10.md) 議題: ・議案第49号 神吉中津線橋梁上部工事請負変更契約締結のこと
-- 2026-06-05 本会議 令和 8年第2回定例会 [R080605A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R080605A.md) 議題: 第 7 議案第49号 神吉中津線橋梁上部工事請負変更契約締結のこと
+- 2026-06-05 本会議 令和 8年第2回定例会 [R080605A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R080605A.md) 議題: 第 7 議案第49号 神吉中津線橋梁上部工事請負変更契約締結のこと 【結果の文: 委員会は、審査の結果、全会一致で原案可決と決定いたしました。 ／ 本案を原案のとおり決定することにご異議ございませんか。 ／ したがって、本案は原案のとおり可決されました。】
 ### 一般質問・代表質問 69 件
 - 2022-09-08 相良大悟 代表質問 [R040908A-02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R040908A-02.md) 10回
 - 2022-09-09 橋本和彦 一般質問 [R040909A-03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R040909A-03.md) 3回

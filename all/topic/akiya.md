@@ -4,13 +4,14 @@
 - これは語の一致による機械的な一覧です。要約・評価・AIの解釈は入っていません。語を含まない言い換えの発言は拾えていません。
 - 数字は、本文にその語(上のどれか)が出る回数です。質問は2回以上、委員会は5回以上、本会議の日は12回以上のものを載せています。
 - 並びは日付順です。リンク先が本文の全文です。
+- 議題の行の「【結果の文】」は、その会議録の本文から、直前に出てきた件名に結びつけて機械的に抜いた決定の文です(要約ではなく、本文のまま)。まとめて審議した件では、別の件の結果が混じることがあるので、必ずリンク先の本文で確かめてください。
 
 ## 前任期(令和4年7月〜令和8年7月)
 
 ### 議題(件名)に出る会議日 4 日
 - 2023-11-30 本会議 令和 5年第5回定例会 [R051130A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R051130A.md) 議題: 第27 議案第123号 加古川市空家等の適正管理に関する条例の一部を改正する条例を定めること
 - 2023-12-08 委員会 建設経済常任委員会 [R051208B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R051208B03.md) 議題: ・議案第123号 加古川市空家等の適正管理に関する条例の一部を改正する条例を定めるこ
-- 2023-12-18 本会議 令和 5年第5回定例会 [R051218A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R051218A.md) 議題: 第18 議案第123号 加古川市空家等の適正管理に関する条例の一部を改正する条例を定めること
+- 2023-12-18 本会議 令和 5年第5回定例会 [R051218A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R051218A.md) 議題: 第18 議案第123号 加古川市空家等の適正管理に関する条例の一部を改正する条例を定めること 【結果の文: 本案を原案のとおり決定することにご異議ございませんか。 ／ したがって、本案は原案のとおり可決されました。】
 - 2026-01-21 委員会 産業環境常任委員会 [R080121B10](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R080121B10.md) 議題: ・空家等の適正管理にかかる除却促進に関する連携協定について
 ### 一般質問・代表質問 9 件
 - 2023-03-03 山本賢吾 一般質問 [R050303A-02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R050303A-02.md) 2回

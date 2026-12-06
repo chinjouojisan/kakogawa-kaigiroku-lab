@@ -4,6 +4,7 @@
 - これは語の一致による機械的な一覧です。要約・評価・AIの解釈は入っていません。語を含まない言い換えの発言は拾えていません。
 - 数字は、本文にその語(上のどれか)が出る回数です。質問は2回以上、委員会は5回以上、本会議の日は12回以上のものを載せています。
 - 並びは日付順です。リンク先が本文の全文です。
+- 議題の行の「【結果の文】」は、その会議録の本文から、直前に出てきた件名に結びつけて機械的に抜いた決定の文です(要約ではなく、本文のまま)。まとめて審議した件では、別の件の結果が混じることがあるので、必ずリンク先の本文で確かめてください。
 
 ## 前任期(令和4年7月〜令和8年7月)
 
@@ -18,8 +19,8 @@
 - 2024-01-18 委員会 福祉環境常任委員会 [R060118B04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R060118B04.md) 議題: ・加古川市災害廃棄物処理計画の策定について
 - 2024-02-22 本会議 令和 6年第1回定例会 [R060222A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R060222A.md) 議題: 第39 議案第35号 加古川市廃棄物の処理及び清掃に関する条例の一部を改正する条例を定めること
 - 2024-03-11 本会議 令和 6年第1回定例会 [R060311A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R060311A.md) 議題: 第14 議案第35号 加古川市廃棄物の処理及び清掃に関する条例の一部を改正する条例を定めること
-- 2024-03-13 委員会 福祉環境常任委員会 [R060313B04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R060313B04.md) 議題: ・議案第35号 加古川市廃棄物の処理及び清掃に関する条例の一部を改正する条例を定める
-- 2024-03-25 本会議 令和 6年第1回定例会 [R060325A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R060325A.md) 議題: 第15 議案第 35号 加古川市廃棄物の処理及び清掃に関する条例の一部を改正する条例を定めること
+- 2024-03-13 委員会 福祉環境常任委員会 [R060313B04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R060313B04.md) 議題: ・議案第35号 加古川市廃棄物の処理及び清掃に関する条例の一部を改正する条例を定める 【結果の文: 賛成多数でございます。よって本案は、賛成多数で原案可決と決定しました。】
+- 2024-03-25 本会議 令和 6年第1回定例会 [R060325A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R060325A.md) 議題: 第15 議案第 35号 加古川市廃棄物の処理及び清掃に関する条例の一部を改正する条例を定めること 【結果の文: 本案を原案のとおり決定することに賛成の議員は賛成ボタンを、反対の議員は反対のボタンを押してください。 ／ 賛成多数です。 したがって、本案は原案のとおり可決されました。 ／ したがって、本案は原案のとおり可決されました。】
 - 2024-05-20 委員会 福祉環境常任委員会 [R060520B04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R060520B04.md) 議題: ・ごみ減量及び環境美化にかかる啓発活動の実施について
 - 2024-08-21 委員会 産業環境常任委員会 [R060821B10](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R060821B10.md) 議題: ・東播都市計画ごみ焼却場の変更について
 - 2024-11-21 委員会 産業環境常任委員会 [R061121B10](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R061121B10.md) 議題: ・赤穂市ごみ処理施設の改修工事に係る可燃ごみのエコクリーンピアはりまでの受入れにつ

@@ -4,6 +4,7 @@
 - これは語の一致による機械的な一覧です。要約・評価・AIの解釈は入っていません。語を含まない言い換えの発言は拾えていません。
 - 数字は、本文にその語(上のどれか)が出る回数です。質問は2回以上、委員会は5回以上、本会議の日は12回以上のものを載せています。
 - 並びは日付順です。リンク先が本文の全文です。
+- 議題の行の「【結果の文】」は、その会議録の本文から、直前に出てきた件名に結びつけて機械的に抜いた決定の文です(要約ではなく、本文のまま)。まとめて審議した件では、別の件の結果が混じることがあるので、必ずリンク先の本文で確かめてください。
 
 ## 前任期(令和4年7月〜令和8年7月)
 
@@ -12,7 +13,7 @@
 - 2023-08-18 委員会 福祉環境常任委員会 [R050818B04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R050818B04.md) 議題: ・加古川市公共施設等脱炭素化方針の策定について
 - 2023-11-30 本会議 令和 5年第5回定例会 [R051130A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R051130A.md) 議題: 第12 議案第108号 加古川市脱炭素社会推進基金条例を定めること
 - 2023-12-07 委員会 福祉環境常任委員会 [R051207B04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R051207B04.md) 議題: ・議案第108号 加古川市脱炭素社会推進基金条例を定めること
-- 2023-12-18 本会議 令和 5年第5回定例会 [R051218A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R051218A.md) 議題: 第12 議案第108号 加古川市脱炭素社会推進基金条例を定めること
+- 2023-12-18 本会議 令和 5年第5回定例会 [R051218A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R051218A.md) 議題: 第12 議案第108号 加古川市脱炭素社会推進基金条例を定めること 【結果の文: 委員会は、審査の結果、全会一致で原案可決と決定しました。 ／ 本案を原案のとおり決定することにご異議ございませんか。 ／ したがって、本案は原案のとおり可決されました。】
 - 2024-06-12 委員会 福祉環境常任委員会 [R060612B04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R060612B04.md) 議題: ・脱炭素推進に係る新規補助事業の実施について
 ### 一般質問・代表質問 16 件
 - 2022-09-08 玉川英樹 代表質問 [R040908A-01](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R040908A-01.md) 16回

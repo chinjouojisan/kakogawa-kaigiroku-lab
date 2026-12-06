@@ -4,6 +4,7 @@
 - これは語の一致による機械的な一覧です。要約・評価・AIの解釈は入っていません。語を含まない言い換えの発言は拾えていません。
 - 数字は、本文にその語(上のどれか)が出る回数です。質問は2回以上、委員会は5回以上、本会議の日は12回以上のものを載せています。
 - 並びは日付順です。リンク先が本文の全文です。
+- 議題の行の「【結果の文】」は、その会議録の本文から、直前に出てきた件名に結びつけて機械的に抜いた決定の文です(要約ではなく、本文のまま)。まとめて審議した件では、別の件の結果が混じることがあるので、必ずリンク先の本文で確かめてください。
 
 ## 前任期(令和4年7月〜令和8年7月)
 
@@ -12,8 +13,8 @@
 - 2024-05-21 委員会 建設経済常任委員会 [R060521B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R060521B03.md) 議題: ・かこバスミニ・平岡東南ルート(案)の運行について
 - 2024-08-21 委員会 産業環境常任委員会 [R060821B10](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R060821B10.md) 議題: ・かこバスの事故について
 - 2025-10-21 委員会 産業環境常任委員会 [R071021B10](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R071021B10.md) 議題: ・かこバスミニ・山手ルートの延伸について
-- 2025-12-11 委員会 産業環境常任委員会 [R071211B10](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R071211B10.md) 議題: ・請願第4号 市民が利用しやすいかこバスの運行改善と高齢者向けにバス・タクシー優待
-- 2025-12-19 本会議 令和 7年第5回定例会 [R071219A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R071219A.md) 議題: 第 3 請願・請願第4号市民が利用しやすいかこバスの運行改善と高齢者向けにバス・タクシー優待利用券の交付を求める請願書
+- 2025-12-11 委員会 産業環境常任委員会 [R071211B10](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R071211B10.md) 議題: ・請願第4号 市民が利用しやすいかこバスの運行改善と高齢者向けにバス・タクシー優待 【結果の文: 挙手少数であります。よって、本件は賛成少数で不採択と決定いたしました。理事者入替えのため、しばらくの間、休憩します。】
+- 2025-12-19 本会議 令和 7年第5回定例会 [R071219A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R071219A.md) 議題: 第 3 請願・請願第4号市民が利用しやすいかこバスの運行改善と高齢者向けにバス・タクシー優待利用券の交付を求める請願書 【結果の文: 委員会は、審査の結果、賛成少数で不採択と決定しました。 ／ 本請願を採択することに賛成の議員は賛成ボタンを、反対の議員は反対のボタンを押してください。 ／ 賛成少数です。 したがって、本請願は不採択とすることに決定しました。】
 ### 一般質問・代表質問 34 件
 - 2022-09-08 相良大悟 代表質問 [R040908A-02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R040908A-02.md) 7回
 - 2022-09-09 東田寿啓 一般質問 [R040909A-01](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R040909A-01.md) 33回

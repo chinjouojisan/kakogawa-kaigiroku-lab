@@ -4,21 +4,22 @@
 - これは語の一致による機械的な一覧です。要約・評価・AIの解釈は入っていません。語を含まない言い換えの発言は拾えていません。
 - 数字は、本文にその語(上のどれか)が出る回数です。質問は2回以上、委員会は5回以上、本会議の日は12回以上のものを載せています。
 - 並びは日付順です。リンク先が本文の全文です。
+- 議題の行の「【結果の文】」は、その会議録の本文から、直前に出てきた件名に結びつけて機械的に抜いた決定の文です(要約ではなく、本文のまま)。まとめて審議した件では、別の件の結果が混じることがあるので、必ずリンク先の本文で確かめてください。
 
 ## 前任期(令和4年7月〜令和8年7月)
 
 ### 議題(件名)に出る会議日 11 日
 - 2022-12-01 本会議 令和 4年第6回定例会 [R041201A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R041201A.md) 議題: 第21 議案第119号 加古川市会計年度任用職員の給与及び報酬等に関する条例の一部を改正する条例を定めること
-- 2022-12-07 委員会 総務教育常任委員会 [R041207B02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R041207B02.md) 議題: ・議案第119号 加古川市会計年度任用職員の給与及び報酬等に関する条例の一部を改正す
-- 2022-12-19 本会議 令和 4年第6回定例会 [R041219A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R041219A.md) 議題: 第12 議案第119号 加古川市会計年度任用職員の給与及び報酬等に関する条例の一部を改正する条例を定めること
+- 2022-12-07 委員会 総務教育常任委員会 [R041207B02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R041207B02.md) 議題: ・議案第119号 加古川市会計年度任用職員の給与及び報酬等に関する条例の一部を改正す 【結果の文: 挙手多数でございます。よって、本案は賛成多数で原案可決と決定しました。】
+- 2022-12-19 本会議 令和 4年第6回定例会 [R041219A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R041219A.md) 議題: 第12 議案第119号 加古川市会計年度任用職員の給与及び報酬等に関する条例の一部を改正する条例を定めること 【結果の文: 本案を原案のとおり決定することにご異議ございませんか。 ／ したがって、本案は原案のとおり可決されました。】
 - 2023-11-30 本会議 令和 5年第5回定例会 [R051130A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R051130A.md) 議題: 第21 議案第117号 加古川市会計年度任用職員の給与及び報酬等に関する条例の一部を改正する条例を定めること
-- 2023-12-06 委員会 総務教育常任委員会 [R051206B02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R051206B02.md) 議題: ・議案第117号 加古川市会計年度任用職員の給与及び報酬等に関する条例の一部を改正する条例を定めること
-- 2023-12-18 本会議 令和 5年第5回定例会 [R051218A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R051218A.md) 議題: 第 9 議案第117号 加古川市会計年度任用職員の給与及び報酬等に関する条例の一部を改正する条例を定めること
-- 2024-12-20 本会議 令和 6年第5回定例会 [R061220A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R061220A.md) 議題: 第35 議案第112号 加古川市会計年度任用職員の給与及び報酬等に関する条例の一部を改正する条例を定めること
+- 2023-12-06 委員会 総務教育常任委員会 [R051206B02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R051206B02.md) 議題: ・議案第117号 加古川市会計年度任用職員の給与及び報酬等に関する条例の一部を改正する条例を定めること 【結果の文: 異議なしと認めます。したがって、本案は全会一致で原案可決と決定いたしました。】
+- 2023-12-18 本会議 令和 5年第5回定例会 [R051218A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R051218A.md) 議題: 第 9 議案第117号 加古川市会計年度任用職員の給与及び報酬等に関する条例の一部を改正する条例を定めること 【結果の文: 本案を原案のとおり決定することにご異議ございませんか。 ／ したがって、本案は原案のとおり可決されました。】
+- 2024-12-20 本会議 令和 6年第5回定例会 [R061220A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R061220A.md) 議題: 第35 議案第112号 加古川市会計年度任用職員の給与及び報酬等に関する条例の一部を改正する条例を定めること 【結果の文: したがって、以上のように決定しました。 ／ 本案を原案のとおり決定することにご異議ございませんか。 ／ したがって、本案は原案のとおり可決されました。】
 - 2024-12-20 委員会 総務常任委員会 [R061220B08](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R061220B08.md) 議題: ・議案第112号 加古川市会計年度任用職員の給与及び報酬等に関する条例の一部を改正す
 - 2025-12-03 本会議 令和 7年第5回定例会 [R071203A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R071203A.md) 議題: 第21 議案第 98号 加古川市会計年度任用職員の給与及び報酬等に関する条例の一部を改正する条例を定めること
 - 2025-12-09 委員会 総務常任委員会 [R071209B08](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R071209B08.md) 議題: ・議案第98号 加古川市会計年度任用職員の給与及び報酬等に関する条例の一部を改正す
-- 2025-12-19 本会議 令和 7年第5回定例会 [R071219A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R071219A.md) 議題: 第10 議案第 98号 加古川市会計年度任用職員の給与及び報酬等に関する条例の一部を改正する条例を定めること
+- 2025-12-19 本会議 令和 7年第5回定例会 [R071219A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R071219A.md) 議題: 第10 議案第 98号 加古川市会計年度任用職員の給与及び報酬等に関する条例の一部を改正する条例を定めること 【結果の文: 本案を原案のとおり決定することにご異議ございませんか。 ／ したがって、本案は原案のとおり可決されました。】
 ### 一般質問・代表質問 24 件
 - 2022-09-08 玉川英樹 代表質問 [R040908A-01](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R040908A-01.md) 11回
 - 2022-09-09 橋本南 一般質問 [R040909A-04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R040909A-04.md) 2回

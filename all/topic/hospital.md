@@ -4,23 +4,24 @@
 - これは語の一致による機械的な一覧です。要約・評価・AIの解釈は入っていません。語を含まない言い換えの発言は拾えていません。
 - 数字は、本文にその語(上のどれか)が出る回数です。質問は2回以上、委員会は5回以上、本会議の日は12回以上のものを載せています。
 - 並びは日付順です。リンク先が本文の全文です。
+- 議題の行の「【結果の文】」は、その会議録の本文から、直前に出てきた件名に結びつけて機械的に抜いた決定の文です(要約ではなく、本文のまま)。まとめて審議した件では、別の件の結果が混じることがあるので、必ずリンク先の本文で確かめてください。
 
 ## 前任期(令和4年7月〜令和8年7月)
 
 ### 議題(件名)に出る会議日 13 日
 - 2024-07-19 委員会 福祉環境常任委員会 [R060719B04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R060719B04.md) 議題: ・加古川中央市民病院増築棟及び既存棟改修部分の供用開始について
-- 2025-02-20 本会議 令和 7年第1回定例会 [R070220A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R070220A.md) 議題: 第41 議案第36号 地方独立行政法人加古川市民病院機構第3期中期計画の一部変更の認可について
+- 2025-02-20 本会議 令和 7年第1回定例会 [R070220A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R070220A.md) 議題: 第41 議案第36号 地方独立行政法人加古川市民病院機構第3期中期計画の一部変更の認可について 【結果の文: したがって、以上のとおり休会することに決定しました。】
 - 2025-03-10 本会議 令和 7年第1回定例会 [R070310A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R070310A.md) 議題: 第17 議案第36号 地方独立行政法人加古川市民病院機構第3期中期計画の一部変更の認可について
 - 2025-03-12 委員会 福祉教育常任委員会 [R070312B09](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R070312B09.md) 議題: ・議案第36号 地方独立行政法人加古川市民病院機構第3期中期計画の一部変更の認可につ
-- 2025-03-24 本会議 令和 7年第1回定例会 [R070324A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R070324A.md) 議題: 第13 議案第36号 地方独立行政法人加古川市民病院機構第3期中期計画の一部変更の認可について
+- 2025-03-24 本会議 令和 7年第1回定例会 [R070324A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R070324A.md) 議題: 第13 議案第36号 地方独立行政法人加古川市民病院機構第3期中期計画の一部変更の認可について 【結果の文: 本案を原案のとおり決定することにご異議ございませんか。 ／ したがって、本案は原案のとおり可決されました。】
 - 2025-08-20 委員会 福祉教育常任委員会 [R070820B09](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R070820B09.md) 議題: ・「地方独立行政法人加古川市民病院機構第4期中期目標」の策定について
 - 2025-12-03 本会議 令和 7年第5回定例会 [R071203A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R071203A.md) 議題: 第26 議案第103号 地方独立行政法人加古川市民病院機構第4期中期目標を定めること
 - 2025-12-10 委員会 福祉教育常任委員会 [R071210B09](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R071210B09.md) 議題: ・議案第103号 地方独立行政法人加古川市民病院機構第4期中期目標を定めること
-- 2025-12-19 本会議 令和 7年第5回定例会 [R071219A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R071219A.md) 議題: 第21 議案第103号 地方独立行政法人加古川市民病院機構第4期中期目標を定めること
-- 2026-02-20 本会議 令和 8年第1回定例会 [R080220A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R080220A.md) 議題: 第40 議案第36号 地方独立行政法人加古川市民病院機構第4期中期計画の認可について
+- 2025-12-19 本会議 令和 7年第5回定例会 [R071219A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R071219A.md) 議題: 第21 議案第103号 地方独立行政法人加古川市民病院機構第4期中期目標を定めること 【結果の文: 本案を原案のとおり決定することにご異議ございませんか。 ／ したがって、本案は原案のとおり可決されました。】
+- 2026-02-20 本会議 令和 8年第1回定例会 [R080220A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R080220A.md) 議題: 第40 議案第36号 地方独立行政法人加古川市民病院機構第4期中期計画の認可について 【結果の文: したがって、以上のとおり休会することに決定しました。】
 - 2026-03-10 本会議 令和 8年第1回定例会 [R080310A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R080310A.md) 議題: 第13 議案第36号 地方独立行政法人加古川市民病院機構第4期中期計画の認可について
 - 2026-03-12 委員会 福祉教育常任委員会 [R080312B09](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R080312B09.md) 議題: ・議案第36号 地方独立行政法人加古川市民病院機構第4期中期計画の認可について
-- 2026-03-24 本会議 令和 8年第1回定例会 [R080324A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R080324A.md) 議題: 第12 議案第36号 地方独立行政法人加古川市民病院機構第4期中期計画の認可について
+- 2026-03-24 本会議 令和 8年第1回定例会 [R080324A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R080324A.md) 議題: 第12 議案第36号 地方独立行政法人加古川市民病院機構第4期中期計画の認可について 【結果の文: 本案を原案のとおり決定することにご異議ございませんか。 ／ したがって、本案は原案のとおり可決されました。】
 ### 一般質問・代表質問 17 件
 - 2023-03-02 相良大悟 代表質問 [R050302A-02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R050302A-02.md) 2回
 - 2023-03-03 柘植厚人 一般質問 [R050303A-01](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R050303A-01.md) 8回

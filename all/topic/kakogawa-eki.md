@@ -4,6 +4,7 @@
 - これは語の一致による機械的な一覧です。要約・評価・AIの解釈は入っていません。語を含まない言い換えの発言は拾えていません。
 - 数字は、本文にその語(上のどれか)が出る回数です。質問は2回以上、委員会は5回以上、本会議の日は12回以上のものを載せています。
 - 並びは日付順です。リンク先が本文の全文です。
+- 議題の行の「【結果の文】」は、その会議録の本文から、直前に出てきた件名に結びつけて機械的に抜いた決定の文です(要約ではなく、本文のまま)。まとめて審議した件では、別の件の結果が混じることがあるので、必ずリンク先の本文で確かめてください。
 
 ## 前任期(令和4年7月〜令和8年7月)
 
@@ -13,7 +14,7 @@
 - 2023-09-07 委員会 建設経済常任委員会 [R050907B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R050907B03.md) 議題: ・落雷による加古川駅周辺電気設備の被害について
 - 2023-11-30 本会議 令和 5年第5回定例会 [R051130A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R051130A.md) 議題: 第26 議案第122号 加古川市立東加古川駅第一自転車駐車場の設置及び管理に関する条例の一部を改正する条例を定めること
 - 2023-12-08 委員会 建設経済常任委員会 [R051208B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R051208B03.md) 議題: ・議案第122号 加古川市立東加古川駅第一自転車駐車場の設置及び管理に関する条例の一
-- 2023-12-18 本会議 令和 5年第5回定例会 [R051218A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R051218A.md) 議題: 第17 議案第122号 加古川市立東加古川駅第一自転車駐車場の設置及び管理に関する条例の一部を改正する条例を定めること
+- 2023-12-18 本会議 令和 5年第5回定例会 [R051218A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R051218A.md) 議題: 第17 議案第122号 加古川市立東加古川駅第一自転車駐車場の設置及び管理に関する条例の一部を改正する条例を定めること 【結果の文: 本案を原案のとおり決定することにご異議ございませんか。 ／ したがって、本案は原案のとおり可決されました。】
 - 2024-02-29 委員会 総務教育常任委員会 [R060229B02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R060229B02.md) 議題: ・加古川駅周辺の賑わい創出に向けた実証実験結果と本格実施について
 - 2024-04-19 委員会 建設経済常任委員会 [R060419B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R060419B03.md) 議題: ・加古川駅周辺再整備基本計画策定等業務の事業者選定について / ・加古川駅周辺エリアビジョン(案)の公表について
 - 2024-07-19 委員会 総務教育常任委員会 [R060719B02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R060719B02.md) 議題: ・JR加古川駅周辺再整備に伴う土地建物の先行取得について
@@ -26,8 +27,8 @@
 - 2025-11-21 委員会 産業環境常任委員会 [R071121B10](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R071121B10.md) 議題: ・加古川駅周辺の活性化について(ウォーカブルなまちづくりについて)
 - 2026-01-21 委員会 産業環境常任委員会 [R080121B10](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R080121B10.md) 議題: ・加古川駅周辺の活性化について(ウォーカブルなまちづくりについて)
 - 2026-02-20 本会議 令和 8年第1回定例会 [R080220A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R080220A.md) 議題: 第16 議案第25号 加古川市加古川駅周辺再整備基金条例を定めること
-- 2026-02-27 委員会 産業環境常任委員会 [R080227B10](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R080227B10.md) 議題: ・議案第25号 加古川市加古川駅周辺再整備基金条例を定めること
-- 2026-03-09 本会議 令和 8年第1回定例会 [R080309A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R080309A.md) 議題: 第13 議案第25号 加古川市加古川駅周辺再整備基金条例を定めること
+- 2026-02-27 委員会 産業環境常任委員会 [R080227B10](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R080227B10.md) 議題: ・議案第25号 加古川市加古川駅周辺再整備基金条例を定めること 【結果の文: 挙手多数でございます。よって、本案は賛成多数で原案可決と決定しました。理事者入替えのため、しばらくの間、休憩します。】
+- 2026-03-09 本会議 令和 8年第1回定例会 [R080309A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R080309A.md) 議題: 第13 議案第25号 加古川市加古川駅周辺再整備基金条例を定めること 【結果の文: 委員会は、審査の結果、賛成多数で原案可決と決定いたしました。 ／ 本案を原案のとおり決定することに賛成の議員は賛成ボタンを、反対の議員は反対のボタンを押してください。 ／ 賛成多数です。 したがって、本案は原案のとおり可決されました。】
 - 2026-04-21 委員会 産業環境常任委員会 [R080421B10](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R080421B10.md) 議題: ・加古川駅周辺の活性化について(ウォーカブルなまちづくりについて)
 - 2026-05-19 委員会 産業環境常任委員会 [R080519B10](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R080519B10.md) 議題: ・加古川駅周辺の活性化について(ウォーカブルなまちづくりについて)
 ### 一般質問・代表質問 83 件
@@ -217,7 +218,7 @@
 
 ### 議題(件名)に出る会議日 2 日
 - 2026-09-01 本会議 令和 8年第4回定例会 [R080901A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2026-07/plenary/R080901A.md) 議題: 第29 議案第93号 別府駅前広場整備工事請負契約締結のこと
-- 2026-09-24 本会議 令和 8年第4回定例会 [R080924A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2026-07/plenary/R080924A.md) 議題: 第30 議案第93号 別府駅前広場整備工事請負契約締結のこと
+- 2026-09-24 本会議 令和 8年第4回定例会 [R080924A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2026-07/plenary/R080924A.md) 議題: 第30 議案第93号 別府駅前広場整備工事請負契約締結のこと 【結果の文: 本案を原案のとおり決定することにご異議ございませんか。 ／ したがって、本案は原案のとおり可決されました。 ／ したがって、以上のように決定しました。】
 ### 一般質問・代表質問 6 件
 - 2026-09-03 織田正樹 代表質問 [R080903A-01](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2026-07/q/R080903A-01.md) 35回
 - 2026-09-03 小林直樹 代表質問 [R080903A-02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2026-07/q/R080903A-02.md) 31回

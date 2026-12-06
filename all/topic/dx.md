@@ -4,6 +4,7 @@
 - これは語の一致による機械的な一覧です。要約・評価・AIの解釈は入っていません。語を含まない言い換えの発言は拾えていません。
 - 数字は、本文にその語(上のどれか)が出る回数です。質問は2回以上、委員会は5回以上、本会議の日は12回以上のものを載せています。
 - 並びは日付順です。リンク先が本文の全文です。
+- 議題の行の「【結果の文】」は、その会議録の本文から、直前に出てきた件名に結びつけて機械的に抜いた決定の文です(要約ではなく、本文のまま)。まとめて審議した件では、別の件の結果が混じることがあるので、必ずリンク先の本文で確かめてください。
 
 ## 前任期(令和4年7月〜令和8年7月)
 
@@ -14,7 +15,7 @@
 - 2025-01-21 委員会 産業環境常任委員会 [R070121B10](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R070121B10.md) 議題: ・デジタルサイネージの設置について
 - 2025-09-04 本会議 令和 7年第4回定例会 [R070904A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R070904A.md) 議題: 第31 議案第74号 高機能消防指令センター及び消防救急デジタル無線設備(指令システム等)工事請負契約締結のこと
 - 2025-09-05 委員会 総務常任委員会 [R070905B08](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R070905B08.md) 議題: ・議案第74号 高機能消防指令センター及び消防救急デジタル無線設備(指令システム等)
-- 2025-09-26 本会議 令和 7年第4回定例会 [R070926A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R070926A.md) 議題: 第31 議案第74号 高機能消防指令センター及び消防救急デジタル無線設備(指令システム等)工事請負契約締結のこと
+- 2025-09-26 本会議 令和 7年第4回定例会 [R070926A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R070926A.md) 議題: 第31 議案第74号 高機能消防指令センター及び消防救急デジタル無線設備(指令システム等)工事請負契約締結のこと 【結果の文: 本案を原案のとおり決定することにご異議ございませんか。 ／ したがって、本案は原案のとおり可決されました。】
 ### 一般質問・代表質問 61 件
 - 2022-09-08 玉川英樹 代表質問 [R040908A-01](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R040908A-01.md) 8回
 - 2022-09-08 相良大悟 代表質問 [R040908A-02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R040908A-02.md) 10回
