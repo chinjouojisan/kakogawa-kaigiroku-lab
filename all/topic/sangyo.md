@@ -25,7 +25,8 @@
 
 ## 委員会の配付資料(PDFから機械的に取り出した文字に、語が出るもの。全期の合計)
 
-資料の本文は表や図が崩れることがあります。数字は元のPDFで確かめてください。語が3回以上出るものを載せています。4 件
+資料の本文は表や図が崩れることがあります。数字は元のPDFで確かめてください。語が3回以上出るものを載せています。5 件
+- 2020-08-21 建設経済常任委員会 資料3 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_0821tokei03.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/0821tokei03.pdf) 3回
 - 2023-08-17 総務教育常任委員会 資料1 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20230817kikaku01.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20230817kikaku01.pdf) 3回
 - 2024-09-12 総務常任委員会 資料1 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20240912kikaku01.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20240912kikaku01.pdf) 3回
 - 2025-09-05 総務常任委員会 資料1 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20250905kikaku01.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20250905kikaku01.pdf) 3回

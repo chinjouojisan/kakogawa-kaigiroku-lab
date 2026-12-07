@@ -95,7 +95,7 @@
 
 ## 委員会の配付資料(PDFから機械的に取り出した文字に、語が出るもの。全期の合計)
 
-資料の本文は表や図が崩れることがあります。数字は元のPDFで確かめてください。語が3回以上出るものを載せています。32 件
+資料の本文は表や図が崩れることがあります。数字は元のPDFで確かめてください。語が3回以上出るものを載せています。34 件
 - 2020-10-19 総務教育常任委員会 資料1 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_1019kyouiku01.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/1019kyouiku01.pdf) 13回
 - 2021-03-02 総務教育常任委員会 資料1 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_0302kyouiku01.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/0302kyouiku01.pdf) 33回
 - 2021-04-19 総務教育常任委員会 資料1-1 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_0419kyouiku01.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/0419kyouiku01.pdf) 10回
@@ -117,12 +117,14 @@
 - 2023-08-17 総務教育常任委員会 資料2 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20230817kyouiku02.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20230817kyouiku02.pdf) 4回
 - 2023-10-18 総務教育常任委員会 資料2 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20231018kyouiku02.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20231018kyouiku02.pdf) 50回
 - 2024-04-17 総務教育常任委員会 資料1-1 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20240417kyouiku0101.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20240417kyouiku0101.pdf) 11回
+- 2024-04-17 総務教育常任委員会 資料1-2 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20240417kyouiku0102.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20240417kyouiku0102.pdf) 3回
 - 2024-04-17 総務教育常任委員会 資料2-1 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20240417kyouiku0201.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20240417kyouiku0201.pdf) 8回
 - 2024-04-17 総務教育常任委員会 資料2-2 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20240417kyouiku0202.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20240417kyouiku0202.pdf) 3回
 - 2024-10-18 福祉教育常任委員会 資料2 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20241018kyouiku02.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20241018kyouiku02.pdf) 33回
 - 2024-11-20 福祉教育常任委員会 資料2 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20241120kyouiku02.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20241120kyouiku02.pdf) 45回
 - 2025-02-27 福祉教育常任委員会 資料1 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20250227kyouiku01.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20250227kyouiku01.pdf) 24回
 - 2025-04-18 福祉教育常任委員会 資料3 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20250418kyouikuiinnkai03.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20250418kyouikuiinnkai03.pdf) 15回
+- 2025-09-05 福祉教育常任委員会 資料2 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20250905kyouikuiinnkai002.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20250905kyouikuiinnkai002.pdf) 64回
 - 2025-11-20 福祉教育常任委員会 資料3 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20251120kyouikuiinnkai03.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20251120kyouikuiinnkai03.pdf) 37回
 - 2026-04-20 福祉教育常任委員会 資料5-1 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20260420kyouikuiinnkai0501.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20260420kyouikuiinnkai0501.pdf) 8回
 - 2026-04-20 福祉教育常任委員会 資料5-2 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20260420kyouikuiinnkai0502.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20260420kyouikuiinnkai0502.pdf) 11回

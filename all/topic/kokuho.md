@@ -117,7 +117,8 @@
 
 ## 委員会の配付資料(PDFから機械的に取り出した文字に、語が出るもの。全期の合計)
 
-資料の本文は表や図が崩れることがあります。数字は元のPDFで確かめてください。語が3回以上出るものを載せています。6 件
+資料の本文は表や図が崩れることがあります。数字は元のPDFで確かめてください。語が3回以上出るものを載せています。7 件
+- 2021-03-02 総務教育常任委員会 資料2-1 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_0302kikaku0201.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/0302kikaku0201.pdf) 3回
 - 2023-01-19 福祉環境常任委員会 資料1-1 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20230119kyoudo0101.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20230119kyoudo0101.pdf) 3回
 - 2023-05-18 福祉環境常任委員会 資料4 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20230518kenkouiryou04.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20230518kenkouiryou04.pdf) 8回
 - 2023-12-07 福祉環境常任委員会 資料1 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20231207kyoudou01.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20231207kyoudou01.pdf) 3回

@@ -101,8 +101,10 @@
 
 ## 委員会の配付資料(PDFから機械的に取り出した文字に、語が出るもの。全期の合計)
 
-資料の本文は表や図が崩れることがあります。数字は元のPDFで確かめてください。語が3回以上出るものを載せています。27 件
+資料の本文は表や図が崩れることがあります。数字は元のPDFで確かめてください。語が3回以上出るものを載せています。30 件
+- 2020-08-21 建設経済常任委員会 資料3 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_0821tokei03.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/0821tokei03.pdf) 3回
 - 2020-09-16 建設経済常任委員会 建設経済常任委員会日程表(9月16日) [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_kensetu020916.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/kensetu020916.pdf) 3回
+- 2021-03-02 総務教育常任委員会 資料2-2 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_0302kikaku0202.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/0302kikaku0202.pdf) 4回
 - 2021-04-19 総務教育常任委員会 資料1 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_0419kikaku01.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/0419kikaku01.pdf) 3回
 - 2021-04-19 総務教育常任委員会 資料1 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_0419somu01.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/0419somu01.pdf) 6回
 - 2021-05-21 建設経済常任委員会 資料2 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_0521sangyo02.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/0521sangyo02.pdf) 3回
@@ -112,6 +114,7 @@
 - 2022-04-19 総務教育常任委員会 資料2 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20220419kikaku02.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20220419kikaku02.pdf) 3回
 - 2022-08-19 建設経済常任委員会 資料1-2 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20220819toshikeikaku0102.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20220819toshikeikaku0102.pdf) 3回
 - 2022-12-09 建設経済常任委員会 建設経済常任委員会日程表(12月9日) [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_kensetu041209.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/kensetu041209.pdf) 5回
+- 2022-12-09 建設経済常任委員会 資料1 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20221209nougyo01.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20221209nougyo01.pdf) 10回
 - 2022-12-09 建設経済常任委員会 資料2 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20221209sangyo02.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20221209sangyo02.pdf) 5回
 - 2023-02-28 総務教育常任委員会 資料1-2 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20230228kikaku0102.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20230228kikaku0102.pdf) 4回
 - 2023-04-19 総務教育常任委員会 資料1 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20230419kikaku01.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20230419kikaku01.pdf) 3回
