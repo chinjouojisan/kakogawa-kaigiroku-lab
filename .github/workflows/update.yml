@@ -1,5 +1,5 @@
 name: update
-# 月1回(毎月11日 午前3時ごろ・日本時間)、現任期の新しい会議録と、委員会資料PDFへのリンクを取り込んで、パックと全期の入口を作り直す。
+# 月1回(毎月11日 午前3時ごろ・日本時間)、現任期の新しい会議録と、委員会資料PDFへのリンク・資料の文字を取り込んで、パックと全期の入口を作り直す。
 # 規則のチェック(validate.py)に合格したときだけ公開する。失敗したら公開せず、GitHubからメールが届く。
 # 画面から手動で動かすこともできる(Actions → update → Run workflow)。
 on:
@@ -36,6 +36,12 @@ jobs:
         # 市議会サイトの資料ページが取れなくても、会議録の更新は止めない
         continue-on-error: true
         run: python fetch_materials.py
+      - name: install poppler
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+      - name: fetch new material pdf text
+        # 新しい資料PDFだけを取得して文字を取り出す(取得済みは飛ばす)。失敗しても会議録の更新は止めない
+        continue-on-error: true
+        run: python fetch_pdftext.py --max-files 300
       - name: commit raw
         if: always()
         run: |
