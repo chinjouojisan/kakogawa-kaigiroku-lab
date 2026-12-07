@@ -115,6 +115,19 @@ def agenda_lines(day):
     return [nf(x).strip() for x in ag if x and nf(x).strip()]
 
 
+MAT = []  # (日付, 委員会, 資料名, 本文テキストの相対パス, 元PDF, 本文)
+mt_dir = pathlib.Path("raw/materials_text")
+if mt_dir.exists():
+    for f in sorted(mt_dir.glob("*.txt")):
+        t = nf(f.read_text(encoding="utf-8"))
+        m1 = re.search(r"会議日: (\S+) / 委員会: ([^\n]+)", t)
+        m2 = re.search(r"資料名: ([^\n]+)", t)
+        m3 = re.search(r"元のPDF: (\S+)", t)
+        if m1:
+            MAT.append((m1.group(1), m1.group(2).strip(), m2.group(1).strip() if m2 else "", "raw/materials_text/" + f.name, m3.group(1) if m3 else "", t.split("-----", 1)[-1]))
+MAT.sort()
+M_MIN = 3
+
 RES = {}
 for (k, fid), txt in cache.items():
     if k in ("c", "p") and txt:
@@ -180,6 +193,20 @@ for tp in T:
             total += len(ag_rows) + len(qs) + len(cs) + len(ps)
             L.append(f"## {t['label']}")
             L += ["", *sec, ""]
+    mrows = []
+    for d, com, nm, rel, pdf, body in MAT:
+        n = count(body, kws)
+        if n >= M_MIN:
+            mrows.append(f"- {d} {com} {nm} [本文テキスト]({link(rel)}) / [元のPDF]({pdf}) {n}回")
+    if mrows:
+        L.append("## 委員会の配付資料(PDFから機械的に取り出した文字に、語が出るもの。全期の合計)")
+        L.append("")
+        L.append(f"資料の本文は表や図が崩れることがあります。数字は元のPDFで確かめてください。語が{M_MIN}回以上出るものを載せています。{len(mrows)} 件")
+        L += mrows[:150]
+        if len(mrows) > 150:
+            L.append(f"(ほか {len(mrows) - 150} 件は省略。資料の索引 materials/ から探してください)")
+        L.append("")
+        total += len(mrows)
     if total == 0:
         L.append("(該当なし)")
     (out / (tp["slug"] + ".md")).write_text("\n".join(L) + "\n", encoding="utf-8")

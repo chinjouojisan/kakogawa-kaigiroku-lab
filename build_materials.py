@@ -34,6 +34,15 @@ for tj in sorted(pathlib.Path(a.packs).glob("*/term.json")):
         for c in json.loads(cj.read_text(encoding="utf-8")):
             minutes[(c["date"], c.get("committee", ""))] = (c["fileName"], tj.parent.name)
 
+def pkey(url):
+    from urllib.parse import urlparse
+    pth = urlparse(url).path
+    m = re.search(r"/files/group/(\d+)/([^/]+)\.pdf$", pth, re.I)
+    base = (m.group(1) + "_" + m.group(2)) if m else re.sub(r"[^0-9A-Za-z_.-]", "_", pth.strip("/"))
+    return re.sub(r"[^0-9A-Za-z_.-]", "_", base)
+
+
+TXT = pathlib.Path("raw/materials_text")
 rows = list(csv.DictReader(open(src, encoding="utf-8-sig", newline="")))
 by = collections.defaultdict(lambda: collections.defaultdict(list))
 for r in rows:
@@ -42,7 +51,7 @@ for r in rows:
     by[r["日付"][:4]][(r["日付"], r["委員会"])].append(r)
 
 idx = ["# 委員会の配付資料(PDF)の索引\n",
-       "市議会サイトの「常任委員会資料」ページに載っている資料PDFへのリンクを、会議日ごとに並べたものです。PDFの中身はこのデータパックに含まれません(PDFを開いて確かめてください)。",
+       "市議会サイトの「常任委員会資料」ページに載っている資料PDFへのリンクを、会議日ごとに並べたものです。「本文テキスト」のリンクがあるものは、PDFから機械的に取り出した文字です(表や図は崩れることがあります。数字は必ず元のPDFで確かめてください)。リンクがないものは、まだ取り出していません。",
        "会議録がこのデータパックにある会議は、会議録へのリンクを添えています。資料は、会議録に「資料による報告」とだけ書かれている数値や内容を、確かめるときに使います。",
        "資料ページの掲載範囲は令和2年8月から現在までです(それより前は掲載がありません)。\n"]
 for y in sorted(by):
@@ -60,7 +69,14 @@ for y in sorted(by):
             head += " — 会議録: このデータパックには見つかりませんでした"
         L.append(head)
         for it in items:
-            L.append(f"- [{it['表示名']}]({it['URL']})")
+            line = f"- [{it['表示名']}]({it['URL']})"
+            tp = TXT / (pkey(it["URL"]) + ".txt")
+            if tp.exists():
+                head = tp.read_text(encoding="utf-8")[:700]
+                mm = re.search(r"文字数: (\d+) / 状態: ([^\n]+)", head)
+                st = mm.group(2) if mm else ""
+                line += f" — [本文テキスト]({BASE}/raw/materials_text/{pkey(it['URL'])}.txt)" + (f"({st})" if st and st != "文字あり" else "")
+            L.append(line)
         L.append("")
     (out / f"{y}.md").write_text("\n".join(L) + "\n", encoding="utf-8")
 (out / "index.md").write_text("\n".join(idx) + "\n", encoding="utf-8")
