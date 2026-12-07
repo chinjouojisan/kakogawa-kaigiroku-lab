@@ -49,6 +49,7 @@ try:
     log("robots.txt を確認しました")
 except Exception as e:
     log("robots.txt の取得に失敗(許可として扱います): %s" % e)
+    rp.allow_all = True  # 読み込みに失敗したままだと can_fetch が常に False になるため
 
 
 class P(HTMLParser):
