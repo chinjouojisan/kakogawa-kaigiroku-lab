@@ -48,3 +48,13 @@
 ### 本会議の日(語が多く出る日。一般質問の日は複数の質問を含みます) 1 日
 - 2026-09-04 令和 8年第4回定例会 第3号 [R080904A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2026-07/plenary/R080904A.md) 60回
 
+## 委員会の配付資料(PDFから機械的に取り出した文字に、語が出るもの。全期の合計)
+
+資料の本文は表や図が崩れることがあります。数字は元のPDFで確かめてください。語が3回以上出るものを載せています。6 件
+- 2023-05-18 福祉環境常任委員会 資料1 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20230518kankyou01.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20230518kankyou01.pdf) 3回
+- 2025-02-27 福祉教育常任委員会 資料1 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20250227kyouiku01.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20250227kyouiku01.pdf) 4回
+- 2025-07-18 福祉教育常任委員会 資料1-1 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20250718kyouikuiinnkai0101.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20250718kyouikuiinnkai0101.pdf) 4回
+- 2025-12-10 福祉教育常任委員会 資料2 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20251210kyouiku003.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20251210kyouiku003.pdf) 3回
+- 2026-01-20 福祉教育常任委員会 資料2 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20250120kyoikuiinnkai02.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20250120kyoikuiinnkai02.pdf) 33回
+- 2026-10-20 福祉教育常任委員会 資料1-1 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20261020kyouikuiinnkai0101.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20261020kyouikuiinnkai0101.pdf) 5回
+

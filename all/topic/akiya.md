@@ -50,3 +50,10 @@
 ### 一般質問・代表質問 1 件
 - 2026-09-03 織田正樹 代表質問 [R080903A-01](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2026-07/q/R080903A-01.md) 5回
 
+## 委員会の配付資料(PDFから機械的に取り出した文字に、語が出るもの。全期の合計)
+
+資料の本文は表や図が崩れることがあります。数字は元のPDFで確かめてください。語が3回以上出るものを載せています。3 件
+- 2020-11-17 福祉環境常任委員会 資料1-2 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_1117kankyou0102.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/1117kankyou0102.pdf) 3回
+- 2026-01-21 産業環境常任委員会 資料1 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20250121toshikeikaku01.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20250121toshikeikaku01.pdf) 14回
+- 2026-10-21 産業環境常任委員会 資料1 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20261021sangyokeizaibu01.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20261021sangyokeizaibu01.pdf) 5回
+

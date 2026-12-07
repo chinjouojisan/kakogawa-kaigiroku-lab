@@ -43,3 +43,14 @@
 - 2026-09-03 山下聖 一般質問 [R080903A-04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2026-07/q/R080903A-04.md) 4回
 - 2026-09-07 芦田伸一 一般質問 [R080907A-03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2026-07/q/R080907A-03.md) 3回
 
+## 委員会の配付資料(PDFから機械的に取り出した文字に、語が出るもの。全期の合計)
+
+資料の本文は表や図が崩れることがあります。数字は元のPDFで確かめてください。語が3回以上出るものを載せています。7 件
+- 2022-08-19 建設経済常任委員会 資料1-1 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20220819toshikeikaku0101.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20220819toshikeikaku0101.pdf) 3回
+- 2022-08-19 建設経済常任委員会 資料1-2 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20220819toshikeikaku0102.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20220819toshikeikaku0102.pdf) 3回
+- 2022-08-19 建設経済常任委員会 資料1-3 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20220819toshikeikaku0103.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20220819toshikeikaku0103.pdf) 5回
+- 2023-04-21 建設経済常任委員会 資料1-2 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20230421toshikeikaku0102.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20230421toshikeikaku0102.pdf) 3回
+- 2023-04-21 建設経済常任委員会 資料1-3 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20230421toshikeikaku0103.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20230421toshikeikaku0103.pdf) 5回
+- 2024-04-19 建設経済常任委員会 資料1-3 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20240419jyougesuidou0103.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20240419jyougesuidou0103.pdf) 8回
+- 2024-04-19 建設経済常任委員会 資料2 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20240419kensetu0202.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20240419kensetu0202.pdf) 3回
+

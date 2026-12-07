@@ -68,3 +68,13 @@
 ### 一般質問・代表質問 1 件
 - 2026-09-04 柘植厚人 一般質問 [R080904A-02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2026-07/q/R080904A-02.md) 11回
 
+## 委員会の配付資料(PDFから機械的に取り出した文字に、語が出るもの。全期の合計)
+
+資料の本文は表や図が崩れることがあります。数字は元のPDFで確かめてください。語が3回以上出るものを載せています。6 件
+- 2021-06-18 福祉環境常任委員会 資料2 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_0618kankyou02.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/0618kankyou02.pdf) 6回
+- 2023-05-18 福祉環境常任委員会 資料2-1 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20230518kankyou0201.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20230518kankyou0201.pdf) 7回
+- 2023-06-12 福祉環境常任委員会 資料1 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20230612kankyou01.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20230612kankyou01.pdf) 8回
+- 2023-08-18 福祉環境常任委員会 資料1 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20230818kankyou01.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20230818kankyou01.pdf) 4回
+- 2023-11-20 福祉環境常任委員会 資料1-2 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20231120kankyou0102.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20231120kankyou0102.pdf) 6回
+- 2024-06-12 福祉環境常任委員会 資料1 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20240612kankyou01.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20240612kankyou01.pdf) 14回
+

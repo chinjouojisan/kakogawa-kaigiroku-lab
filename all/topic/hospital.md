@@ -72,3 +72,15 @@
 ### 委員会・協議会の記録 1 件
 - 2026-08-20 福祉教育常任委員会 [R080820B09](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2026-07/committee/R080820B09.md) 11回(要点筆記)
 
+## 委員会の配付資料(PDFから機械的に取り出した文字に、語が出るもの。全期の合計)
+
+資料の本文は表や図が崩れることがあります。数字は元のPDFで確かめてください。語が3回以上出るものを載せています。8 件
+- 2020-08-20 福祉環境常任委員会 資料3 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_0820fukushi03.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/0820fukushi03.pdf) 5回
+- 2020-10-20 福祉環境常任委員会 資料2 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_1020fukushi02.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/1020fukushi02.pdf) 3回
+- 2021-03-02 福祉環境常任委員会 資料1 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_0302fukushi01.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/0302fukushi01.pdf) 7回
+- 2021-10-20 福祉環境常任委員会 資料1 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20211020kenkouiryo01.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20211020kenkouiryo01.pdf) 3回
+- 2024-04-19 建設経済常任委員会 資料2 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20240419tosikeikaku02.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20240419tosikeikaku02.pdf) 3回
+- 2024-07-19 福祉環境常任委員会 資料1-1 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_060719kenkouiryou0101.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/060719kenkouiryou0101.pdf) 3回
+- 2025-08-20 福祉教育常任委員会 資料2 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20250820kennkouiryou002.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20250820kennkouiryou002.pdf) 5回
+- 2026-02-27 福祉教育常任委員会 資料1 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20260227kennkouiryoubu01.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20260227kennkouiryoubu01.pdf) 4回
+

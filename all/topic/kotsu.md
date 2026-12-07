@@ -96,3 +96,23 @@
 - 2026-09-07 令和 8年第4回定例会 第4号 [R080907A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2026-07/plenary/R080907A.md) 65回
 - 2026-09-24 令和 8年第4回定例会 第5号 [R080924A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2026-07/plenary/R080924A.md) 14回
 
+## 委員会の配付資料(PDFから機械的に取り出した文字に、語が出るもの。全期の合計)
+
+資料の本文は表や図が崩れることがあります。数字は元のPDFで確かめてください。語が3回以上出るものを載せています。16 件
+- 2021-01-21 建設経済常任委員会 資料1 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_0121tokei01.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/0121tokei01.pdf) 10回
+- 2021-01-21 建設経済常任委員会 資料2 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_0121tokei02.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/0121tokei02.pdf) 6回
+- 2022-08-19 建設経済常任委員会 資料1-2 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20220819toshikeikaku0102.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20220819toshikeikaku0102.pdf) 8回
+- 2023-04-21 建設経済常任委員会 資料1-2 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20230421toshikeikaku0102.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20230421toshikeikaku0102.pdf) 8回
+- 2023-07-20 建設経済常任委員会 資料1 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20230720toshikeikaku01.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20230720toshikeikaku01.pdf) 11回
+- 2023-07-20 建設経済常任委員会 資料2 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20230720toshikeikaku02.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20230720toshikeikaku02.pdf) 15回
+- 2024-05-21 建設経済常任委員会 資料1 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20240521toshikeikaku01.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20240521toshikeikaku01.pdf) 13回
+- 2024-08-21 産業環境常任委員会 資料2 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_240821tosikeikaku02.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/240821tosikeikaku02.pdf) 5回
+- 2025-01-21 産業環境常任委員会 資料1 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20250121tosikeikaku01.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20250121tosikeikaku01.pdf) 5回
+- 2025-04-17 総務常任委員会 資料1 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20250417kikakubu1.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20250417kikakubu1.pdf) 3回
+- 2025-09-05 総務常任委員会 資料1 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20250905kikaku01.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20250905kikaku01.pdf) 3回
+- 2025-10-21 産業環境常任委員会 資料1-1 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20251021toshikeikaku0101.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20251021toshikeikaku0101.pdf) 12回
+- 2025-10-21 産業環境常任委員会 資料1-2 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20251021toshikeikaku0102.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20251021toshikeikaku0102.pdf) 4回
+- 2026-01-20 福祉教育常任委員会 資料1 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20250120kodomo01.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20250120kodomo01.pdf) 4回
+- 2026-04-17 総務常任委員会 資料1 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20260417kikaku01.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20260417kikaku01.pdf) 3回
+- 2026-11-20 産業環境常任委員会 資料1 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20261120toshikeikakubu01.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20261120toshikeikakubu01.pdf) 45回
+
