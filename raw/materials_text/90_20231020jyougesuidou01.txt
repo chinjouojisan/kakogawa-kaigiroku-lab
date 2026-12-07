@@ -1,0 +1,9 @@
+# 委員会資料PDFの文字(pdftotext -layout で機械的に取り出したもの)
+- 会議日: 2023-10-20 / 委員会: 建設経済常任委員会
+- 資料名: 資料1
+- 元のPDF: https://www.city.kakogawa.lg.jp/material/files/group/90/20231020jyougesuidou01.pdf
+- ページ数: 3 / 文字数: 0 / 状態: 文字なし(画像。OCR未実施)
+- 注意: 表や図は崩れることがあります。数字は必ず元のPDFで確かめてください。
+
+-----
+

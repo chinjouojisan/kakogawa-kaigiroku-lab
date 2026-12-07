@@ -1,0 +1,9 @@
+# 委員会資料PDFの文字(pdftotext -layout で機械的に取り出したもの)
+- 会議日: 2024-03-14 / 委員会: 建設経済常任委員会
+- 資料名: 建設経済常任委員会日程表（3月14日）
+- 元のPDF: https://www.city.kakogawa.lg.jp/material/files/group/90/20240314kensetukeizainitteihyou.pdf
+- ページ数: 2 / 文字数: 0 / 状態: 文字なし(画像。OCR未実施)
+- 注意: 表や図は崩れることがあります。数字は必ず元のPDFで確かめてください。
+
+-----
+
