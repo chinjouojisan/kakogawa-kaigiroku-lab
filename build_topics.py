@@ -128,6 +128,21 @@ if mt_dir.exists():
 MAT.sort()
 M_MIN = 3
 
+MATDAY = {}
+for d_, com_, nm_, rel_, pdf_, body_ in MAT:
+    MATDAY.setdefault((d_, com_), []).append((nm_, rel_, pdf_, body_))
+
+
+def mat_links(date, com, kws):
+    """同じ会議日・同じ委員会の資料のうち、語が出るものの本文テキストへのリンク"""
+    out_ = []
+    for nm_, rel_, pdf_, body_ in MATDAY.get((date, com), []):
+        n_ = count(body_, kws)
+        if n_ >= 1:
+            out_.append(f"[{nm_}の本文]({link(rel_)})({n_}回)")
+    return (" 【この日の資料: " + "、".join(out_[:6]) + "】") if out_ else ""
+
+
 RES = {}
 for (k, fid), txt in cache.items():
     if k in ("c", "p") and txt:
@@ -160,8 +175,9 @@ for tp in T:
                         mi = ITEM.search(x)
                         r = rr.get((mi.group(1), int(mi.group(2)))) if mi else None
                         texts.append(x + (" 【結果の文: " + " ／ ".join(r[:3]) + "】" if r else ""))
+                    ml = mat_links(day["date"], day.get("committee", ""), kws) if kind == "委員会" else ""
                     ag_rows.append((day["date"], day["fileName"], f"- {day['date']} {kind} {day.get('committee') or day.get('meeting', '')} "
-                                    f"[{day['fileName']}]({link(rel + '/' + sub + '/' + day['fileName'] + '.md')}) 議題: " + " / ".join(texts)))
+                                    f"[{day['fileName']}]({link(rel + '/' + sub + '/' + day['fileName'] + '.md')}) 議題: " + " / ".join(texts) + ml))
         if ag_rows:
             sec.append(f"### 議題(件名)に出る会議日 {len(ag_rows)} 日")
             sec += [r[2] for r in sorted(ag_rows)]
@@ -177,7 +193,7 @@ for tp in T:
         for c in t["C"]:
             n = count(cache[("c", c["fileName"])], kws)
             if n >= C_MIN:
-                cs.append((c["date"], c["fileName"], f"- {c['date']} {c.get('committee', '')} [{c['fileName']}]({link(rel + '/committee/' + c['fileName'] + '.md')}) {n}回(要点筆記)"))
+                cs.append((c["date"], c["fileName"], f"- {c['date']} {c.get('committee', '')} [{c['fileName']}]({link(rel + '/committee/' + c['fileName'] + '.md')}) {n}回(要点筆記)" + mat_links(c["date"], c.get("committee", ""), kws)))
         if cs:
             sec.append(f"### 委員会・協議会の記録 {len(cs)} 件")
             sec += [r[2] for r in sorted(cs)]

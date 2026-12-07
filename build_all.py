@@ -149,6 +149,7 @@ for t in terms:
 shards = collections.defaultdict(list)
 for w, per in inv.items():
     shards[w[0]].append((w, per))
+QL = lambda i: f"{qinfo[i]['term']['rel']}/q/{i}.md"  # 質問ファイルへのリンク(あとで絶対URLに直す)
 SH = []
 for ch, items in sorted(shards.items()):
     items.sort(key=lambda x: x[0])
@@ -160,7 +161,7 @@ for ch, items in sorted(shards.items()):
         for t in terms:
             v = sorted(per.get(t["label"], []), reverse=True)[:12]
             if v:
-                segs.append(f"[{t['label']}] " + "、".join(f"{qinfo[i]['q']['member_name']} {qinfo[i]['q']['date']} {i}({n})" for n, i in v))
+                segs.append(f"[{t['label']}] " + "、".join(f"{qinfo[i]['q']['member_name']} {qinfo[i]['q']['date']} [{i}]({QL(i)})({n})" for n, i in v))
         L.append(f"- {w}({tot}質問): " + " ／ ".join(segs))
         if tot > 12:
             # 載せきれない語は、質問IDだけの全件リストを付ける(日付順。IDの先頭が日付を表す)
@@ -168,7 +169,7 @@ for ch, items in sorted(shards.items()):
             for t in terms:
                 v = sorted((i for n, i in per.get(t["label"], [])), key=lambda i: (qinfo[i]["q"]["date"], i))
                 if v:
-                    full.append(f"[{t['label']}] " + "、".join(v))
+                    full.append(f"[{t['label']}] " + "、".join(f"[{i}]({QL(i)})" for i in v))
             L.append(f"  - 全件({tot}質問・日付順): " + " ／ ".join(full))
     (out / "term" / (ch + ".md")).write_text("\n".join(L) + "\n", encoding="utf-8")
     SH.append((ch, len(items)))
