@@ -9,8 +9,8 @@
 ## 前任期(令和4年7月〜令和8年7月)
 
 ### 議題(件名)に出る会議日 2 日
-- 2022-11-18 委員会 福祉環境常任委員会 [R041118B04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R041118B04.md) 議題: ・第二期加古川市子ども・子育て支援事業計画~中間年の見直し~について
-- 2025-10-20 委員会 福祉教育常任委員会 [R071020B09](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R071020B09.md) 議題: ・子育て世帯応援お米商品券配付事業の実施について
+- 2022-11-18 委員会 福祉環境常任委員会 [R041118B04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R041118B04.md) 議題: ・第二期加古川市子ども・子育て支援事業計画~中間年の見直し~について 【この日の資料: [福祉環境常任委員会日程表(11月18日)の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_fukushi041118.txt)(2回)、[資料1の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20221118kodomo01.txt)(10回)】
+- 2025-10-20 委員会 福祉教育常任委員会 [R071020B09](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R071020B09.md) 議題: ・子育て世帯応援お米商品券配付事業の実施について 【この日の資料: [福祉教育常任委員会日程表(10月20日)の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20251020fukushikyouikunitteihyou.txt)(1回)、[資料1の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20251020kodomo01.txt)(2回)】
 ### 一般質問・代表質問 33 件
 - 2022-09-08 玉川英樹 代表質問 [R040908A-01](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R040908A-01.md) 2回
 - 2022-09-08 相良大悟 代表質問 [R040908A-02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R040908A-02.md) 2回
@@ -47,13 +47,13 @@
 - 2026-05-29 中山俊明 一般質問 [R080529A-04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R080529A-04.md) 4回
 ### 委員会・協議会の記録 9 件
 - 2022-09-14 福祉環境常任委員会 [R040914B04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R040914B04.md) 5回(要点筆記)
-- 2022-11-18 福祉環境常任委員会 [R041118B04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R041118B04.md) 5回(要点筆記)
+- 2022-11-18 福祉環境常任委員会 [R041118B04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R041118B04.md) 5回(要点筆記) 【この日の資料: [福祉環境常任委員会日程表(11月18日)の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_fukushi041118.txt)(2回)、[資料1の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20221118kodomo01.txt)(10回)】
 - 2023-03-13 福祉環境常任委員会 [R050313B04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R050313B04.md) 8回(要点筆記)
 - 2023-09-14 福祉環境常任委員会 [R050914B04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R050914B04.md) 8回(要点筆記)
 - 2024-09-20 福祉教育常任委員会 [R060920B09](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R060920B09.md) 6回(要点筆記)
 - 2025-03-12 福祉教育常任委員会 [R070312B09](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R070312B09.md) 5回(要点筆記)
 - 2025-09-12 福祉教育常任委員会 [R070912B09](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R070912B09.md) 8回(要点筆記)
-- 2025-10-20 福祉教育常任委員会 [R071020B09](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R071020B09.md) 7回(要点筆記)
+- 2025-10-20 福祉教育常任委員会 [R071020B09](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R071020B09.md) 7回(要点筆記) 【この日の資料: [福祉教育常任委員会日程表(10月20日)の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20251020fukushikyouikunitteihyou.txt)(1回)、[資料1の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20251020kodomo01.txt)(2回)】
 - 2026-03-12 福祉教育常任委員会 [R080312B09](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R080312B09.md) 9回(要点筆記)
 ### 本会議の日(語が多く出る日。一般質問の日は複数の質問を含みます) 5 日
 - 2022-09-08 令和 4年第4回定例会 第2号 [R040908A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R040908A.md) 12回

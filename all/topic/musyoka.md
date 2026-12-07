@@ -9,9 +9,9 @@
 ## 前任期(令和4年7月〜令和8年7月)
 
 ### 議題(件名)に出る会議日 5 日
-- 2022-09-07 委員会 総務教育常任委員会 [R040907B02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R040907B02.md) 議題: ・請願第3号 小・中学校・養護学校の全児童・生徒の給食費を無償化することを求める請 【結果の文: 挙手少数であります。よって、本請願は、不採択と決定いたしました。理事者入替えのため、しばらくの間、休憩いたします。】
+- 2022-09-07 委員会 総務教育常任委員会 [R040907B02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R040907B02.md) 議題: ・請願第3号 小・中学校・養護学校の全児童・生徒の給食費を無償化することを求める請 【結果の文: 挙手少数であります。よって、本請願は、不採択と決定いたしました。理事者入替えのため、しばらくの間、休憩いたします。】 【この日の資料: [総務教育常任委員会日程表(9月7日)の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_soumu040907.txt)(1回)】
 - 2022-09-28 本会議 令和 4年第4回定例会 [R040928A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R040928A.md) 議題: 第 3 請願・請願第2号少人数学級・教職員定数の改善及び義務教育費国庫負担制度2分の1復元に関する件・請願第3号小・中学校・養護学校の全児童・生徒の給食費を無償化することを求める請願書・請願第4号消費税インボイス制度の実施中止を求める意見書の提出を求める請願 【結果の文: 委員会は、審査の結果、全会一致で採択と決定いたしました。 ／ 委員会は、審査の結果、賛成少数で不採択と決定しました。 ／ 委員会は、審査の結果、賛成少数で不採択と決定いたしました。】
-- 2024-12-11 委員会 福祉教育常任委員会 [R061211B09](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R061211B09.md) 議題: ・請願第6号 学校給食の無償化を求める意見書の提出及び地元食材を生かした学校給食の 【結果の文: 挙手多数でございます。よって、本件は賛成多数で採択と決定しました。ただいま採択されました請願第6号について、あらかじめ事務局が作成しました意見書案を配付させていただきます。それでは、事務局に朗読をお願いします。】
+- 2024-12-11 委員会 福祉教育常任委員会 [R061211B09](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R061211B09.md) 議題: ・請願第6号 学校給食の無償化を求める意見書の提出及び地元食材を生かした学校給食の 【結果の文: 挙手多数でございます。よって、本件は賛成多数で採択と決定しました。ただいま採択されました請願第6号について、あらかじめ事務局が作成しました意見書案を配付させていただきます。それでは、事務局に朗読をお願いします。】 【この日の資料: [福祉教育常任委員会日程表(12月11日)の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20241211hukushinitteihyou_.txt)(1回)】
 - 2024-12-20 本会議 令和 6年第5回定例会 [R061220A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R061220A.md) 議題: 第 3 請願・請願第6号学校給食の無償化を求める意見書の提出及び地元食材を生かした学校給食の実施を求める請願 【結果の文: 委員会は、審査の結果、賛成多数で採択と決定しました。 ／ 本請願を採択することに賛成の議員は賛成ボタンを、反対の議員は反対のボタンを押してください。 ／ 賛成少数です。 したがって、本請願は不採択とすることに決定しました。】
 - 2025-12-19 本会議 令和 7年第5回定例会 [R071219A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R071219A.md) 議題: 第46 意見書案第3号 学校給食の無償化に関する意見書 【結果の文: したがって、以上のように決定しました。 ／ 本案を原案のとおり決定することにご異議ございませんか。 ／ したがって、本案は原案のとおり可決されました。】
 ### 一般質問・代表質問 31 件
@@ -47,14 +47,14 @@
 - 2026-06-01 藤原繁樹 一般質問 [R080601A-02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R080601A-02.md) 32回
 - 2026-06-01 落合誠 一般質問 [R080601A-03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R080601A-03.md) 2回
 ### 委員会・協議会の記録 13 件
-- 2022-09-07 総務教育常任委員会 [R040907B02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R040907B02.md) 38回(要点筆記)
+- 2022-09-07 総務教育常任委員会 [R040907B02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R040907B02.md) 38回(要点筆記) 【この日の資料: [総務教育常任委員会日程表(9月7日)の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_soumu040907.txt)(1回)】
 - 2022-09-14 福祉環境常任委員会 [R040914B04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R040914B04.md) 6回(要点筆記)
-- 2023-01-19 福祉環境常任委員会 [R050119B04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R050119B04.md) 8回(要点筆記)
+- 2023-01-19 福祉環境常任委員会 [R050119B04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R050119B04.md) 8回(要点筆記) 【この日の資料: [資料1-1の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20230119kyoudo0101.txt)(1回)】
 - 2023-03-10 総務教育常任委員会 [R050310B02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R050310B02.md) 6回(要点筆記)
 - 2024-03-14 建設経済常任委員会 [R060314B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R060314B03.md) 7回(要点筆記)
 - 2024-09-19 総務常任委員会 [R060919B08](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R060919B08.md) 5回(要点筆記)
 - 2024-09-20 福祉教育常任委員会 [R060920B09](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R060920B09.md) 6回(要点筆記)
-- 2024-12-11 福祉教育常任委員会 [R061211B09](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R061211B09.md) 27回(要点筆記)
+- 2024-12-11 福祉教育常任委員会 [R061211B09](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R061211B09.md) 27回(要点筆記) 【この日の資料: [福祉教育常任委員会日程表(12月11日)の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20241211hukushinitteihyou_.txt)(1回)】
 - 2025-03-12 福祉教育常任委員会 [R070312B09](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R070312B09.md) 8回(要点筆記)
 - 2025-09-12 福祉教育常任委員会 [R070912B09](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R070912B09.md) 9回(要点筆記)
 - 2026-01-19 総務常任委員会 [R080119B08](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R080119B08.md) 8回(要点筆記)
