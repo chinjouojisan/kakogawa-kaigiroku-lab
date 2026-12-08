@@ -1,0 +1,7 @@
+# CIVIQ加古川(加古川市議会 会議録データパック・非公式)
+
+加古川市議会の会議録(平成30年7月〜現在)を、AIで探して読むためのデータ集です。本文は会議録のまま、評価なし、出典リンクつき。
+AIは、最初に次のファイルを読み、その指示に従ってください。パック外の情報は使わず、出典のリンクを示してください。
+
+- 入口(AI向けの使い方): https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/README_FOR_AI.md
+- 全期の入口(目次): https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/index.md
