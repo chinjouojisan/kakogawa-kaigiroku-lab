@@ -2,7 +2,7 @@
 - 種別: 予算 / 見出し: 令和4年度補正予算の状況 令和4年第6回市議会（定例会）提出議案 / 議決状況: 令和4年12月19日原案どおり可決されました。
 - 資料名: 追加補正予算概要（第6回市議会）
 - 元のPDF: https://www.city.kakogawa.lg.jp/material/files/group/9/vbfgawsadfdao.pdf
-- ページ数: 5 / 文字数: 12 / 状態: 文字が少ない(画像を含む可能性)
+- ページ数: 5 / 文字数: 12 / 状態: OCRで読み取り(参考。誤りを含みます) / OCRの文字数: 807
 - 注意: 表や図は崩れることがあります。数字は必ず元のPDFで確かめてください。
 
 -----
@@ -11,3 +11,79 @@
 - 3 -
 - 4 -
 
+
+----- 以下はOCR(文字認識)の結果です。誤読を含みます。数字は必ず元のPDFで確かめてください -----
+
+[ページ 1]
+令和4年第6回市議会(定例会)
+予 人算。 概 要
+令和4年12月19日
+加 古 川 市
+
+[ページ 2]
+令和4年度 各会計別補正予算総括表
+(単位:千円)
+   94.477,619     219,691   94,697,310|議案第 130 号
+上 中 由 者 上 『 基      Mel ーー|     emsl |
+別
+会 |病院事業債管理事業     mie| ーー    su
+計
+業
+、 |下    水道 事 業      15,837,007                   15,837,007
+ビニ3
+1ュー
+
+[ページ 3]
+令和4年度 補正予算 一般会計款別集計表
+(歳入)                          (単位:千円)
+al
+hm sl smal sm
+le smsml mad  -| sl
+larmses| ma | sg
+ra amzss| al | sl
+| essmezewers| wsd | mgl
+raysezes| agl | sl
+rmaweezwa| mml  -| sel
+zzzewaezs| sad | amd
+raaeeaees| wa  -| sl
+maawmaes| ad | md
+as saeewl seal | swad
+| aweeawewees| al  -| sl
+amsayama| wal  -| sl
+memmaerwel sel  -| al
+al md sma
+EE ETI還還TIEETT還還
+la ms s | mml | mw
+ps mw sl mm | sm
+as > sl wl sd wl
+aa sm sl mml | s叶
+as sw | asad | amd
+la | 計計
+asm | smal mal mad
+
+[ページ 4]
+(歳出)                                                                                                      (単位:千円)
+es
+hm as 中 紀 | sl
+ze am sl sem  -| mml |
+hs * ml mmml  -| smad
+rs を sl ad awagl smal
+iz * 中 sm | sl
+rme amssl ad  -| mml
+rm 』 sl ml -| im
+ah * sl md | 誠紀
+rm ga sl ml | 誠中
+ym mw | swl  -| ssl
+ae * 中 ami | amaml
+ers 中 md | ml
+asm | nad al gm| |
+
+[ページ 5]
+(議案第130号関係)       令和4年度 一般会計補正予算(第8回)明細
+
+(歳和歳出予算の補正)
+
+(歳入)                                                                                                                                                                  (単位:千円)
+| 罰旨 | 員トル
+(歳出)                                                                                                                                                                  (単位:千円)
+| ssm | sw中 = 。 ハろキパト118

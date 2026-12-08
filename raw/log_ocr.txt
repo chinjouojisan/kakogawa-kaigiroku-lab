@@ -257,3 +257,13 @@
 2026-12-08T04:49:46Z   OCR 9_suidouzigyo2.txt: 17 ページ / 3816 文字
 2026-12-08T04:50:35Z   OCR 9_suidouzyuunigatu.txt: 21 ページ / 5811 文字
 2026-12-08T04:50:35Z 今回 30 件 / 未処理 8 件
+2026-12-08T04:50:37Z OCR対象 8 件
+2026-12-08T04:51:48Z   OCR 9_tjkuytfhg.txt: 30 ページ / 17710 文字
+2026-12-08T04:51:54Z   OCR 9_tuikayosan.txt: 3 ページ / 244 文字
+2026-12-08T04:52:13Z   OCR 9_vbfgawsadfdao.txt: 5 ページ / 807 文字
+2026-12-08T04:52:22Z   OCR 9_yosangaiyoutuika.txt: 6 ページ / 953 文字
+2026-12-08T04:52:33Z   OCR 9_yosangaiyoutuika5.txt: 6 ページ / 991 文字
+2026-12-08T04:52:52Z   OCR 9_yosanngaiyo4.txt: 7 ページ / 1640 文字
+2026-12-08T04:53:03Z   OCR 9_yosanngaiyou7gatu.txt: 5 ページ / 1096 文字
+2026-12-08T04:53:20Z   OCR 9_yosanngaiyousei.txt: 10 ページ / 3732 文字
+2026-12-08T04:53:20Z 今回 8 件 / 未処理 0 件

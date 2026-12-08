@@ -2,8 +2,95 @@
 - 種別: 予算 / 見出し: 令和5年度補正予算の状況 令和5年第5回市議会（定例会）提出議案 / 議決状況: 令和5年12月18日原案どおり可決されました。
 - 資料名: 追加補正予算概要（第5回市議会）
 - 元のPDF: https://www.city.kakogawa.lg.jp/material/files/group/9/yosangaiyoutuika.pdf
-- ページ数: 6 / 文字数: 0 / 状態: 文字なし(画像。OCR未実施)
+- ページ数: 6 / 文字数: 0 / 状態: OCRで読み取り(参考。誤りを含みます) / OCRの文字数: 953
 - 注意: 表や図は崩れることがあります。数字は必ず元のPDFで確かめてください。
 
 -----
 
+
+----- 以下はOCR(文字認識)の結果です。誤読を含みます。数字は必ず元のPDFで確かめてください -----
+
+[ページ 1]
+令和5年第5回市議会(定例会)    “
+予算 概要
+令和5年12月18日
+
+-加 吉 川 市     |
+
+[ページ 2]
+さ
+
+[ページ 3]
+令和5年度 各会計別補正予算総括表
+(単位:千円)
+| 別
+間導上主還EECC還還EEEECCI還還
+| > * | weml -| wewl |
+業
+、 |下水 道 事 業  15,257,426     15,257,426
+| を * ml eel wal |
+ー-1-   「
+
+[ページ 4]
+令和5年度 補正予算 一般会計款別集計表
+
+(歳入)                          (単位:千円)
+SIEIECT還EE
+EE還還CREI間還COTC 還還還
+
+es >s| sm sw叶
+le rwassl sa | s記 っ
+eawaes| ml | sd
+| raRwmeewafs| aad -| ag |
+rawaeaee| wl  -] mwl
+rszwawaes| saegl  -| smgd |
+|] agl | sl |
+ymaeewzes| aml | sl
+ezrwzesl ad  -| sd
+区定年定義
+| ameeyewa| wel -| egl
+yseearaeal ml | ml
+peawayzsal mal  -| saal
+ye rw el meal amad sad
+re sa s| ml |] mwl
+Ian ms | 紀和 紹
+EE王還:室1 IK5]症3 還TO 還還
+ae | asl
+as mal m過 | sl
+EE琶ET 昌還EET
+la
+EEL還PTEIEPETCE還昌還
+
+-2-
+
+[ページ 5]
+・              (歳出)                                                                                                                  (単位:千円)
+ss
+EEE計還] IET ETI症昌昌
+ss sl mmd  -] ssl
+as sl meal sms sl
+EE本王国TI陣還BE 還5
+rs * sl awl | sl
+EEECEYJETT症是EECTCIEEEE還
+re = mad  -| |
+E提下還EEE DCE
+EE環斬IEEE
+FE王還還] CZ:還還EEETEEEEE
+ae sl al | ss記
+ar sm 誠 wl -| md
+Lasn | amal amsl ww
+
+[ページ 6]
+(緒第139号関係) 信和年度.一般会計拉下予算(第5回)明和
+(歳入歳出予算の補正)
+(大入                                               位:幅)
+16 国庫支出金| 2.124.333!物価高騰対応重点支援地方創生臨時交付金(財政課所管             106,217
+物価応人示援地方信和陸交付金(者・地才祉所管) 2.018116|
+EFZ 上PT
+(状             「                                (単位:円)
+| 3 民生 更| 2124.393|人岳人に対する時任付事業                  '
+waen | sesl 。 。。 。 。。 。 、 、
+(線胡許状の補正)
+(追加                                               (人:計円)
+ 1 社会柱祉凌 。 |邊民科非課税世帯に対する際時特別給付事業
+                           明                              「

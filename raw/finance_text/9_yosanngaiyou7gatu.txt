@@ -2,7 +2,7 @@
 - 種別: 予算 / 見出し: 令和4年度補正予算の状況 令和4年第3回市議会（臨時会）提出議案 / 議決状況: 令和4年7月28日原案どおり可決されました。
 - 資料名: 予算概要（第3回市議会）
 - 元のPDF: https://www.city.kakogawa.lg.jp/material/files/group/9/yosanngaiyou7gatu.pdf
-- ページ数: 5 / 文字数: 12 / 状態: 文字が少ない(画像を含む可能性)
+- ページ数: 5 / 文字数: 12 / 状態: OCRで読み取り(参考。誤りを含みます) / OCRの文字数: 1096
 - 注意: 表や図は崩れることがあります。数字は必ず元のPDFで確かめてください。
 
 -----
@@ -11,3 +11,97 @@
 - 3 -
 - 4 -
 
+
+----- 以下はOCR(文字認識)の結果です。誤読を含みます。数字は必ず元のPDFで確かめてください -----
+
+[ページ 1]
+令和4年第3回市議会(臨時会)
+予算 。 概 要
+令和4年7月26日
+加 古 川 市
+
+[ページ 2]
+令和4年度 各会計別補正予算総括表
+(単位:千円)
+     89,407,707      1.064,683     90,472,390]議案第 67 号
+別
+夜間休日応急診療事業      wa |     sa |
+学校給食費管理事業       1,145,351         14,085       1.159,436]議案第 68 号
+             wl |             wl |
+計
+      ml mm      本 | |
+業
+下 水 道 事 業      15,847,705                    15,847,705
+会
+昌     wel 。  ー|     stg| 。 |
+- 1 -
+
+[ページ 3]
+令和4年度 7月補正予算 一般会計款別集計表
+(歳入)                          (単位:千円)
+wl ws
+sl ssl asm
+la zar引 ml ] sl
+lm raaeal sl  -] ms
+lesazeal al | sal
+| eeeawweeeaa| mel  -| mml
+reteeszes| mel  -| mgl
+razemmzea| sl  -| sagl
+=ラwmammefa| al | al |
+rmeeazea| mgl  -| sl
+eazwwaeal am叶 | sm |
+aa see el | swgl |
+la eeeamesas| egl  -| al
+ymeaenma| aa  -| wl
+egmWaereml mal  -| mml
+mgl
+se | 吉叶  ] sm叶
+am ms sw ] ma
+am | | mw叶
+区琶KTT7症還7 KC
+as | sm
+EE還還CT 間ET還EE
+ser | sml maal mml
+。 2 -
+
+[ページ 4]
+(歳出)                                            (単位:千円)
+
+EE本
+rm * 引 m過っ | wl
+rem sl sm mgl se
+rm = sl meal wal amesd
+sa = ml sa叫 mal wwd
+nam jm呈| wi
+aramssl ml  -| ml
+ra = 中 誠呈 | wm
+er * ll sm  -| swwd
+nm gm ml sal  -| sl
+ae sw sl mm aad gag| |
+as mw 誠司 -| ws誠
+ar as 誠 sl | mwl |
+aasr | mml ja wa] |
+
+3 -
+
+[ページ 5]
+(議案第67号関係)  令和4年度 一般会計補正予算(第3回)明細
+(歳入歳出予算の補正)
+(歳入)                               (単位:千円)
+新型コロナウイルス感染症対応地方創生臨時交付金     677,897
+| ar | we蜂  ))〔nt〔{ほ |
+(歳出)                               (単位:千円)
+2 総務 費   490,360|総合計画事務事業                1.500
+スマートシティ推進事業              64,072
+1ICTを活用した安全・安心のまちづくり推進事業      334,361
+敵国 PP
+3 民 生 費   470,238|高齢者おでかけサポート事業            56,400
+| SegaをWW末。 = =
+| me | wl {nt〔{〈{〔†』qゴ |
+(議案第68号関係)       令和4年度 学校給食費管理事業特別会計補正予算(第1回)明細
+(歳入歳出予算の補正)
+(歳入)                               (単位:千円)
+| 双電 |  W
+(歳出)                               (単位:千円)
+ma | mw  、、)、)、)〔t〔t〔t{〈{〈〔〈{ん|
+- 4 -
