@@ -167,6 +167,93 @@ for (k, fid), txt in cache.items():
     if k in ("c", "p") and txt:
         RES[(k, fid)] = extract_results(txt, k)
 
+# ---- 抜粋ページ(語が出る発言を、前後の発言と一緒に、原文のまま集める) ----
+EXC_MAX = 30000   # 1ファイルの目安(文字数)
+PARA_CAP = 1800   # 1つの発言がこれより長いときは、語の前後だけを載せる
+
+
+def body_lines(text):
+    ls = text.split("\n")
+    if ls and ls[0].strip() == "---":
+        for i in range(1, len(ls)):
+            if ls[i].strip() == "---":
+                ls = ls[i + 1:]
+                break
+    return [x.strip() for x in ls if x.strip()]
+
+
+def clip(par, kws, cap):
+    if len(par) <= cap:
+        return par
+    pos = [par.find(k) for k in kws if par.find(k) >= 0]
+    c = min(pos) if pos else 0
+    st = max(0, c - cap // 2)
+    en = min(len(par), st + cap)
+    return ("…" if st > 0 else "") + par[st:en] + ("…(長いため一部。全文はリンク先)" if en < len(par) else "")
+
+
+def build_excerpts(tp, kws):
+    docs = []
+    for t in terms:
+        rel = t["dir"].as_posix()
+        for q in t["Q"]:
+            docs.append((q["date"], "q", q["id"], f"{q['member_name']} {q['type']}", f"{rel}/q/{q['id']}.md", cache[("q", q["id"])]))
+        for c in t["C"]:
+            docs.append((c["date"], "c", c["fileName"], c.get("committee", ""), f"{rel}/committee/{c['fileName']}.md", cache[("c", c["fileName"])]))
+        for p_ in t["P"]:
+            docs.append((p_["date"], "p", p_["fileName"], f"本会議 {p_.get('meeting', '')} {p_.get('number', '')}", f"{rel}/plenary/{p_['fileName']}.md", cache[("p", p_["fileName"])]))
+    prio = {"q": 0, "c": 1, "p": 2}
+    docs.sort(key=lambda x: (x[0], prio[x[1]], x[2]))
+    seen = set()
+    blocks = []  # (date, id, text, npara)
+    for date, k, fid, label, rel, text in docs:
+        lines = body_lines(text)
+        out_ = []
+        for i, ln in enumerate(lines):
+            if not ln.startswith("○") or not any(kw in ln for kw in kws):
+                continue
+            key = ln[:60] + str(len(ln))
+            if key in seen:
+                continue
+            seen.add(key)
+            prev = ""
+            if i > 0 and lines[i - 1].startswith("○") and not any(kw in lines[i - 1] for kw in kws):
+                prev = "> (直前の発言) " + clip(lines[i - 1], kws, 500) + "\n"
+            out_.append(prev + clip(ln, kws, PARA_CAP))
+        if out_:
+            head = f"### {date} {label} [{fid}]({link(rel)}) 該当の発言 {len(out_)} 件"
+            blocks.append((date, fid, head + "\n\n" + "\n\n".join(out_) + "\n", len(out_)))
+    d = out / (tp["slug"] + "_excerpts")
+    d.mkdir(exist_ok=True)
+    for old in d.glob("*.md"):
+        old.unlink()
+    files = []
+    cur, size = [], 0
+    for b in blocks:
+        if cur and size + len(b[2]) > EXC_MAX:
+            files.append(cur)
+            cur, size = [], 0
+        cur.append(b)
+        size += len(b[2])
+    if cur:
+        files.append(cur)
+    idx = [f"# 抜粋: {tp['name']}\n",
+           f"- 語(どれか1つでも含む発言を集めています): {'、'.join(tp['keywords'])}",
+           "- 会議録の発言(「○」で始まる1つの発言)のうち、語を含むものを、原文のまま日付順に並べたものです。要約・評価・AIの解釈は入っていません。",
+           "- 数字や記号は半角に統一しています。発言が長いときは、語の前後だけを載せ、「…」で示しています。直前の発言(質問など)を添えた箇所は「(直前の発言)」と示しています。",
+           "- 質問(q)と本会議で同じ発言があるときは、質問の側にだけ載せています。語を含まない言い換えの発言は拾えていません。",
+           "- 金額・単価・答弁を探すときは、この抜粋を読み、必要な箇所だけ、各会議のリンク先の全文で確かめてください。\n",
+           "## ファイル一覧(日付順)"]
+    for n, fb in enumerate(files, 1):
+        name = f"{n:02d}_{fb[0][0]}_{fb[-1][0]}.md"
+        txt = [f"# 抜粋: {tp['name']} {fb[0][0]}〜{fb[-1][0]}\n", f"語: {'、'.join(tp['keywords'])}。語を含む発言を原文のまま集めたものです(入口: {BASE}/{a.out}/topic/{tp['slug']}_excerpts/index.md)。\n"]
+        txt += [b[2] for b in fb]
+        (d / name).write_text("\n".join(txt), encoding="utf-8")
+        idx.append(f"- [{fb[0][0]}〜{fb[-1][0]}]({BASE}/{a.out}/topic/{tp['slug']}_excerpts/{name}) 会議 {len(fb)} 件 / 発言 {sum(b[3] for b in fb)} 件")
+    (d / "index.md").write_text("\n".join(idx) + "\n", encoding="utf-8")
+    return len(files), sum(len(b[2]) for b in blocks), len(blocks)
+
+
 index = []
 for tp in T:
     kws = [nf(k) for k in tp["keywords"]]
@@ -177,6 +264,10 @@ for tp in T:
          "- 並びは日付順です。リンク先が本文の全文です。",
          "- 議題の行の「【結果の文】」は、その会議録の本文から、直前に出てきた件名に結びつけて機械的に抜いた決定の文です(要約ではなく、本文のまま)。まとめて審議した件では、別の件の結果が混じることがあるので、必ずリンク先の本文で確かめてください。\n"]
     total = 0
+    if tp.get("excerpts"):
+        nfiles, nchars, nblocks = build_excerpts(tp, kws)
+        print(f"抜粋 {tp['slug']}: {nfiles} ファイル / 会議 {nblocks} 件 / {nchars} 文字")
+        L.insert(1, f"- **語が出る発言の抜粋(原文のまま・日付順。金額や答弁は、まずここを読む): [{BASE}/{a.out}/topic/{tp['slug']}_excerpts/index.md]({BASE}/{a.out}/topic/{tp['slug']}_excerpts/index.md)**")
     for t in terms:
         d = t["dir"]
         rel = d.as_posix()
