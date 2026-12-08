@@ -49,7 +49,7 @@
 ### 委員会・協議会の記録 13 件
 - 2022-09-07 総務教育常任委員会 [R040907B02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R040907B02.md) 38回(要点筆記) 【この日の資料: [総務教育常任委員会日程表(9月7日)の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_soumu040907.txt)(1回)】
 - 2022-09-14 福祉環境常任委員会 [R040914B04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R040914B04.md) 6回(要点筆記)
-- 2023-01-19 福祉環境常任委員会 [R050119B04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R050119B04.md) 8回(要点筆記) 【この日の資料: [資料1-1の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20230119kyoudo0101.txt)(1回)】
+- 2023-01-19 福祉環境常任委員会 [R050119B04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R050119B04.md) 8回(要点筆記) 【この日の資料: [資料1-1の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20230119kyoudo0101.txt)(2回)】
 - 2023-03-10 総務教育常任委員会 [R050310B02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R050310B02.md) 6回(要点筆記)
 - 2024-03-14 建設経済常任委員会 [R060314B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R060314B03.md) 7回(要点筆記)
 - 2024-09-19 総務常任委員会 [R060919B08](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R060919B08.md) 5回(要点筆記)
@@ -104,4 +104,20 @@
 - 2026-08-19 総務常任委員会 資料1-2 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20260819_kikaku0102.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20260819_kikaku0102.pdf) 3回
 - 2026-08-19 総務常任委員会 資料1-3 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20260819_kikaku0103.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20260819_kikaku0103.pdf) 3回
 - 2026-10-20 福祉教育常任委員会 資料1-1 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20261020kyouikuiinnkai0101.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20261020kyouikuiinnkai0101.pdf) 4回
+
+## 予算・決算の書類(PDFから機械的に取り出した文字に、語が出るもの。全期の合計)
+
+表は崩れることがあります。数字は元のPDFで確かめてください。「(案)」は議決前の案です。語が3回以上出るものを載せています。12 件
+- 予算 令和5年度予算のポイント (令和5年度当初予算の状況 令和5年度予算の記者会見資料・ポイント) [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/finance_text/9_jifuisdhaskf.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/9/jifuisdhaskf.pdf) 3回
+- 予算 令和6年度予算のポイント (令和6年度当初予算の状況 令和6年度予算の記者会見資料・ポイント) [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/finance_text/9_rokunendoyosannpointo.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/9/rokunendoyosannpointo.pdf) 3回
+- 予算 令和6年度予算概要 (令和6年度当初予算の状況 令和6年第1回市議会(定例会)提出議案 / 令和6年3月25日原案どおり可決されました。) [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/finance_text/9_R6_tousho_sassi10.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/9/R6_tousho_sassi10.pdf) 4回
+- 予算 令和8年度予算のポイント (令和8年度当初予算の状況 令和8年度予算の記者会見資料・ポイント) [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/finance_text/9_R8point.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/9/R8point.pdf) 4回
+- 予算 令和8年度予算概要 (令和8年度当初予算の状況 令和8年第1回市議会(定例会)提出議案 / 令和8年3月24日原案どおり可決されました。) [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/finance_text/9_R08_10.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/9/R08_10.pdf) 6回
+- 決算 令和3年度各会計歳入歳出決算事項別明細書資料1/2(一般会計・歳入~一般会計・労働費) (令和3年度決算の状況 令和4年第4回市議会(定例会)提出 / 令和4年9月28日原案どおり認定されました。) [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/finance_text/9_R3kessan4-roudouhi.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/9/R3kessan4-roudouhi.pdf) 6回
+- 決算 令和5年度各会計歳入歳出決算事項別明細書資料 (令和5年度決算の状況 令和6年第4回市議会(定例会)提出 / 令和6年10月3日原案どおり認定されました。) [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/finance_text/9_R5kessan-sassi4.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/9/R5kessan-sassi4.pdf) 4回
+- 決算 令和5年度各会計歳入歳出決算報告書 (令和5年度決算の状況 令和6年第4回市議会(定例会)提出 / 令和6年10月3日原案どおり認定されました。) [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/finance_text/9_R5kessan-sassi2.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/9/R5kessan-sassi2.pdf) 5回
+- 決算 令和6年度各会計歳入歳出決算事項別明細書資料 (令和6年度決算の状況 令和7年第4回市議会(定例会)提出 / 令和7年9月26日原案どおり認定されました。) [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/finance_text/9_R6-sasshi4.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/9/R6-sasshi4.pdf) 5回
+- 決算 令和6年度各会計歳入歳出決算報告書 (令和6年度決算の状況 令和7年第4回市議会(定例会)提出 / 令和7年9月26日原案どおり認定されました。) [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/finance_text/9_R6-sasshi2.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/9/R6-sasshi2.pdf) 5回
+- 決算 令和7年度各会計歳入歳出決算事項別明細書資料 (令和7年度決算の状況 令和8年第4回市議会(定例会)提出 / 令和8年9月24日原案どおり認定されました。) [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/finance_text/9_202608240904.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/9/202608240904.pdf) 4回
+- 決算 令和7年度各会計歳入歳出決算報告書 (令和7年度決算の状況 令和8年第4回市議会(定例会)提出 / 令和8年9月24日原案どおり認定されました。) [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/finance_text/9_202608240902.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/9/202608240902.pdf) 6回
 

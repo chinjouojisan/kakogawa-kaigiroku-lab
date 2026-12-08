@@ -20,3 +20,11 @@
 - 2024-12-05 令和 6年第5回定例会 第2号 [R061205A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R061205A.md) 49回
 - 2025-03-04 令和 7年第1回定例会 第3号 [R070304A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R070304A.md) 67回
 
+## 予算・決算の書類(PDFから機械的に取り出した文字に、語が出るもの。全期の合計)
+
+表は崩れることがあります。数字は元のPDFで確かめてください。「(案)」は議決前の案です。語が3回以上出るものを載せています。4 件
+- 予算 令和7年度予算のポイント (令和7年度当初予算の状況 令和7年度予算の記者会見資料・ポイント) [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/finance_text/9_20250226.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/9/20250226.pdf) 4回
+- 予算 令和7年度予算概要 (令和7年度当初予算の状況 令和7年第1回市議会(定例会)提出議案 / 令和7年3月24日原案どおり可決されました。) [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/finance_text/9_202502075.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/9/202502075.pdf) 8回
+- 予算 令和8年度予算のポイント (令和8年度当初予算の状況 令和8年度予算の記者会見資料・ポイント) [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/finance_text/9_R8point.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/9/R8point.pdf) 4回
+- 予算 令和8年度予算概要 (令和8年度当初予算の状況 令和8年第1回市議会(定例会)提出議案 / 令和8年3月24日原案どおり可決されました。) [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/finance_text/9_R08_10.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/9/R08_10.pdf) 8回
+
