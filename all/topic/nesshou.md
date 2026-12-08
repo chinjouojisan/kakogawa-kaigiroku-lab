@@ -12,13 +12,17 @@
 - 2018-09-07 委員会 総務教育常任委員会 [H300907B02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/H300907B02.md) 議題: ・請願第15号 一日も早く幼小中学校の全教室にエアコンの設置を求める請願書
 - 2018-09-28 本会議 平成30年第4回定例会 [H300928A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/H300928A.md) 議題: 第 3 請願・請願第15号一日も早く幼小中学校の全教室にエアコンの設置を求める請願書・請願第16号加古川市内公立小・中学校の教室への空調設備設置について・請願第17号教職員定数改善と義務教育費国庫負担制度2分の1復元に関する件 【結果の文: 委員会は、審査の結果、賛成少数で不採択と決定いたしました。 ／ 本請願を採択することに賛成の議員は賛成ボタンを、反対の議員は反対のボタンを押してください。 ／ 賛成少数です。 したがって、本請願は不採択とすることに決定しました。】
 - 2020-07-17 委員会 総務教育常任委員会 [R020717B02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R020717B02.md) 議題: ・登下校時の熱中症対策等について(質問事項)
-### 一般質問・代表質問 16 件
+### 一般質問・代表質問 20 件
 - 2018-09-10 木谷万里 代表質問 [H300910A-01](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/H300910A-01.md) 2回
 - 2018-09-10 村上孝義 代表質問 [H300910A-03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/H300910A-03.md) 10回
 - 2018-09-11 野村明広 一般質問 [H300911A-07](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/H300911A-07.md) 27回
 - 2018-09-12 山本一郎 一般質問 [H300912A-01](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/H300912A-01.md) 10回
 - 2018-12-05 中村亮太 一般質問 [H301205A-02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/H301205A-02.md) 10回
 - 2018-12-05 岸本建樹 一般質問 [H301205A-04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/H301205A-04.md) 17回
+- 2019-06-07 森田俊和 一般質問 [R010607A-05](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R010607A-05.md) 3回
+- 2019-09-05 木谷万里 代表質問 [R010905A-01](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R010905A-01.md) 4回
+- 2019-09-06 立花俊治 一般質問 [R010906A-04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R010906A-04.md) 2回
+- 2019-12-05 中村亮太 一般質問 [R011205A-02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R011205A-02.md) 2回
 - 2020-06-09 谷真康 一般質問 [R020609A-05](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R020609A-05.md) 9回
 - 2020-06-09 大野恭平 一般質問 [R020609A-06](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R020609A-06.md) 2回
 - 2020-09-09 玉川英樹 代表質問 [R020909A-01](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R020909A-01.md) 2回

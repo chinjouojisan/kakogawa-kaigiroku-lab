@@ -8,11 +8,13 @@
 
 ## 前々任期(平成30年7月〜令和4年7月)
 
-### 一般質問・代表質問 3 件
+### 一般質問・代表質問 4 件
+- 2019-12-05 鍔木良子 一般質問 [R011205A-05](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R011205A-05.md) 34回
 - 2020-11-30 鍔木良子 一般質問 [R021130A-05](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R021130A-05.md) 13回
 - 2022-03-04 鍔木良子 一般質問 [R040304A-01](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R040304A-01.md) 27回
 - 2022-03-07 織田正樹 一般質問 [R040307A-05](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R040307A-05.md) 5回
-### 本会議の日(語が多く出る日。一般質問の日は複数の質問を含みます) 2 日
+### 本会議の日(語が多く出る日。一般質問の日は複数の質問を含みます) 3 日
+- 2019-12-05 令和元年第4回定例会 第3号 [R011205A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R011205A.md) 31回
 - 2020-11-30 令和 2年第6回定例会 第2号 [R021130A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R021130A.md) 12回
 - 2022-03-04 令和 4年第1回定例会 第3号 [R040304A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R040304A.md) 26回
 

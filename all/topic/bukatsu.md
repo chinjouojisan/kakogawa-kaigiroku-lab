@@ -8,15 +8,19 @@
 
 ## 前々任期(平成30年7月〜令和4年7月)
 
-### 議題(件名)に出る会議日 1 日
+### 議題(件名)に出る会議日 2 日
+- 2019-04-17 委員会 総務教育常任委員会 [H310417B02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/H310417B02.md) 議題: ・「加古川市中学校部活動ガイドライン(改訂版)」の策定について
 - 2022-05-19 委員会 総務教育常任委員会 [R040519B02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R040519B02.md) 議題: ・令和4年度地域部活動推進事業(文化部)について 【この日の資料: [総務教育常任委員会日程表(5月19日)の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_soumu040519.txt)(1回)、[資料3の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20220519kyouiku03.txt)(27回)】
-### 一般質問・代表質問 5 件
+### 一般質問・代表質問 7 件
 - 2018-09-11 野村明広 一般質問 [H300911A-07](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/H300911A-07.md) 2回
+- 2019-03-07 井上恭子 一般質問 [H310307A-01](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/H310307A-01.md) 2回
+- 2019-09-05 木谷万里 代表質問 [R010905A-01](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R010905A-01.md) 5回
 - 2020-09-09 玉川英樹 代表質問 [R020909A-01](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R020909A-01.md) 7回
 - 2021-12-02 柘植厚人 一般質問 [R031202A-01](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R031202A-01.md) 18回
 - 2022-03-03 玉川英樹 代表質問 [R040303A-01](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R040303A-01.md) 22回
 - 2022-03-03 村上孝義 代表質問 [R040303A-03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R040303A-03.md) 14回
-### 委員会・協議会の記録 4 件
+### 委員会・協議会の記録 5 件
+- 2019-04-17 総務教育常任委員会 [H310417B02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/H310417B02.md) 10回(要点筆記)
 - 2020-09-08 建設経済常任委員会 [R020908B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R020908B03.md) 5回(要点筆記)
 - 2020-09-14 総務教育常任委員会 [R020914B02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R020914B02.md) 5回(要点筆記)
 - 2022-03-11 総務教育常任委員会 [R040311B02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R040311B02.md) 13回(要点筆記)

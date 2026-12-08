@@ -2,6 +2,7 @@
 
 書式: 語(質問数) [期] 議員名 日付 質問ID(回数)。期ごとに、回数の多い順に最大12件。質問数が12を超える語には、次の行に、質問IDだけの全件リストを付けています。全文は、期のフォルダの q/<質問ID>.md(各期のフォルダ名は index.md にあります)。
 
+- NET(1質問): [前々任期(平成30年7月〜令和4年7月)] 稲次誠 2019-06-10 [R010610A-06](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R010610A-06.md)(6)
 - NEXCO(1質問): [前々任期(平成30年7月〜令和4年7月)] 村上孝義 2018-09-10 [H300910A-03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/H300910A-03.md)(3)
 - NHK(1質問): [前任期(令和4年7月〜令和8年7月)] 立花俊治 2023-06-08 [R050608A-06](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R050608A-06.md)(3)
 - NPO(5質問): [前々任期(平成30年7月〜令和4年7月)] 桃井祥子 2021-09-10 [R030910A-03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R030910A-03.md)(2) ／ [前任期(令和4年7月〜令和8年7月)] 岡田妙子 2024-06-07 [R060607A-08](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R060607A-08.md)(5)、森田俊和 2025-09-10 [R070910A-08](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R070910A-08.md)(2)、井上恭子 2025-06-03 [R070603A-04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R070603A-04.md)(2)、東田寿啓 2022-12-02 [R041202A-03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R041202A-03.md)(2)

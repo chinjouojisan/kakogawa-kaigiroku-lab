@@ -8,6 +8,9 @@
 
 ## 前々任期(平成30年7月〜令和4年7月)
 
+### 議題(件名)に出る会議日 2 日
+- 2019-01-21 委員会 建設経済常任委員会 [H310121B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/H310121B03.md) 議題: ・水足戸ヶ池周辺地区産業団地開発事業事業化検討パートナーの募集について
+- 2019-05-21 委員会 建設経済常任委員会 [R010521B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R010521B03.md) 議題: ・水足戸ヶ池周辺地区産業団地開発事業 事業化検討パートナーとの協定締結について
 ### 一般質問・代表質問 7 件
 - 2018-09-11 西村雅文 一般質問 [H300911A-02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/H300911A-02.md) 2回
 - 2018-12-05 西村雅文 一般質問 [H301205A-09](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/H301205A-09.md) 4回
@@ -16,6 +19,10 @@
 - 2020-03-05 渡辺征爾 代表質問 [R020305A-04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R020305A-04.md) 2回
 - 2022-03-03 村上孝義 代表質問 [R040303A-03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R040303A-03.md) 3回
 - 2022-05-17 村上孝義 一般質問 [R040517A-05](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R040517A-05.md) 3回
+### 委員会・協議会の記録 3 件
+- 2019-01-21 建設経済常任委員会 [H310121B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/H310121B03.md) 26回(要点筆記)
+- 2019-05-21 建設経済常任委員会 [R010521B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R010521B03.md) 8回(要点筆記)
+- 2019-07-19 建設経済常任委員会 [R010719B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R010719B03.md) 5回(要点筆記)
 
 ## 前任期(令和4年7月〜令和8年7月)
 

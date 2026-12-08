@@ -8,7 +8,7 @@
 
 ## 前々任期(平成30年7月〜令和4年7月)
 
-### 議題(件名)に出る会議日 50 日
+### 議題(件名)に出る会議日 66 日
 - 2018-07-27 本会議 平成30年第3回臨時会 [H300727A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/H300727A.md) 議題: 第 4 議案第70号 加古川市介護保険条例の一部を改正する条例を定めること 【結果の文: したがって、以上のように決定しました。】
 - 2018-07-27 委員会 福祉環境常任委員会 [H300727B04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/H300727B04.md) 議題: ・議案第70号 加古川市介護保険条例の一部を改正する条例を定めること
 - 2018-07-30 本会議 平成30年第3回臨時会 [H300730A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/H300730A.md) 議題: 第 4 議案第70号 加古川市介護保険条例の一部を改正する条例を定めること 【結果の文: 本案を原案のとおり決定することにご異議ございませんか。 ／ したがって、本案は原案のとおり可決されました。 ／ したがって、以上のように決定しました。】
@@ -17,6 +17,22 @@
 - 2018-09-07 委員会 福祉環境常任委員会 [H300907B04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/H300907B04.md) 議題: ・議案第90号 加古川市重度心身障害者(児)介護手当支給条例の一部を改正する条例を / ・議案第80号 平成30年度加古川市後期高齢者医療事業特別会計補正予算(第1回) / ・議案第81号 平成30年度加古川市介護保険事業特別会計補正予算(第1回)
 - 2018-09-14 委員会 福祉環境常任委員会 [H300914B04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/H300914B04.md) 議題: ・認定第3号 平成29年度加古川市後期高齢者医療事業特別会計歳入歳出決算 【結果の文: 挙手多数でございます。よって本案は賛成多数で原案認定と決定いたしました。】 / ・認定第4号 平成29年度加古川市介護保険事業特別会計歳入歳出決算 【結果の文: 挙手多数でございます。よって、本案は賛成多数で原案認定と決定いたしました。】
 - 2018-09-28 本会議 平成30年第4回定例会 [H300928A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/H300928A.md) 議題: 第 6 議案第90号 加古川市重度心身障害者(児)介護手当支給条例の一部を改正する条例を定めること 【結果の文: 本案を原案のとおり、決定することにご異議ございませんか。 ／ したがって、本案は原案のとおり可決されました。】 / 第11 議案第80号 平成30年度加古川市後期高齢者医療事業特別会計補正予算(第1回) 【結果の文: 本案を原案のとおり、決定することにご異議ございませんか。 ／ したがって、本案は原案のとおり可決されました。】 / 第12 議案第81号 平成30年度加古川市介護保険事業特別会計補正予算(第1回) 【結果の文: 本案を原案のとおり、決定することにご異議ございませんか。 ／ したがって、本案は原案のとおり可決されました。】 / 第21 認定第 3号 平成29年度加古川市後期高齢者医療事業特別会計歳入歳出決算 【結果の文: 本件を原案のとおり、認定することに賛成の議員は賛成ボタンを、反対の議員は反対のボタンを押してください。 ／ 賛成多数です。 したがって、本件は原案のとおり認定されました。 ／ したがって、本件は原案のとおり認定されました。】
+- 2019-02-25 本会議 平成31年第1回定例会 [H310225A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/H310225A.md) 議題: 第 6 議案第 3号 平成30年度加古川市後期高齢者医療事業特別会計補正予算(第2回) / 第 7 議案第 4号 平成30年度加古川市介護保険事業特別会計補正予算(第2回) / 第18 議案第14号 平成31年度加古川市後期高齢者医療事業特別会計予算 / 第19 議案第15号 平成31年度加古川市介護保険事業特別会計予算
+- 2019-03-01 委員会 福祉環境常任委員会 [H310301B04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/H310301B04.md) 議題: ・議案第3号 平成30年度加古川市後期高齢者医療事業特別会計補正予算(第2回) / ・議案第4号 平成30年度加古川市介護保険事業特別会計補正予算(第2回) / ・後期高齢者医療の保険料軽減制度の見直しについて
+- 2019-03-11 本会議 平成31年第1回定例会 [H310311A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/H310311A.md) 議題: 第 7 議案第 3号 平成30年度加古川市後期高齢者医療事業特別会計補正予算(第2回) 【結果の文: 本案を原案のとおり、決定することにご異議ございませんか。 ／ したがって、本案は原案のとおり可決されました。】 / 第 8 議案第 4号 平成30年度加古川市介護保険事業特別会計補正予算(第2回) 【結果の文: 本案を原案のとおり、決定することにご異議ございませんか。 ／ したがって、本案は原案のとおり可決されました。】 / 第17 議案第14号 平成31年度加古川市後期高齢者医療事業特別会計予算 / 第18 議案第15号 平成31年度加古川市介護保険事業特別会計予算
+- 2019-03-14 委員会 福祉環境常任委員会 [H310314B04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/H310314B04.md) 議題: ・議案第14号 平成31年度加古川市後期高齢者医療事業特別会計予算 【結果の文: 挙手多数でございます。よって本案は賛成多数で原案可決と決定いたしました。理事者入れかえのため、しばらくの間休憩いたします。】 / ・議案第15号 平成31年度加古川市介護保険事業特別会計予算 【結果の文: 挙手多数でございます。よって本案は賛成多数で原案可決と決定いたしました。】
+- 2019-03-26 本会議 平成31年第1回定例会 [H310326A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/H310326A.md) 議題: 第15 議案第14号 平成31年度加古川市後期高齢者医療事業特別会計予算 【結果の文: 本案を原案のとおり決定することに賛成の議員は賛成ボタンを、反対の議員は反対のボタンを押してください。 ／ 賛成多数です。 したがって、本案は原案のとおり可決されました。 ／ したがって、本案は原案のとおり可決されました。】 / 第16 議案第15号 平成31年度加古川市介護保険事業特別会計予算 【結果の文: 本案を原案のとおり決定することに賛成の議員は賛成ボタンを、反対の議員は反対のボタンを押してください。 ／ 賛成多数です。 したがって、本案は原案のとおり可決されました。 ／ したがって、本案は原案のとおり可決されました。】
+- 2019-04-18 委員会 福祉環境常任委員会 [H310418B04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/H310418B04.md) 議題: ・平成31年度高齢者福祉施設サービスの基盤整備について
+- 2019-06-12 委員会 福祉環境常任委員会 [R010612B04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R010612B04.md) 議題: ・請願第2号 高齢者向けに、バス・タクシー優待利用券の交付を求める請願書 【結果の文: 挙手少数です。よって、本件は、賛成少数で不採択と決定しました。しばらくの間、休憩します。】 / ・後期高齢者医療保険料の賦課誤りについて
+- 2019-06-19 本会議 令和元年第1回定例会 [R010619A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R010619A.md) 議題: 第 3 請願・請願第1号教職員定数改善と義務教育費国庫負担制度2分の1復元に関する件・請願第3号10月1日の消費税引き上げストップを求める意見書採択について・請願第2号高齢者向けに、バス・タクシー優待利用券の交付を求める請願書 【結果の文: 委員会は、審査の結果、全会一致で採択と決定いたしました。 ／ 委員会は、審査の結果、賛成少数で不採択と決定いたしました。 ／ 本請願を採択することにご異議ございませんか。】
+- 2019-08-20 委員会 福祉環境常任委員会 [R010820B04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R010820B04.md) 議題: ・後期高齢者医療保険料の賦課誤りについて
+- 2019-09-03 本会議 令和元年第3回定例会 [R010903A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R010903A.md) 議題: 第 6 認定第 3号 平成30年度加古川市後期高齢者医療事業特別会計歳入歳出決算 / 第 7 認定第 4号 平成30年度加古川市介護保険事業特別会計歳入歳出決算 / 第20 議案第20号 令和元年度加古川市後期高齢者医療事業特別会計補正予算(第1回) / 第21 議案第21号 令和元年度加古川市介護保険事業特別会計補正予算(第1回)
+- 2019-09-04 委員会 福祉環境常任委員会 [R010904B04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R010904B04.md) 議題: ・議案第20号 令和元年度加古川市後期高齢者医療事業特別会計補正予算(第1回) / ・議案第21号 令和元年度加古川市介護保険事業特別会計補正予算(第1回)
+- 2019-09-11 委員会 福祉環境常任委員会 [R010911B04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R010911B04.md) 議題: ・認定第3号 平成30年度加古川市後期高齢者医療事業特別会計歳入歳出決算 【結果の文: 挙手多数です。よって、本案は賛成多数で原案認定と決定しました。】 / ・認定第4号 平成30年度加古川市介護保険事業特別会計歳入歳出決算 【結果の文: 挙手多数です。よって、本案は賛成多数で原案認定と決定しました。】
+- 2019-09-26 本会議 令和元年第3回定例会 [R010926A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R010926A.md) 議題: 第26 議案第20号 令和元年度加古川市後期高齢者医療事業特別会計補正予算(第1回) 【結果の文: 本案を原案のとおり決定することにご異議ございませんか。 ／ したがって、本案は原案のとおり可決されました。】 / 第27 議案第21号 令和元年度加古川市介護保険事業特別会計補正予算(第1回) 【結果の文: 本案を原案のとおり決定することにご異議ございませんか。 ／ したがって、本案は原案のとおり可決されました。】 / 第36 認定第 3号 平成30年度加古川市後期高齢者医療事業特別会計歳入歳出決算 【結果の文: 本件を原案のとおり認定することに、賛成の議員は賛成ボタンを、反対の議員は反対のボタンを押してください。 ／ 賛成多数です。 したがって、本件は原案のとおり認定されました。 ／ したがって、本件は原案のとおり認定されました。】 / 第37 認定第 4号 平成30年度加古川市介護保険事業特別会計歳入歳出決算 【結果の文: 本件を原案のとおり認定することに、賛成の議員は賛成ボタンを、反対の議員は反対のボタンを押してください。 ／ 賛成多数です。 したがって、本件は原案のとおり認定されました。 ／ したがって、本件は原案のとおり認定されました。】
+- 2019-12-03 本会議 令和元年第4回定例会 [R011203A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R011203A.md) 議題: 第 5 議案第54号 令和元年度加古川市介護保険事業特別会計補正予算(第2回)
+- 2019-12-10 委員会 福祉環境常任委員会 [R011210B04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R011210B04.md) 議題: ・議案第54号 令和元年度加古川市介護保険事業特別会計補正予算(第2回)
+- 2019-12-18 本会議 令和元年第4回定例会 [R011218A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R011218A.md) 議題: 第26 議案第54号 令和元年度加古川市介護保険事業特別会計補正予算(第2回) 【結果の文: 本案を原案のとおり決定することにご異議ございませんか。 ／ したがって、本案は原案のとおり可決されました。】
 - 2020-02-26 本会議 令和 2年第1回定例会 [R020226A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R020226A.md) 議題: 第 6 議案第 3号 令和元年度加古川市後期高齢者医療事業特別会計補正予算(第2回) / 第 7 議案第 4号 令和元年度加古川市介護保険事業特別会計補正予算(第3回) / 第18 議案第12号 令和2年度加古川市後期高齢者医療事業特別会計予算 / 第19 議案第13号 令和2年度加古川市介護保険事業特別会計予算
 - 2020-03-03 委員会 福祉環境常任委員会 [R020303B04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R020303B04.md) 議題: ・議案第3号 令和元年度加古川市後期高齢者医療事業特別会計補正予算(第2回) / ・議案第4号 令和元年度加古川市介護保険事業特別会計補正予算(第3回) / ・兵庫県後期高齢者医療の保険料率等の改正について
 - 2020-03-11 本会議 令和 2年第1回定例会 [R020311A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R020311A.md) 議題: 第 9 議案第 3号 令和元年度加古川市後期高齢者医療事業特別会計補正予算(第2回) 【結果の文: 委員会は、審査の結果、全会一致で原案可決と決定いたしました。 ／ 本案を原案のとおり決定することにご異議ございませんか。 ／ したがって、本案は原案のとおり可決されました。】 / 第10 議案第 4号 令和元年度加古川市介護保険事業特別会計補正予算(第3回) 【結果の文: 委員会は、審査の結果、全会一致で原案可決と決定いたしました。 ／ 本案を原案のとおり決定することにご異議ございませんか。 ／ したがって、本案は原案のとおり可決されました。】 / 第17 議案第12号 令和2年度加古川市後期高齢者医療事業特別会計予算 / 第18 議案第13号 令和2年度加古川市介護保険事業特別会計予算
@@ -59,7 +75,7 @@
 - 2022-05-17 本会議 令和 4年第2回定例会 [R040517A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R040517A.md) 議題: 第 7 議案第51号 令和4年度加古川市後期高齢者医療事業特別会計補正予算(第1回) / 第 8 議案第52号 令和4年度加古川市介護保険事業特別会計補正予算(第1回)
 - 2022-05-19 委員会 福祉環境常任委員会 [R040519B04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R040519B04.md) 議題: ・議案第51号 令和4年度加古川市後期高齢者医療事業特別会計補正予算(第1回) / ・議案第52号 令和4年度加古川市介護保険事業特別会計補正予算(第1回) 【この日の資料: [福祉環境常任委員会日程表(5月19日)の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_fukushi040519.txt)(3回)、[資料1の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20220519kenkouiryou.txt)(1回)】
 - 2022-05-24 本会議 令和 4年第2回定例会 [R040524A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R040524A.md) 議題: 第12 議案第51号 令和4年度加古川市後期高齢者医療事業特別会計補正予算(第1回) 【結果の文: 本案を原案のとおり決定することに、賛成の議員は賛成ボタンを、反対の議員は反対のボタンを押してください。 ／ 賛成多数です。 したがって、本案は原案のとおり可決されました。 ／ したがって、本案は原案のとおり可決されました。】 / 第13 議案第52号 令和4年度加古川市介護保険事業特別会計補正予算(第1回) 【結果の文: 本案を原案のとおり決定することに、賛成の議員は賛成ボタンを、反対の議員は反対のボタンを押してください。 ／ 賛成多数です。 したがって、本案は原案のとおり可決されました。 ／ したがって、本案は原案のとおり可決されました。】
-### 一般質問・代表質問 73 件
+### 一般質問・代表質問 97 件
 - 2018-09-10 木谷万里 代表質問 [H300910A-01](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/H300910A-01.md) 9回
 - 2018-09-10 相良大悟 代表質問 [H300910A-02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/H300910A-02.md) 2回
 - 2018-09-10 稲次誠 一般質問 [H300910A-05](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/H300910A-05.md) 2回
@@ -77,6 +93,30 @@
 - 2018-12-06 桃井祥子 一般質問 [H301206A-05](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/H301206A-05.md) 7回
 - 2018-12-06 鍔木良子 一般質問 [H301206A-06](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/H301206A-06.md) 10回
 - 2018-12-06 高木英里 一般質問 [H301206A-08](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/H301206A-08.md) 2回
+- 2019-03-05 木谷万里 代表質問 [H310305A-01](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/H310305A-01.md) 35回
+- 2019-03-05 稲次誠 代表質問 [H310305A-02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/H310305A-02.md) 3回
+- 2019-03-05 井上隆司 代表質問 [H310305A-03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/H310305A-03.md) 5回
+- 2019-03-05 相良大悟 代表質問 [H310305A-04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/H310305A-04.md) 8回
+- 2019-03-06 立花俊治 一般質問 [H310306A-01](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/H310306A-01.md) 5回
+- 2019-06-06 立花俊治 一般質問 [R010606A-02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R010606A-02.md) 4回
+- 2019-06-06 木谷万里 一般質問 [R010606A-03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R010606A-03.md) 77回
+- 2019-06-07 落合誠 一般質問 [R010607A-01](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R010607A-01.md) 45回
+- 2019-06-07 松本裕之 一般質問 [R010607A-02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R010607A-02.md) 5回
+- 2019-06-07 柘植厚人 一般質問 [R010607A-03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R010607A-03.md) 108回
+- 2019-06-07 岸本建樹 一般質問 [R010607A-06](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R010607A-06.md) 3回
+- 2019-06-10 織田正樹 一般質問 [R010610A-01](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R010610A-01.md) 46回
+- 2019-06-10 大野恭平 一般質問 [R010610A-02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R010610A-02.md) 6回
+- 2019-06-10 谷真康 一般質問 [R010610A-04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R010610A-04.md) 114回
+- 2019-09-05 中村亮太 一般質問 [R010905A-04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R010905A-04.md) 7回
+- 2019-09-06 小林直樹 一般質問 [R010906A-02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R010906A-02.md) 4回
+- 2019-09-06 立花俊治 一般質問 [R010906A-04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R010906A-04.md) 3回
+- 2019-12-04 落合誠 一般質問 [R011204A-02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R011204A-02.md) 5回
+- 2019-12-04 井上恭子 一般質問 [R011204A-03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R011204A-03.md) 7回
+- 2019-12-04 立花俊治 一般質問 [R011204A-04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R011204A-04.md) 4回
+- 2019-12-04 織田正樹 一般質問 [R011204A-06](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R011204A-06.md) 3回
+- 2019-12-04 木谷万里 一般質問 [R011204A-07](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R011204A-07.md) 7回
+- 2019-12-05 岸本建樹 一般質問 [R011205A-08](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R011205A-08.md) 2回
+- 2019-12-05 白石信一 一般質問 [R011205A-09](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R011205A-09.md) 53回
 - 2020-03-05 相良大悟 代表質問 [R020305A-02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R020305A-02.md) 20回
 - 2020-03-05 森田俊和 代表質問 [R020305A-03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R020305A-03.md) 6回
 - 2020-03-05 岸本建樹 代表質問 [R020305A-05](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R020305A-05.md) 7回
@@ -133,7 +173,7 @@
 - 2022-05-17 谷真康 一般質問 [R040517A-03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R040517A-03.md) 4回
 - 2022-05-17 村上孝義 一般質問 [R040517A-05](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R040517A-05.md) 40回
 - 2022-05-17 立花俊治 一般質問 [R040517A-06](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R040517A-06.md) 2回
-### 委員会・協議会の記録 33 件
+### 委員会・協議会の記録 48 件
 - 2018-08-20 福祉環境常任委員会 [H300820B04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/H300820B04.md) 9回(要点筆記)
 - 2018-08-21 建設経済常任委員会 [H300821B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/H300821B03.md) 9回(要点筆記)
 - 2018-09-07 福祉環境常任委員会 [H300907B04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/H300907B04.md) 9回(要点筆記)
@@ -141,6 +181,21 @@
 - 2018-09-18 建設経済常任委員会 [H300918B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/H300918B03.md) 25回(要点筆記)
 - 2018-11-20 福祉環境常任委員会 [H301120B04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/H301120B04.md) 7回(要点筆記)
 - 2018-12-07 総務教育常任委員会 [H301207B02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/H301207B02.md) 5回(要点筆記)
+- 2019-03-01 福祉環境常任委員会 [H310301B04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/H310301B04.md) 12回(要点筆記)
+- 2019-03-14 福祉環境常任委員会 [H310314B04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/H310314B04.md) 142回(要点筆記)
+- 2019-03-15 建設経済常任委員会 [H310315B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/H310315B03.md) 14回(要点筆記)
+- 2019-04-18 福祉環境常任委員会 [H310418B04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/H310418B04.md) 50回(要点筆記)
+- 2019-06-11 総務教育常任委員会 [R010611B02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R010611B02.md) 5回(要点筆記)
+- 2019-06-12 福祉環境常任委員会 [R010612B04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R010612B04.md) 26回(要点筆記)
+- 2019-06-13 建設経済常任委員会 [R010613B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R010613B03.md) 12回(要点筆記)
+- 2019-07-19 総務教育常任委員会 [R010719B02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R010719B02.md) 12回(要点筆記)
+- 2019-07-19 建設経済常任委員会 [R010719B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R010719B03.md) 8回(要点筆記)
+- 2019-08-20 福祉環境常任委員会 [R010820B04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R010820B04.md) 9回(要点筆記)
+- 2019-09-04 福祉環境常任委員会 [R010904B04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R010904B04.md) 9回(要点筆記)
+- 2019-09-11 福祉環境常任委員会 [R010911B04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R010911B04.md) 80回(要点筆記)
+- 2019-09-12 建設経済常任委員会 [R010912B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R010912B03.md) 28回(要点筆記)
+- 2019-12-10 福祉環境常任委員会 [R011210B04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R011210B04.md) 8回(要点筆記)
+- 2019-12-11 建設経済常任委員会 [R011211B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R011211B03.md) 9回(要点筆記)
 - 2020-03-03 福祉環境常任委員会 [R020303B04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R020303B04.md) 23回(要点筆記)
 - 2020-03-16 福祉環境常任委員会 [R020316B04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R020316B04.md) 106回(要点筆記)
 - 2020-03-17 建設経済常任委員会 [R020317B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R020317B03.md) 5回(要点筆記)
@@ -167,7 +222,7 @@
 - 2022-03-15 建設経済常任委員会 [R040315B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R040315B03.md) 7回(要点筆記)
 - 2022-04-20 福祉環境常任委員会 [R040420B04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R040420B04.md) 5回(要点筆記) 【この日の資料: [福祉環境常任委員会日程表(4月20日)の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_fukushi040420.txt)(1回)、[資料1の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20220420fukushi01.txt)(2回)、[資料1の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20220420kenkouiryou.txt)(1回)、[資料2の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20220420kenkouiryou02.txt)(1回)】
 - 2022-05-19 福祉環境常任委員会 [R040519B04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R040519B04.md) 11回(要点筆記) 【この日の資料: [福祉環境常任委員会日程表(5月19日)の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_fukushi040519.txt)(3回)、[資料1の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20220519kenkouiryou.txt)(1回)】
-### 本会議の日(語が多く出る日。一般質問の日は複数の質問を含みます) 35 日
+### 本会議の日(語が多く出る日。一般質問の日は複数の質問を含みます) 46 日
 - 2018-09-06 平成30年第4回定例会 第1号 [H300906A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/H300906A.md) 30回
 - 2018-09-10 平成30年第4回定例会 第2号 [H300910A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/H300910A.md) 38回
 - 2018-09-11 平成30年第4回定例会 第3号 [H300911A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/H300911A.md) 24回
@@ -175,6 +230,17 @@
 - 2018-12-05 平成30年第5回定例会 第2号 [H301205A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/H301205A.md) 20回
 - 2018-12-06 平成30年第5回定例会 第3号 [H301206A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/H301206A.md) 25回
 - 2018-12-18 平成30年第5回定例会 第4号 [H301218A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/H301218A.md) 21回
+- 2019-02-25 平成31年第1回定例会 第1号 [H310225A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/H310225A.md) 23回
+- 2019-03-05 平成31年第1回定例会 第2号 [H310305A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/H310305A.md) 52回
+- 2019-03-11 平成31年第1回定例会 第5号 [H310311A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/H310311A.md) 13回
+- 2019-03-26 平成31年第1回定例会 第7号 [H310326A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/H310326A.md) 36回
+- 2019-06-06 令和元年第1回定例会 第1号 [R010606A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R010606A.md) 79回
+- 2019-06-07 令和元年第1回定例会 第2号 [R010607A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R010607A.md) 158回
+- 2019-06-10 令和元年第1回定例会 第3号 [R010610A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R010610A.md) 162回
+- 2019-06-19 令和元年第1回定例会 第4号 [R010619A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R010619A.md) 21回
+- 2019-09-26 令和元年第3回定例会 第5号 [R010926A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R010926A.md) 19回
+- 2019-12-04 令和元年第4回定例会 第2号 [R011204A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R011204A.md) 26回
+- 2019-12-05 令和元年第4回定例会 第3号 [R011205A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R011205A.md) 52回
 - 2020-02-26 令和 2年第1回定例会 第1号 [R020226A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R020226A.md) 22回
 - 2020-03-05 令和 2年第1回定例会 第2号 [R020305A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R020305A.md) 33回
 - 2020-03-09 令和 2年第1回定例会 第4号 [R020309A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R020309A.md) 19回

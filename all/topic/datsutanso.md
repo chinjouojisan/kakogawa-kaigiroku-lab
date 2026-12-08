@@ -8,8 +8,9 @@
 
 ## 前々任期(平成30年7月〜令和4年7月)
 
-### 一般質問・代表質問 10 件
+### 一般質問・代表質問 11 件
 - 2018-09-12 柘植厚人 一般質問 [H300912A-02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/H300912A-02.md) 8回
+- 2019-12-05 鍔木良子 一般質問 [R011205A-05](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R011205A-05.md) 2回
 - 2021-03-04 稲次誠 代表質問 [R030304A-02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R030304A-02.md) 2回
 - 2021-06-11 村上孝義 一般質問 [R030611A-05](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R030611A-05.md) 19回
 - 2021-12-01 岸本建樹 一般質問 [R031201A-05](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R031201A-05.md) 10回

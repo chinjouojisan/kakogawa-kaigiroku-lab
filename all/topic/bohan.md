@@ -8,16 +8,27 @@
 
 ## 前々任期(平成30年7月〜令和4年7月)
 
-### 議題(件名)に出る会議日 2 日
+### 議題(件名)に出る会議日 8 日
+- 2019-05-17 委員会 総務教育常任委員会 [R010517B02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R010517B02.md) 議題: ・通学路の安全点検と対策について(質問事項)
+- 2019-05-21 委員会 建設経済常任委員会 [R010521B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R010521B03.md) 議題: ・通学路以外の交通量の多い交差点の安全点検について(質問事項)
+- 2019-06-11 委員会 総務教育常任委員会 [R010611B02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R010611B02.md) 議題: ・陳情第6号 市内の保育施設及び市立学校教育機関付近の交通安全調査 【結果の文: 本件は全会一致で採択と決定いたしました。しばらくの間、休憩いたします。】
+- 2019-06-12 委員会 福祉環境常任委員会 [R010612B04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R010612B04.md) 議題: ・陳情第5号 市内の保育施設及び市立学校教育機関付近の交通安全調査
+- 2019-06-13 委員会 建設経済常任委員会 [R010613B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R010613B03.md) 議題: ・陳情第7号 市内の保育施設及び市立学校教育機関付近の交通安全調査
+- 2019-09-12 委員会 建設経済常任委員会 [R010912B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R010912B03.md) 議題: ・事務事業評価型決算審査 交通安全対策事業
 - 2021-09-07 委員会 福祉環境常任委員会 [R030907B04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R030907B04.md) 議題: ・第11次加古川市交通安全計画の策定について 【この日の資料: [福祉環境常任委員会日程表(9月7日)の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_fukushi030907.txt)(1回)、[資料1の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_0907siminkyodo01.txt)(11回)】
 - 2022-03-01 委員会 総務教育常任委員会 [R040301B02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R040301B02.md) 議題: ・通学路における合同点検の実施結果について 【この日の資料: [総務教育常任委員会日程表(3月1日)の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_soumu040301.txt)(1回)、[資料1の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_0301kyouiku01.txt)(4回)、[資料2-2の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_0301kikaku0202.txt)(2回)】
-### 一般質問・代表質問 15 件
+### 一般質問・代表質問 20 件
+- 2019-03-06 松本裕之 一般質問 [H310306A-04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/H310306A-04.md) 4回
+- 2019-06-10 織田正樹 一般質問 [R010610A-01](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R010610A-01.md) 5回
+- 2019-06-10 大野恭平 一般質問 [R010610A-02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R010610A-02.md) 12回
+- 2019-06-10 山本賢吾 一般質問 [R010610A-05](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R010610A-05.md) 4回
+- 2019-12-04 谷真康 一般質問 [R011204A-01](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R011204A-01.md) 21回
 - 2020-03-05 相良大悟 代表質問 [R020305A-02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R020305A-02.md) 2回
 - 2020-03-06 大野恭平 一般質問 [R020306A-06](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R020306A-06.md) 14回
 - 2020-03-09 山本賢吾 一般質問 [R020309A-03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R020309A-03.md) 2回
 - 2020-12-01 岸本建樹 一般質問 [R021201A-03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R021201A-03.md) 2回
 - 2021-03-05 山本賢吾 一般質問 [R030305A-01](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R030305A-01.md) 8回
-- 2021-03-08 井上恭子 一般質問 [R030308A-03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R030308A-03.md) 4回
+- 2021-03-08 井上恭子 一般質問 [R030308A-03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R030308A-03.md) 3回
 - 2021-06-11 山本賢吾 一般質問 [R030611A-02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R030611A-02.md) 3回
 - 2021-06-14 稲次誠 一般質問 [R030614A-03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R030614A-03.md) 43回
 - 2021-06-14 玉川英樹 一般質問 [R030614A-07](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R030614A-07.md) 2回
@@ -27,10 +38,20 @@
 - 2021-12-02 小林直樹 一般質問 [R031202A-03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R031202A-03.md) 60回
 - 2022-03-03 玉川英樹 代表質問 [R040303A-01](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R040303A-01.md) 7回
 - 2022-05-17 村上孝義 一般質問 [R040517A-05](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R040517A-05.md) 11回
-### 委員会・協議会の記録 14 件
+### 委員会・協議会の記録 24 件
 - 2018-07-27 総務教育常任委員会 [H300727B02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/H300727B02.md) 11回(要点筆記)
 - 2018-08-21 建設経済常任委員会 [H300821B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/H300821B03.md) 5回(要点筆記)
 - 2018-09-18 建設経済常任委員会 [H300918B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/H300918B03.md) 25回(要点筆記)
+- 2019-03-01 建設経済常任委員会 [H310301B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/H310301B03.md) 6回(要点筆記)
+- 2019-03-13 総務教育常任委員会 [H310313B02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/H310313B02.md) 5回(要点筆記)
+- 2019-03-15 建設経済常任委員会 [H310315B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/H310315B03.md) 21回(要点筆記)
+- 2019-05-17 総務教育常任委員会 [R010517B02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R010517B02.md) 27回(要点筆記)
+- 2019-05-21 建設経済常任委員会 [R010521B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R010521B03.md) 21回(要点筆記)
+- 2019-06-11 総務教育常任委員会 [R010611B02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R010611B02.md) 13回(要点筆記)
+- 2019-06-12 福祉環境常任委員会 [R010612B04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R010612B04.md) 10回(要点筆記)
+- 2019-06-13 建設経済常任委員会 [R010613B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R010613B03.md) 10回(要点筆記)
+- 2019-07-19 建設経済常任委員会 [R010719B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R010719B03.md) 17回(要点筆記)
+- 2019-09-12 建設経済常任委員会 [R010912B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R010912B03.md) 98回(要点筆記)
 - 2020-03-03 建設経済常任委員会 [R020303B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R020303B03.md) 14回(要点筆記)
 - 2020-03-17 建設経済常任委員会 [R020317B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R020317B03.md) 9回(要点筆記)
 - 2020-07-17 総務教育常任委員会 [R020717B02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R020717B02.md) 5回(要点筆記)
@@ -42,7 +63,10 @@
 - 2021-09-14 福祉環境常任委員会 [R030914B04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R030914B04.md) 11回(要点筆記) 【この日の資料: [福祉環境常任委員会日程表(9月14日)の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_fukushi030914.txt)(1回)】
 - 2022-03-01 総務教育常任委員会 [R040301B02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R040301B02.md) 26回(要点筆記) 【この日の資料: [総務教育常任委員会日程表(3月1日)の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_soumu040301.txt)(1回)、[資料1の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_0301kyouiku01.txt)(4回)、[資料2-2の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_0301kikaku0202.txt)(2回)】
 - 2022-03-14 福祉環境常任委員会 [R040314B04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R040314B04.md) 5回(要点筆記) 【この日の資料: [福祉環境常任委員会日程表(3月14日)の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_fukushi040314.txt)(1回)】
-### 本会議の日(語が多く出る日。一般質問の日は複数の質問を含みます) 5 日
+### 本会議の日(語が多く出る日。一般質問の日は複数の質問を含みます) 8 日
+- 2019-06-10 令和元年第1回定例会 第3号 [R010610A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R010610A.md) 20回
+- 2019-09-26 令和元年第3回定例会 第5号 [R010926A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R010926A.md) 21回
+- 2019-12-04 令和元年第4回定例会 第2号 [R011204A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R011204A.md) 20回
 - 2020-03-06 令和 2年第1回定例会 第3号 [R020306A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R020306A.md) 13回
 - 2020-03-11 令和 2年第1回定例会 第5号 [R020311A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R020311A.md) 12回
 - 2021-06-14 令和 3年第3回定例会 第2号 [R030614A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R030614A.md) 41回

@@ -8,17 +8,24 @@
 
 ## 前々任期(平成30年7月〜令和4年7月)
 
-### 一般質問・代表質問 4 件
+### 一般質問・代表質問 6 件
+- 2019-03-06 織田正樹 一般質問 [H310306A-02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/H310306A-02.md) 19回
+- 2019-06-06 藤原繁樹 一般質問 [R010606A-04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R010606A-04.md) 14回
 - 2020-03-05 森田俊和 代表質問 [R020305A-03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R020305A-03.md) 6回
 - 2020-03-09 藤原繁樹 一般質問 [R020309A-02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R020309A-02.md) 4回
-- 2020-09-10 原田幸廣 一般質問 [R020910A-04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R020910A-04.md) 26回
+- 2020-09-10 原田幸廣 一般質問 [R020910A-04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R020910A-04.md) 25回
 - 2021-03-05 藤原繁樹 一般質問 [R030305A-05](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R030305A-05.md) 7回
-### 委員会・協議会の記録 4 件
+### 委員会・協議会の記録 7 件
 - 2018-09-18 建設経済常任委員会 [H300918B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/H300918B03.md) 11回(要点筆記)
+- 2019-03-15 建設経済常任委員会 [H310315B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/H310315B03.md) 12回(要点筆記)
+- 2019-07-19 建設経済常任委員会 [R010719B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R010719B03.md) 16回(要点筆記)
+- 2019-09-12 建設経済常任委員会 [R010912B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R010912B03.md) 6回(要点筆記)
 - 2020-03-17 建設経済常任委員会 [R020317B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R020317B03.md) 7回(要点筆記)
 - 2020-09-15 福祉環境常任委員会 [R020915B04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R020915B04.md) 5回(要点筆記)
 - 2021-09-15 建設経済常任委員会 [R030915B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R030915B03.md) 8回(要点筆記)
-### 本会議の日(語が多く出る日。一般質問の日は複数の質問を含みます) 1 日
+### 本会議の日(語が多く出る日。一般質問の日は複数の質問を含みます) 3 日
+- 2019-03-06 平成31年第1回定例会 第3号 [H310306A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/H310306A.md) 18回
+- 2019-06-06 令和元年第1回定例会 第1号 [R010606A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R010606A.md) 13回
 - 2020-09-10 令和 2年第5回定例会 第3号 [R020910A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R020910A.md) 22回
 
 ## 前任期(令和4年7月〜令和8年7月)

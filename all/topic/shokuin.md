@@ -8,26 +8,40 @@
 
 ## 前々任期(平成30年7月〜令和4年7月)
 
-### 議題(件名)に出る会議日 4 日
+### 議題(件名)に出る会議日 10 日
+- 2019-09-03 本会議 令和元年第3回定例会 [R010903A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R010903A.md) 議題: 第27 議案第27号 加古川市会計年度任用職員の給与及び報酬等に関する条例を定めること
+- 2019-09-04 委員会 総務教育常任委員会 [R010904B02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R010904B02.md) 議題: ・議案第27号 加古川市会計年度任用職員の給与及び報酬等に関する条例を定めること 【結果の文: 挙手多数であります。よって本案は、賛成多数で原案可決と決定しました。】
+- 2019-09-26 本会議 令和元年第3回定例会 [R010926A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R010926A.md) 議題: 第 4 議案第27号 加古川市会計年度任用職員の給与及び報酬等に関する条例を定めること 【結果の文: 委員会は、審査の結果、賛成多数で原案可決と決定しました。 ／ 委員会は、審査の結果、全会一致で原案可決と決定しました。 ／ 本案を原案のとおり決定することに、賛成の議員は賛成ボタンを、反対の議員は反対のボタンを押してください。】
+- 2019-12-03 本会議 令和元年第4回定例会 [R011203A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R011203A.md) 議題: 第14 議案第63号 加古川市会計年度任用職員の給与及び報酬等に関する条例の一部を改正する条例を定めること
+- 2019-12-09 委員会 総務教育常任委員会 [R011209B02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R011209B02.md) 議題: ・議案第63号 加古川市会計年度任用職員の給与及び報酬等に関する条例の一部を改正する
+- 2019-12-18 本会議 令和元年第4回定例会 [R011218A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R011218A.md) 議題: 第11 議案第63号 加古川市会計年度任用職員の給与及び報酬等に関する条例の一部を改正する条例を定めること 【結果の文: 本案を原案のとおり決定することにご異議ございませんか。 ／ したがって、本案は原案のとおり可決されました。】
 - 2020-02-26 本会議 令和 2年第1回定例会 [R020226A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R020226A.md) 議題: 第37 議案第32号 加古川市会計年度任用職員の給与及び報酬等に関する条例の一部を改正する条例を定めること
 - 2020-03-12 本会議 令和 2年第1回定例会 [R020312A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R020312A.md) 議題: 第10 議案第32号 加古川市会計年度任用職員の給与及び報酬等に関する条例の一部を改正する条例を定めること
 - 2020-03-13 委員会 総務教育常任委員会 [R020313B02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R020313B02.md) 議題: ・議案第32号 加古川市会計年度任用職員の給与及び報酬等に関する条例の一部を改正する
 - 2020-03-26 本会議 令和 2年第1回定例会 [R020326A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R020326A.md) 議題: 第 9 議案第32号 加古川市会計年度任用職員の給与及び報酬等に関する条例の一部を改正する条例を定めること 【結果の文: 本案を原案のとおり決定することにご異議ございませんか。 ／ したがって、本案は原案のとおり可決されました。】
-### 一般質問・代表質問 8 件
+### 一般質問・代表質問 12 件
 - 2018-12-06 鍔木良子 一般質問 [H301206A-06](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/H301206A-06.md) 2回
 - 2018-12-06 井上恭子 一般質問 [H301206A-07](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/H301206A-07.md) 2回
+- 2019-03-05 井上隆司 代表質問 [H310305A-03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/H310305A-03.md) 2回
+- 2019-03-05 柘植厚人 代表質問 [H310305A-06](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/H310305A-06.md) 2回
+- 2019-09-05 木谷万里 代表質問 [R010905A-01](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R010905A-01.md) 3回
+- 2019-09-05 中村亮太 一般質問 [R010905A-04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R010905A-04.md) 3回
 - 2020-06-09 岡田妙子 一般質問 [R020609A-02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R020609A-02.md) 6回
 - 2020-09-09 渡辺征爾 一般質問 [R020909A-07](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R020909A-07.md) 2回
 - 2021-03-08 西村雅文 一般質問 [R030308A-02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R030308A-02.md) 4回
 - 2021-09-09 岸本建樹 一般質問 [R030909A-04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R030909A-04.md) 5回
 - 2022-03-03 玉川英樹 代表質問 [R040303A-01](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R040303A-01.md) 2回
 - 2022-03-03 村上孝義 代表質問 [R040303A-03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R040303A-03.md) 10回
-### 委員会・協議会の記録 4 件
+### 委員会・協議会の記録 6 件
+- 2019-03-15 建設経済常任委員会 [H310315B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/H310315B03.md) 8回(要点筆記)
+- 2019-09-04 総務教育常任委員会 [R010904B02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R010904B02.md) 7回(要点筆記)
 - 2020-03-13 総務教育常任委員会 [R020313B02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R020313B02.md) 11回(要点筆記)
 - 2020-09-14 総務教育常任委員会 [R020914B02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R020914B02.md) 6回(要点筆記)
 - 2020-09-16 建設経済常任委員会 [R020916B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R020916B03.md) 5回(要点筆記)
 - 2021-03-12 総務教育常任委員会 [R030312B02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R030312B02.md) 5回(要点筆記)
-### 本会議の日(語が多く出る日。一般質問の日は複数の質問を含みます) 1 日
+### 本会議の日(語が多く出る日。一般質問の日は複数の質問を含みます) 3 日
+- 2019-09-03 令和元年第3回定例会 第1号 [R010903A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R010903A.md) 27回
+- 2019-09-26 令和元年第3回定例会 第5号 [R010926A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R010926A.md) 13回
 - 2022-03-03 令和 4年第1回定例会 第2号 [R040303A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R040303A.md) 12回
 
 ## 前任期(令和4年7月〜令和8年7月)
