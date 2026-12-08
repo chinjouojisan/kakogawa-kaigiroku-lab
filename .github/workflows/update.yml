@@ -42,6 +42,12 @@ jobs:
         # 新しい資料PDFだけを取得して文字を取り出す(取得済みは飛ばす)。失敗しても会議録の更新は止めない
         continue-on-error: true
         run: python fetch_pdftext.py --max-files 300
+      - name: fetch budget and settlement documents
+        # 市の「予算」「決算」ページ(年2回ほど更新)。新しい書類だけを取得して文字を取り出す。失敗しても会議録の更新は止めない
+        continue-on-error: true
+        run: |
+          python fetch_finance.py
+          python fetch_pdftext.py --csv raw/finance.csv --out raw/finance_text --squeeze --log raw/log_finance_text.txt --max-files 60
       - name: commit raw
         if: always()
         run: |
