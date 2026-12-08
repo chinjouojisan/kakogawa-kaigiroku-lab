@@ -8,6 +8,7 @@ topics.json の各話題について、各期のパックから次を機械的�
 使い方: python build_topics.py --repo chinjouojisan/kakogawa-kaigiroku-lab
 """
 import argparse
+import collections
 import json
 import pathlib
 import re
@@ -192,7 +193,15 @@ def clip(par, kws, cap):
     return ("…" if st > 0 else "") + par[st:en] + ("…(長いため一部。全文はリンク先)" if en < len(par) else "")
 
 
+try:
+    from memberspeech import Speakers
+    SPK = Speakers(a.data)
+except Exception:  # なくても抜粋は作る
+    SPK = None
+
+
 def build_excerpts(tp, kws):
+    mcount = collections.Counter()
     docs = []
     for t in terms:
         rel = t["dir"].as_posix()
@@ -216,6 +225,10 @@ def build_excerpts(tp, kws):
             if key in seen:
                 continue
             seen.add(key)
+            if SPK:
+                w_ = SPK.who(ln)
+                if w_:
+                    mcount[w_] += 1
             prev = ""
             if i > 0 and lines[i - 1].startswith("○") and not any(kw in lines[i - 1] for kw in kws):
                 prev = "> (直前の発言) " + clip(lines[i - 1], kws, 500) + "\n"
@@ -237,6 +250,9 @@ def build_excerpts(tp, kws):
         size += len(b[2])
     if cur:
         files.append(cur)
+    mrows = ""
+    if SPK and mcount:
+        mrows = "\n".join(f"- {SPK.names[m_]}: {n_} 件" for m_, n_ in sorted(mcount.items(), key=lambda x: x[0]))
     idx = [f"# 抜粋: {tp['name']}\n",
            f"- 語(どれか1つでも含む発言を集めています): {'、'.join(tp['keywords'])}",
            "- 会議録の発言(「○」で始まる1つの発言)のうち、語を含むものを、原文のまま日付順に並べたものです。要約・評価・AIの解釈は入っていません。",
@@ -250,6 +266,9 @@ def build_excerpts(tp, kws):
         txt += [b[2] for b in fb]
         (d / name).write_text("\n".join(txt), encoding="utf-8")
         idx.append(f"- [{fb[0][0]}〜{fb[-1][0]}]({BASE}/{a.out}/topic/{tp['slug']}_excerpts/{name}) 会議 {len(fb)} 件 / 発言 {sum(b[3] for b in fb)} 件")
+    if mrows:
+        idx += ["", "## この話題の語を含む発言の数(議員別。人物ID順。探すための目安で、多い少ないに優劣はありません)",
+                "姓だけで呼ばれる発言は、同じ姓の議員がいる場合は数えていません(橋本・山本・藤原など)。議員でない発言者(市長・職員など)は含みません。", mrows]
     (d / "index.md").write_text("\n".join(idx) + "\n", encoding="utf-8")
     return len(files), sum(len(b[2]) for b in blocks), len(blocks)
 

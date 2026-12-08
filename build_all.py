@@ -214,10 +214,23 @@ for mid, p in sorted(people.items()):
     for t, qs, cs, m in p["terms"]:
         L.append(f"## {t['label']}(質問 {len(qs)} 件 / 委員会等 {len(cs)} 件)")
         for q in sorted(qs, key=lambda x: x["id"]):
-            L.append(f"- {q['date']} {TYPE.get(q['type'], q['type'])} [{q['id']}]({t['rel']}/q/{q['id']}.md)")
+            tm = ""
+            try:
+                mt = re.search(r"^terms: (.*)$", (t["dir"] / "q" / (q["id"] + ".md")).read_text(encoding="utf-8"), re.M)
+                if mt:
+                    tm = " 頻出語: " + "、".join(mt.group(1).split("、")[:8])
+            except OSError:
+                pass
+            L.append(f"- {q['date']} {TYPE.get(q['type'], q['type'])} [{q['id']}]({t['rel']}/q/{q['id']}.md){tm}")
+        quiet = []
         for c in sorted(cs, key=lambda x: x["date"]):
             n = c["member_speeches"].get(mid, 0)
+            if n == 0:
+                quiet.append(c)
+                continue
             L.append(f"- {c['date']} {c['committee']} 発言{n}件 [{c['fileName']}]({t['rel']}/committee/{c['fileName']}.md)")
+        if quiet:
+            L.append(f"- 出席のみ・発言なしの会議 {len(quiet)} 件: " + "、".join(f"{c['date']} {c['committee']}[{c['fileName']}]({t['rel']}/committee/{c['fileName']}.md)" for c in quiet))
         L.append("")
     (out / "members" / (mid + ".md")).write_text("\n".join(L) + "\n", encoding="utf-8")
 
@@ -263,7 +276,7 @@ G = f"""# AI向けの使い方({a.city}議会データパック 全期の入口)
 2c. 「最近の議会で新しく出てきた話題は?」と聞かれたら、recent/index.md を開きます。直近の会議で初めて出た語や、急に増えた語が、語の出現の数だけで並んでいます(評価ではありません)。語が増えたことは、重要さを意味しません。\n2a. 話題の一覧にない話題は、議題別ページ(items/index.md)から探します。委員会・本会議の会議録を、議題(会議録の見出し)ごとに小さく切ったもので、四半期ごとの一覧(日付・会議・議題名・字数・リンク)から、議題名で選んで開きます。議題名は行政の言い方なので、市民の言葉と違うことがあります。一般質問・代表質問は、質問ごとに q/ にあります。
 2b. 話題ページの先頭に「語が出る発言の抜粋」(<話題>_excerpts/index.md)のリンクがある話題(現在は学校給食・給食費)は、金額・単価・答弁を探すとき、まず抜粋(語を含む発言を原文のまま日付順に集めたもの。1ファイル約3万字)を読みます。そこで見つけた箇所だけ、会議のリンク先の全文で確かめます。会議録を何十件も開くより、確実に読み切れます。
 3. 議案や審議を探すとき: bills/<年>.md(議事日程に載った議案・報告などの件名と日付)で件名を探し、日付のリンク先(本会議の全文)を開きます。予算・決算の議案には、同じ会議の予算・決算の書類(PDFの文字)へのリンクが付いています。年度・会計・会議名で機械的に結びつけただけなので、その議案の数字は、書類の本文で確かめてから答えます。委員会の審議は、years/<年>.md の会議日(議題つき)から、委員会の全文を開きます。
-4. 議員で探すとき: members/<ID>.md で、全期の質問と委員会が分かります。人物IDは、期をまたいで同じ人です。
+4. 議員で探すとき: members/<ID>.md で、全期の質問と委員会が分かります。質問の行には頻出語が付いています。<ID>_items.md には、その議員が委員会・本会議のどの議題で発言したか(発言の数つき)が、日付順に並んでいます(姓だけで呼ばれる発言は、同姓の議員がいる場合は数えていません)。人物IDは、期をまたいで同じ人です。
 5. 答えは、読んだ本文にあることだけで作ります。本文にないことは「この資料では確認できません」と答えます。推測や一般知識で補いません。
 6. 質問者(議員)の発言と、市側(市長・部長など)の答弁を区別します。答弁を議員の主張として書きません。
 7. 引用は本文の一字一句をそのまま使い、必ず質問ID(例 R080904A-01)または会議録ファイル名と、日付を添えます。委員会の会議録は要点筆記で、一字一句ではありません。
@@ -286,6 +299,9 @@ if pathlib.Path("build_topics.py").exists() and pathlib.Path("topics.json").exis
 
 if pathlib.Path("build_items.py").exists():
     subprocess.run([sys.executable, "build_items.py", "--repo", a.repo, "--packs", a.packs, "--data", a.data, "--out", str(out)], check=True)
+
+if pathlib.Path("build_member_items.py").exists() and pathlib.Path("memberspeech.py").exists():
+    subprocess.run([sys.executable, "build_member_items.py", "--repo", a.repo, "--data", a.data, "--out", str(out)], check=True)
 
 if pathlib.Path("build_recent.py").exists():
     subprocess.run([sys.executable, "build_recent.py", "--repo", a.repo, "--packs", a.packs, "--data", a.data, "--out", str(out)], check=True)
