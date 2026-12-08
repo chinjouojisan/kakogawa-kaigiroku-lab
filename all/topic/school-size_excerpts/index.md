@@ -9,3 +9,21 @@
 ## ファイル一覧(日付順)
 - [2018-07-27〜2022-12-02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/school-size_excerpts/01_2018-07-27_2022-12-02.md) 会議 29 件 / 発言 57 件
 - [2023-01-18〜2025-09-08](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/school-size_excerpts/02_2023-01-18_2025-09-08.md) 会議 23 件 / 発言 37 件
+
+## この話題の語を含む発言の数(議員別。人物ID順。探すための目安で、多い少ないに優劣はありません)
+姓だけで呼ばれる発言は、同じ姓の議員がいる場合は数えていません(橋本・山本・藤原など)。議員でない発言者(市長・職員など)は含みません。
+- 柘植厚人: 1 件
+- 木谷万里: 1 件
+- 山本賢吾: 5 件
+- 岩本泰典: 1 件
+- 稲次誠: 2 件
+- 清水玲子: 2 件
+- 桃井祥子: 1 件
+- 小林直樹: 4 件
+- 藤原繁樹: 2 件
+- 松本裕之: 1 件
+- 織田正樹: 1 件
+- 中村亮太: 2 件
+- 立花俊治: 6 件
+- 橋本和彦: 6 件
+- 岸本建樹: 14 件

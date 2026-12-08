@@ -14,3 +14,33 @@
 - [2024-09-12〜2024-10-18](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/futoko_excerpts/05_2024-09-12_2024-10-18.md) 会議 5 件 / 発言 61 件
 - [2024-11-20〜2025-09-10](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/futoko_excerpts/06_2024-11-20_2025-09-10.md) 会議 14 件 / 発言 54 件
 - [2025-09-12〜2026-08-20](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/futoko_excerpts/07_2025-09-12_2026-08-20.md) 会議 10 件 / 発言 46 件
+
+## この話題の語を含む発言の数(議員別。人物ID順。探すための目安で、多い少ないに優劣はありません)
+姓だけで呼ばれる発言は、同じ姓の議員がいる場合は数えていません(橋本・山本・藤原など)。議員でない発言者(市長・職員など)は含みません。
+- 柘植厚人: 17 件
+- 落合誠: 13 件
+- 木谷万里: 17 件
+- 井上恭子: 8 件
+- 稲次誠: 18 件
+- 清水玲子: 7 件
+- 桃井祥子: 4 件
+- 小林直樹: 10 件
+- 山崎兼次: 1 件
+- 相良大悟: 1 件
+- 岡田妙子: 16 件
+- 藤原繁樹: 1 件
+- 西村雅文: 3 件
+- 松本裕之: 2 件
+- 東田寿啓: 3 件
+- 織田正樹: 1 件
+- 藤原みつえ: 2 件
+- 玉川英樹: 4 件
+- 立花俊治: 5 件
+- 中山俊明: 11 件
+- 白石信一: 20 件
+- 谷真康: 4 件
+- 橋本南: 2 件
+- 森田俊和: 34 件
+- 岸本建樹: 1 件
+- 鍔木良子: 6 件
+- 野村明広: 3 件

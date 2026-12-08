@@ -12,3 +12,34 @@
 - [2023-12-07〜2024-04-18](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/datsutanso_excerpts/03_2023-12-07_2024-04-18.md) 会議 7 件 / 発言 49 件
 - [2024-06-12〜2025-09-05](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/datsutanso_excerpts/04_2024-06-12_2025-09-05.md) 会議 13 件 / 発言 60 件
 - [2025-09-09〜2026-09-07](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/datsutanso_excerpts/05_2025-09-09_2026-09-07.md) 会議 11 件 / 発言 39 件
+
+## この話題の語を含む発言の数(議員別。人物ID順。探すための目安で、多い少ないに優劣はありません)
+姓だけで呼ばれる発言は、同じ姓の議員がいる場合は数えていません(橋本・山本・藤原など)。議員でない発言者(市長・職員など)は含みません。
+- 柘植厚人: 1 件
+- 落合誠: 2 件
+- 木谷万里: 4 件
+- 井上恭子: 1 件
+- 大野恭平: 3 件
+- 渡辺征爾: 6 件
+- 岩本泰典: 4 件
+- 稲次誠: 4 件
+- 桃井祥子: 7 件
+- 芦田伸一: 1 件
+- 山崎兼次: 12 件
+- 相良大悟: 5 件
+- 藤原繁樹: 2 件
+- 松本裕之: 4 件
+- 東田寿啓: 5 件
+- 織田正樹: 1 件
+- 藤原みつえ: 3 件
+- 中村亮太: 1 件
+- 玉川英樹: 5 件
+- 橋本和彦: 1 件
+- 中山俊明: 4 件
+- 山本一郎: 10 件
+- 白石信一: 3 件
+- 谷真康: 3 件
+- 橋本南: 11 件
+- 森田俊和: 1 件
+- 鍔木良子: 1 件
+- 村上孝義: 1 件

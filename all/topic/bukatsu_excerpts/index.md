@@ -16,3 +16,35 @@
 - [2026-01-20〜2026-03-09](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/bukatsu_excerpts/07_2026-01-20_2026-03-09.md) 会議 6 件 / 発言 56 件
 - [2026-03-12〜2026-05-29](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/bukatsu_excerpts/08_2026-03-12_2026-05-29.md) 会議 6 件 / 発言 54 件
 - [2026-08-20〜2026-09-04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/bukatsu_excerpts/09_2026-08-20_2026-09-04.md) 会議 2 件 / 発言 21 件
+
+## この話題の語を含む発言の数(議員別。人物ID順。探すための目安で、多い少ないに優劣はありません)
+姓だけで呼ばれる発言は、同じ姓の議員がいる場合は数えていません(橋本・山本・藤原など)。議員でない発言者(市長・職員など)は含みません。
+- 柘植厚人: 8 件
+- 大澤一功: 1 件
+- 落合誠: 5 件
+- 木谷万里: 18 件
+- 山本賢吾: 1 件
+- 井上恭子: 3 件
+- 渡辺征爾: 2 件
+- 稲次誠: 27 件
+- 清水玲子: 7 件
+- 桃井祥子: 1 件
+- 小林直樹: 1 件
+- 相良大悟: 2 件
+- 岡田妙子: 5 件
+- 藤原繁樹: 3 件
+- 西村雅文: 5 件
+- 松本裕之: 11 件
+- 織田正樹: 2 件
+- 藤原みつえ: 4 件
+- 中村亮太: 3 件
+- 玉川英樹: 7 件
+- 橋本和彦: 1 件
+- 中山俊明: 1 件
+- 山本一郎: 8 件
+- 白石信一: 1 件
+- 谷真康: 3 件
+- 森田俊和: 12 件
+- 野村明広: 1 件
+- 村上孝義: 1 件
+- 井上隆司: 1 件

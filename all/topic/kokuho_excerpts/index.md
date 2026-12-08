@@ -11,3 +11,29 @@
 - [2019-09-26〜2022-03-24](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/kokuho_excerpts/02_2019-09-26_2022-03-24.md) 会議 37 件 / 発言 90 件
 - [2022-05-19〜2024-03-12](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/kokuho_excerpts/03_2022-05-19_2024-03-12.md) 会議 27 件 / 発言 90 件
 - [2024-03-13〜2026-09-24](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/kokuho_excerpts/04_2024-03-13_2026-09-24.md) 会議 32 件 / 発言 74 件
+
+## この話題の語を含む発言の数(議員別。人物ID順。探すための目安で、多い少ないに優劣はありません)
+姓だけで呼ばれる発言は、同じ姓の議員がいる場合は数えていません(橋本・山本・藤原など)。議員でない発言者(市長・職員など)は含みません。
+- 柘植厚人: 8 件
+- 吉田久美子: 1 件
+- 木谷万里: 13 件
+- 山本賢吾: 9 件
+- 稲次誠: 3 件
+- 清水玲子: 1 件
+- 小林直樹: 5 件
+- 山崎兼次: 1 件
+- 岡田妙子: 9 件
+- 西村雅文: 7 件
+- 松本裕之: 7 件
+- 藤原みつえ: 4 件
+- 中村亮太: 8 件
+- 玉川英樹: 2 件
+- 立花俊治: 15 件
+- 橋本和彦: 22 件
+- 中山俊明: 2 件
+- 山本一郎: 2 件
+- 谷真康: 1 件
+- 岸本建樹: 5 件
+- 村上孝義: 1 件
+- 高木英里: 23 件
+- 井上隆司: 8 件

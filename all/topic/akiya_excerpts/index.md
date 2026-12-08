@@ -10,3 +10,29 @@
 - [2018-09-11〜2020-09-15](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/akiya_excerpts/01_2018-09-11_2020-09-15.md) 会議 19 件 / 発言 70 件
 - [2020-09-16〜2024-03-14](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/akiya_excerpts/02_2020-09-16_2024-03-14.md) 会議 18 件 / 発言 76 件
 - [2024-06-07〜2026-03-13](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/akiya_excerpts/03_2024-06-07_2026-03-13.md) 会議 15 件 / 発言 83 件
+
+## この話題の語を含む発言の数(議員別。人物ID順。探すための目安で、多い少ないに優劣はありません)
+姓だけで呼ばれる発言は、同じ姓の議員がいる場合は数えていません(橋本・山本・藤原など)。議員でない発言者(市長・職員など)は含みません。
+- 柘植厚人: 4 件
+- 落合誠: 3 件
+- 木谷万里: 1 件
+- 山本賢吾: 1 件
+- 大野恭平: 3 件
+- 渡辺征爾: 2 件
+- 岩本泰典: 5 件
+- 稲次誠: 3 件
+- 桃井祥子: 9 件
+- 相良大悟: 1 件
+- 岡田妙子: 3 件
+- 藤原繁樹: 6 件
+- 西村雅文: 2 件
+- 松本裕之: 1 件
+- 東田寿啓: 3 件
+- 織田正樹: 17 件
+- 玉川英樹: 9 件
+- 立花俊治: 3 件
+- 橋本和彦: 12 件
+- 山本一郎: 3 件
+- 谷真康: 2 件
+- 森田俊和: 8 件
+- 神吉耕藏: 1 件

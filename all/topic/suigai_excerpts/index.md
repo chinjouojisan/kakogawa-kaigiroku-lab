@@ -11,3 +11,30 @@
 - [2020-03-17〜2021-12-01](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/suigai_excerpts/02_2020-03-17_2021-12-01.md) 会議 19 件 / 発言 81 件
 - [2022-03-01〜2024-03-12](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/suigai_excerpts/03_2022-03-01_2024-03-12.md) 会議 27 件 / 発言 76 件
 - [2024-04-19〜2026-09-07](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/suigai_excerpts/04_2024-04-19_2026-09-07.md) 会議 24 件 / 発言 54 件
+
+## この話題の語を含む発言の数(議員別。人物ID順。探すための目安で、多い少ないに優劣はありません)
+姓だけで呼ばれる発言は、同じ姓の議員がいる場合は数えていません(橋本・山本・藤原など)。議員でない発言者(市長・職員など)は含みません。
+- 柘植厚人: 4 件
+- 木谷万里: 5 件
+- 山本賢吾: 4 件
+- 井上恭子: 1 件
+- 渡辺征爾: 2 件
+- 稲次誠: 18 件
+- 清水玲子: 1 件
+- 桃井祥子: 7 件
+- 芦田伸一: 1 件
+- 小林直樹: 2 件
+- 山崎兼次: 1 件
+- 岡田妙子: 4 件
+- 藤原繁樹: 3 件
+- 松本裕之: 7 件
+- 織田正樹: 3 件
+- 玉川英樹: 7 件
+- 橋本和彦: 2 件
+- 山本一郎: 4 件
+- 白石信一: 2 件
+- 谷真康: 3 件
+- 橋本南: 1 件
+- 岸本建樹: 5 件
+- 野村明広: 1 件
+- 神吉耕藏: 2 件

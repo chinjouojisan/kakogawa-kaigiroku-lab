@@ -11,3 +11,35 @@
 - [2020-09-08〜2023-03-08](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/nesshou_excerpts/02_2020-09-08_2023-03-08.md) 会議 25 件 / 発言 64 件
 - [2023-03-13〜2025-09-11](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/nesshou_excerpts/03_2023-03-13_2025-09-11.md) 会議 25 件 / 発言 72 件
 - [2025-09-12〜2026-09-04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/nesshou_excerpts/04_2025-09-12_2026-09-04.md) 会議 13 件 / 発言 49 件
+
+## この話題の語を含む発言の数(議員別。人物ID順。探すための目安で、多い少ないに優劣はありません)
+姓だけで呼ばれる発言は、同じ姓の議員がいる場合は数えていません(橋本・山本・藤原など)。議員でない発言者(市長・職員など)は含みません。
+- 柘植厚人: 3 件
+- 落合誠: 2 件
+- 木谷万里: 12 件
+- 井上恭子: 5 件
+- 渡辺征爾: 4 件
+- 稲次誠: 12 件
+- 清水玲子: 1 件
+- 桃井祥子: 2 件
+- 山崎兼次: 3 件
+- 相良大悟: 2 件
+- 西村雅文: 1 件
+- 松本裕之: 4 件
+- 東田寿啓: 5 件
+- 織田正樹: 4 件
+- 藤原みつえ: 1 件
+- 中村亮太: 4 件
+- 玉川英樹: 3 件
+- 立花俊治: 3 件
+- 橋本和彦: 2 件
+- 中山俊明: 4 件
+- 山本一郎: 9 件
+- 白石信一: 9 件
+- 谷真康: 4 件
+- 森田俊和: 1 件
+- 岸本建樹: 12 件
+- 鍔木良子: 1 件
+- 野村明広: 5 件
+- 村上孝義: 4 件
+- 井上隆司: 1 件
