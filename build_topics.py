@@ -115,6 +115,13 @@ def agenda_lines(day):
     return [nf(x).strip() for x in ag if x and nf(x).strip()]
 
 
+_CJK = re.compile(r"(?<=[\u3040-\u30ff\u3400-\u9fff])[ \u3000]+(?=[\u3040-\u30ff\u3400-\u9fff])")
+
+
+def squeeze_cjk(t):
+    return _CJK.sub("", t)
+
+
 MAT = []  # (日付, 委員会, 資料名, 本文テキストの相対パス, 元PDF, 本文)
 mt_dir = pathlib.Path("raw/materials_text")
 if mt_dir.exists():
@@ -124,8 +131,20 @@ if mt_dir.exists():
         m2 = re.search(r"資料名: ([^\n]+)", t)
         m3 = re.search(r"元のPDF: (\S+)", t)
         if m1:
-            MAT.append((m1.group(1), m1.group(2).strip(), m2.group(1).strip() if m2 else "", "raw/materials_text/" + f.name, m3.group(1) if m3 else "", t.split("-----", 1)[-1]))
+            MAT.append((m1.group(1), m1.group(2).strip(), m2.group(1).strip() if m2 else "", "raw/materials_text/" + f.name, m3.group(1) if m3 else "", squeeze_cjk(t.split("-----", 1)[-1])))
 MAT.sort()
+
+FIN = []  # (種別, 見出し, 資料名, 議決状況, 本文テキストの相対パス, 元PDF, 本文)
+fd_dir = pathlib.Path("raw/finance_text")
+if fd_dir.exists():
+    for f in sorted(fd_dir.glob("*.txt")):
+        t = nf(f.read_text(encoding="utf-8"))
+        m1 = re.search(r"種別: (\S+) / 見出し: ([^\n]*?) / 議決状況: ([^\n]*)", t)
+        m2 = re.search(r"資料名: ([^\n]+)", t)
+        m3 = re.search(r"元のPDF: (\S+)", t)
+        if m1:
+            FIN.append((m1.group(1), m1.group(2).strip(), m2.group(1).strip() if m2 else "", m1.group(3).strip(), "raw/finance_text/" + f.name, m3.group(1) if m3 else "", squeeze_cjk(t.split("-----", 1)[-1])))
+FIN.sort()
 M_MIN = 3
 
 MATDAY = {}
@@ -223,6 +242,21 @@ for tp in T:
             L.append(f"(ほか {len(mrows) - 150} 件は省略。資料の索引 materials/ から探してください)")
         L.append("")
         total += len(mrows)
+    frows = []
+    for kind_, h_, nm_, st_, rel_, pdf_, body_ in FIN:
+        n = count(body_, kws)
+        if n >= M_MIN:
+            ann = "【案(議決前)】" if re.search(r"[（(]案[）)]", nm_) else ""
+            frows.append(f"- {kind_} {nm_} {ann}({h_}{(' / ' + st_) if st_ else ''}) [本文テキスト]({link(rel_)}) / [元のPDF]({pdf_}) {n}回")
+    if frows:
+        L.append("## 予算・決算の書類(PDFから機械的に取り出した文字に、語が出るもの。全期の合計)")
+        L.append("")
+        L.append(f"表は崩れることがあります。数字は元のPDFで確かめてください。「(案)」は議決前の案です。語が{M_MIN}回以上出るものを載せています。{len(frows)} 件")
+        L += frows[:80]
+        if len(frows) > 80:
+            L.append(f"(ほか {len(frows) - 80} 件は省略。予算・決算の索引 finance/ から探してください)")
+        L.append("")
+        total += len(frows)
     if total == 0:
         L.append("(該当なし)")
     (out / (tp["slug"] + ".md")).write_text("\n".join(L) + "\n", encoding="utf-8")
