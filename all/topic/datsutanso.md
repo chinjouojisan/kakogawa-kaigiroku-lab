@@ -82,7 +82,7 @@
 
 表は崩れることがあります。数字は元のPDFで確かめてください。「(案)」は議決前の案です。語が3回以上出るものを載せています。30 件
 - 予算 令和5年度予算のポイント (令和5年度当初予算の状況 令和5年度予算の記者会見資料・ポイント) [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/finance_text/9_jifuisdhaskf.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/9/jifuisdhaskf.pdf) 4回
-- 予算 令和5年度予算記者会見資料 (令和5年度当初予算の状況 令和5年度予算の記者会見資料・ポイント) [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/finance_text/9_R5kisyakaiken.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/9/R5kisyakaiken.pdf) 3回
+- 予算 令和5年度予算記者会見資料 (令和5年度当初予算の状況 令和5年度予算の記者会見資料・ポイント) [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/finance_text/9_R5kisyakaiken.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/9/R5kisyakaiken.pdf) 5回
 - 予算 広報かこがわ4月号 (令和5年度当初予算の状況 広報かこがわ4月号) [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/finance_text/9_reiwagonendokouhoukakogawa.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/9/reiwagonendokouhoukakogawa.pdf) 3回
 - 予算 令和6年度予算のポイント (令和6年度当初予算の状況 令和6年度予算の記者会見資料・ポイント) [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/finance_text/9_rokunendoyosannpointo.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/9/rokunendoyosannpointo.pdf) 13回
 - 予算 令和6年度予算記者会見資料 (令和6年度当初予算の状況 令和6年度予算の記者会見資料・ポイント) [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/finance_text/9_R6kisyakaiken.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/9/R6kisyakaiken.pdf) 4回

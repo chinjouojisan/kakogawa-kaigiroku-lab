@@ -121,8 +121,9 @@
 
 ## 予算・決算の書類(PDFから機械的に取り出した文字に、語が出るもの。全期の合計)
 
-表は崩れることがあります。数字は元のPDFで確かめてください。「(案)」は議決前の案です。語が3回以上出るものを載せています。19 件
+表は崩れることがあります。数字は元のPDFで確かめてください。「(案)」は議決前の案です。語が3回以上出るものを載せています。20 件
 - 予算 令和4年度予算のポイント (令和4年度当初予算の状況 令和4年度予算の記者会見資料・ポイント) [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/finance_text/9_r4yosannopointo.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/9/r4yosannopointo.pdf) 5回
+- 予算 令和4年度予算概要 (令和4年度当初予算の状況 令和4年第1回市議会(定例会)提出議案 / 令和4年3月24日原案どおり可決されました。) [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/finance_text/9_4nenndogaiyou.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/9/4nenndogaiyou.pdf) 5回
 - 予算 令和5年度予算のポイント (令和5年度当初予算の状況 令和5年度予算の記者会見資料・ポイント) [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/finance_text/9_jifuisdhaskf.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/9/jifuisdhaskf.pdf) 3回
 - 予算 広報かこがわ4月号 (令和5年度当初予算の状況 広報かこがわ4月号) [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/finance_text/9_reiwagonendokouhoukakogawa.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/9/reiwagonendokouhoukakogawa.pdf) 3回
 - 予算 令和6年度予算のポイント (令和6年度当初予算の状況 令和6年度予算の記者会見資料・ポイント) [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/finance_text/9_rokunendoyosannpointo.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/9/rokunendoyosannpointo.pdf) 3回

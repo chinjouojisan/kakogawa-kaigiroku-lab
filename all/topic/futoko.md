@@ -133,7 +133,8 @@
 
 ## 予算・決算の書類(PDFから機械的に取り出した文字に、語が出るもの。全期の合計)
 
-表は崩れることがあります。数字は元のPDFで確かめてください。「(案)」は議決前の案です。語が3回以上出るものを載せています。18 件
+表は崩れることがあります。数字は元のPDFで確かめてください。「(案)」は議決前の案です。語が3回以上出るものを載せています。19 件
+- 予算 令和5年度予算記者会見資料 (令和5年度当初予算の状況 令和5年度予算の記者会見資料・ポイント) [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/finance_text/9_R5kisyakaiken.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/9/R5kisyakaiken.pdf) 4回
 - 予算 令和6年度予算概要 (令和6年度当初予算の状況 令和6年第1回市議会(定例会)提出議案 / 令和6年3月25日原案どおり可決されました。) [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/finance_text/9_R6_tousho_sassi10.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/9/R6_tousho_sassi10.pdf) 4回
 - 予算 令和6年度加古川市一般会計予算説明書 (令和6年度当初予算の状況 令和6年第1回市議会(定例会)提出議案 / 令和6年3月25日原案どおり可決されました。) [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/finance_text/9_R6_tousho_sassi6.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/9/R6_tousho_sassi6.pdf) 4回
 - 予算 令和7年度予算のポイント (令和7年度当初予算の状況 令和7年度予算の記者会見資料・ポイント) [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/finance_text/9_20250226.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/9/20250226.pdf) 4回
