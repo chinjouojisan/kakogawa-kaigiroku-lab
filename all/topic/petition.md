@@ -1,5 +1,6 @@
 # 話題: 請願・陳情(件名に出るもの)
 
+- **語が出る発言の抜粋(原文のまま・日付順。金額や答弁は、まずここを読む): [https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/petition_excerpts/index.md](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/petition_excerpts/index.md)**
 - 検索に使った語(どれか1つでも本文に出れば該当): 請願、陳情
 - これは語の一致による機械的な一覧です。要約・評価・AIの解釈は入っていません。語を含まない言い換えの発言は拾えていません。
 - 数字は、本文にその語(上のどれか)が出る回数です。質問は2回以上、委員会は5回以上、本会議の日は12回以上のものを載せています。
