@@ -232,6 +232,7 @@ I += ["", "## 話題・議案から探す(全期)",
       "- [委員会の配付資料(PDF)の索引(会議日ごとのリンク。会議録と結びつけてあります。ファイルがあるときだけ作られます)](materials/index.md)",
       "- [予算・決算の書類(PDF)の索引(年度ごと。当初予算・補正予算・予算概要・決算報告書など。「案」と議決後を区別。ファイルがあるときだけ作られます)](finance/index.md)",
       "- [話題ページ(給食・防災・子育てなど、話題ごとに質問・委員会・請願や議案の件名・本会議の日を日付順に並べたもの)](topic/index.md)",
+      "- [議題別ページ(委員会・本会議の会議録を、議題ごとに小さく切ったもの。議題名の一覧から探せる)](items/index.md)",
       "- [全期の語索引(語の最初の1文字のページから、その語が出る質問を期別に探す)](term/index.md)",
       "- 年別の一覧(その年の全質問と全会議日)と、議案・報告の一覧(件名と日付):"]
 I.append("  " + "、".join(f"[{y}年: 質問・会議日](years/{y}.md) / [議案](bills/{y}.md)" for y in years))
@@ -248,6 +249,7 @@ G = f"""# AI向けの使い方({a.city}議会データパック 全期の入口)
 
 ## 資料の場所(すべて絶対URLです。そのまま開いてください)
 - 全期の入口: {PAGES}/all/index.md
+- 議題別ページの入口(話題の一覧にないときに使う): {PAGES}/all/items/index.md (委員会・本会議の会議録を、議題ごとに小さく切ったもの。四半期ごとの議題一覧から探します)
 - 話題ページの入口(最初に見る): {PAGES}/all/topic/index.md (話題ごとに、質問・委員会・請願や議案の件名・本会議の日を日付順に並べてあります)
 - 全期の語索引の入口: {PAGES}/all/term/index.md (各文字のページへのリンクつき)
 - 年別: {PAGES}/all/years/2022.md 、 {PAGES}/all/years/2023.md 、 {PAGES}/all/years/2024.md 、 {PAGES}/all/years/2025.md 、 {PAGES}/all/years/2026.md
@@ -257,6 +259,7 @@ G = f"""# AI向けの使い方({a.city}議会データパック 全期の入口)
 
 1. 最初に index.md を読みます。期ごと(約4年)にパックが分かれているので、探す期が決まっていなければ、全期を対象にします。
 2. 話題や語で探すとき: まず topic/index.md に、その話題のページがあるか確かめます。あれば、そのページに質問・委員会・請願や議案の件名が日付順に並んでいるので、そこから全文を開きます。ない話題は、term/index.md から、その語の最初の1文字のページ(term/<文字>.md)を開きます。期別に、その語が出る質問が分かります(例:「福祉避難所」なら term/福.md)。見つからなければ、近い語も試します。年別の years/<年>.md は、その年の全質問を1行ずつ(頻出語つき)見渡せます。
+2a. 話題の一覧にない話題は、議題別ページ(items/index.md)から探します。委員会・本会議の会議録を、議題(会議録の見出し)ごとに小さく切ったもので、四半期ごとの一覧(日付・会議・議題名・字数・リンク)から、議題名で選んで開きます。議題名は行政の言い方なので、市民の言葉と違うことがあります。一般質問・代表質問は、質問ごとに q/ にあります。
 2b. 話題ページの先頭に「語が出る発言の抜粋」(<話題>_excerpts/index.md)のリンクがある話題(現在は学校給食・給食費)は、金額・単価・答弁を探すとき、まず抜粋(語を含む発言を原文のまま日付順に集めたもの。1ファイル約3万字)を読みます。そこで見つけた箇所だけ、会議のリンク先の全文で確かめます。会議録を何十件も開くより、確実に読み切れます。
 3. 議案や審議を探すとき: bills/<年>.md(議事日程に載った議案・報告などの件名と日付)で件名を探し、日付のリンク先(本会議の全文)を開きます。予算・決算の議案には、同じ会議の予算・決算の書類(PDFの文字)へのリンクが付いています。年度・会計・会議名で機械的に結びつけただけなので、その議案の数字は、書類の本文で確かめてから答えます。委員会の審議は、years/<年>.md の会議日(議題つき)から、委員会の全文を開きます。
 4. 議員で探すとき: members/<ID>.md で、全期の質問と委員会が分かります。人物IDは、期をまたいで同じ人です。
@@ -279,6 +282,9 @@ import subprocess
 import sys
 if pathlib.Path("build_topics.py").exists() and pathlib.Path("topics.json").exists():
     subprocess.run([sys.executable, "build_topics.py", "--repo", a.repo, "--packs", a.packs, "--data", a.data, "--out", str(out)], check=True)
+
+if pathlib.Path("build_items.py").exists():
+    subprocess.run([sys.executable, "build_items.py", "--repo", a.repo, "--packs", a.packs, "--data", a.data, "--out", str(out)], check=True)
 
 if pathlib.Path("build_materials.py").exists() and pathlib.Path("raw/materials.csv").exists():
     subprocess.run([sys.executable, "build_materials.py", "--repo", a.repo, "--packs", a.packs, "--data", a.data, "--out", str(out)], check=True)
