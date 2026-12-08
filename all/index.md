@@ -10,6 +10,7 @@
 
 ## 話題・議案から探す(全期)
 - [委員会の配付資料(PDF)の索引(会議日ごとのリンク。会議録と結びつけてあります。ファイルがあるときだけ作られます)](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/materials/index.md)
+- [予算・決算の書類(PDF)の索引(年度ごと。当初予算・補正予算・予算概要・決算報告書など。「案」と議決後を区別。ファイルがあるときだけ作られます)](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/finance/index.md)
 - [話題ページ(給食・防災・子育てなど、話題ごとに質問・委員会・請願や議案の件名・本会議の日を日付順に並べたもの)](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/index.md)
 - [全期の語索引(語の最初の1文字のページから、その語が出る質問を期別に探す)](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/term/index.md)
 - 年別の一覧(その年の全質問と全会議日)と、議案・報告の一覧(件名と日付):
