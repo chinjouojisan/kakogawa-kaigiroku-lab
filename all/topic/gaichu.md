@@ -6,6 +6,21 @@
 - 並びは日付順です。リンク先が本文の全文です。
 - 議題の行の「【結果の文】」は、その会議録の本文から、直前に出てきた件名に結びつけて機械的に抜いた決定の文です(要約ではなく、本文のまま)。まとめて審議した件では、別の件の結果が混じることがあるので、必ずリンク先の本文で確かめてください。
 
+## 前々任期(平成30年7月〜令和4年7月)
+
+### 一般質問・代表質問 4 件
+- 2020-03-05 森田俊和 代表質問 [R020305A-03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R020305A-03.md) 6回
+- 2020-03-09 藤原繁樹 一般質問 [R020309A-02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R020309A-02.md) 4回
+- 2020-09-10 原田幸廣 一般質問 [R020910A-04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R020910A-04.md) 26回
+- 2021-03-05 藤原繁樹 一般質問 [R030305A-05](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R030305A-05.md) 7回
+### 委員会・協議会の記録 4 件
+- 2018-09-18 建設経済常任委員会 [H300918B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/H300918B03.md) 11回(要点筆記)
+- 2020-03-17 建設経済常任委員会 [R020317B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R020317B03.md) 7回(要点筆記)
+- 2020-09-15 福祉環境常任委員会 [R020915B04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R020915B04.md) 5回(要点筆記)
+- 2021-09-15 建設経済常任委員会 [R030915B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R030915B03.md) 8回(要点筆記)
+### 本会議の日(語が多く出る日。一般質問の日は複数の質問を含みます) 1 日
+- 2020-09-10 令和 2年第5回定例会 第3号 [R020910A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R020910A.md) 22回
+
 ## 前任期(令和4年7月〜令和8年7月)
 
 ### 一般質問・代表質問 3 件

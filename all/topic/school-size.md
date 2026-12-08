@@ -6,6 +6,23 @@
 - 並びは日付順です。リンク先が本文の全文です。
 - 議題の行の「【結果の文】」は、その会議録の本文から、直前に出てきた件名に結びつけて機械的に抜いた決定の文です(要約ではなく、本文のまま)。まとめて審議した件では、別の件の結果が混じることがあるので、必ずリンク先の本文で確かめてください。
 
+## 前々任期(平成30年7月〜令和4年7月)
+
+### 議題(件名)に出る会議日 2 日
+- 2021-06-17 委員会 総務教育常任委員会 [R030617B02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R030617B02.md) 議題: ・請願第1号 少人数学級・教職員定数の改善及び義務教育費国庫負担制度2分の1復元に 【この日の資料: [総務教育常任委員会日程表(6月17日)の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_soumu030617.txt)(1回)】
+- 2021-06-28 本会議 令和 3年第3回定例会 [R030628A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R030628A.md) 議題: 第 3 請願・請願第1号少人数学級・教職員定数の改善及び義務教育費国庫負担制度2分の1復元に関する件・請願第2号すべての学年でただちに35人学級を実現することを求める請願・請願第3号全国学力・学習状況調査の悉皆実施中止を求める請願 【結果の文: 委員会は、審査の結果、全会一致で採択と決定いたしました。 ／ 委員会は、審査の結果、賛成少数で不採択と決定いたしました。 ／ 本請願を採択することにご異議ございませんか。】
+### 一般質問・代表質問 6 件
+- 2020-03-05 岸本建樹 代表質問 [R020305A-05](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R020305A-05.md) 5回
+- 2020-06-09 岸本建樹 一般質問 [R020609A-07](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R020609A-07.md) 3回
+- 2020-09-09 岸本建樹 代表質問 [R020909A-04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R020909A-04.md) 21回
+- 2020-12-01 岸本建樹 一般質問 [R021201A-03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R021201A-03.md) 8回
+- 2021-03-04 玉川英樹 代表質問 [R030304A-01](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R030304A-01.md) 2回
+- 2022-03-03 森田俊和 代表質問 [R040303A-02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R040303A-02.md) 2回
+### 委員会・協議会の記録 1 件
+- 2021-06-17 総務教育常任委員会 [R030617B02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R030617B02.md) 15回(要点筆記) 【この日の資料: [総務教育常任委員会日程表(6月17日)の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_soumu030617.txt)(1回)】
+### 本会議の日(語が多く出る日。一般質問の日は複数の質問を含みます) 1 日
+- 2020-09-09 令和 2年第5回定例会 第2号 [R020909A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R020909A.md) 20回
+
 ## 前任期(令和4年7月〜令和8年7月)
 
 ### 議題(件名)に出る会議日 4 日

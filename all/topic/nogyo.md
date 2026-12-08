@@ -6,6 +6,65 @@
 - 並びは日付順です。リンク先が本文の全文です。
 - 議題の行の「【結果の文】」は、その会議録の本文から、直前に出てきた件名に結びつけて機械的に抜いた決定の文です(要約ではなく、本文のまま)。まとめて審議した件では、別の件の結果が混じることがあるので、必ずリンク先の本文で確かめてください。
 
+## 前々任期(平成30年7月〜令和4年7月)
+
+### 議題(件名)に出る会議日 8 日
+- 2018-09-07 委員会 建設経済常任委員会 [H300907B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/H300907B03.md) 議題: ・農業共済事業の1県1組合化について
+- 2020-06-09 本会議 令和 2年第3回定例会 [R020609A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R020609A.md) 議題: 第 9 議案第64号 認定農業者等が加古川市農業委員会委員の過半数を占めることを要しないとすることにつき同意を求めること
+- 2020-06-16 委員会 建設経済常任委員会 [R020616B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R020616B03.md) 議題: ・議案第64号 認定農業者等が加古川市農業委員会委員の過半数を占めることを要しないと 【結果の文: 挙手多数でございます。よって本案は、賛成多数で原案同意と決定しました。理事者入替えのため、しばらくの間、休憩します。】
+- 2020-06-23 本会議 令和 2年第3回定例会 [R020623A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R020623A.md) 議題: 第 7 議案第64号 認定農業者等が加古川市農業委員会委員の過半数を占めることを要しないとすることにつき同意を求めること 【結果の文: 委員会は、審査の結果、賛成多数で原案同意と決定いたしました。 ／ 委員会は、審査の結果、全会一致で原案可決と決定いたしました。 ／ 本案を原案のとおり同意することに、賛成の議員は賛成ボタンを、反対の議員は反対のボタンを押してください。】 / 第16 議案第71号 加古川市農業委員会委員任命につき同意を求めること 【結果の文: 本案を原案のとおり、同意することにご異議ございませんか。 ／ したがって、本案は原案のとおり同意されました。】 / 第17 議案第72号 加古川市農業委員会委員任命につき同意を求めること 【結果の文: 本案を原案のとおり、同意することにご異議ございませんか。 ／ したがって、本案は原案のとおり同意されました。】 / 第18 議案第73号 加古川市農業委員会委員任命につき同意を求めること 【結果の文: 本案を原案のとおり、同意することにご異議ございませんか。 ／ したがって、本案は原案のとおり同意されました。】
+- 2020-07-17 委員会 建設経済常任委員会 [R020717B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R020717B03.md) 議題: 【農業委員会事務局】 / ・加古川市農業委員会農地利用最適化推進委員候補者の再募集について
+- 2020-09-07 本会議 令和 2年第5回定例会 [R020907A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R020907A.md) 議題: 第17 認定第 12号 令和元年度東播磨農業共済事務組合農業共済事業会計歳入歳出決算
+- 2020-09-16 委員会 建設経済常任委員会 [R020916B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R020916B03.md) 議題: ・認定第12号 令和元年度東播磨農業共済事務組合農業共済事業会計歳入歳出決算 【この日の資料: [建設経済常任委員会日程表(9月16日)の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_kensetu020916.txt)(3回)】
+- 2020-09-29 本会議 令和 2年第5回定例会 [R020929A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R020929A.md) 議題: 第31 認定第 12号 令和元年度東播磨農業共済事務組合農業共済事業会計歳入歳出決算 【結果の文: 本件を原案のとおり、認定することにご異議ございませんか。 ／ したがって、本件は原案のとおり認定されました。 ／ したがって、以上のように決定しました。】
+### 一般質問・代表質問 20 件
+- 2018-09-11 西村雅文 一般質問 [H300911A-02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/H300911A-02.md) 3回
+- 2018-12-06 木谷万里 一般質問 [H301206A-01](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/H301206A-01.md) 3回
+- 2020-03-05 玉川英樹 代表質問 [R020305A-01](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R020305A-01.md) 2回
+- 2020-03-06 織田正樹 一般質問 [R020306A-05](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R020306A-05.md) 4回
+- 2020-03-09 藤原繁樹 一般質問 [R020309A-02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R020309A-02.md) 4回
+- 2020-09-09 中村亮太 代表質問 [R020909A-03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R020909A-03.md) 3回
+- 2020-09-09 立花俊治 一般質問 [R020909A-05](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R020909A-05.md) 2回
+- 2020-09-09 藤原繁樹 一般質問 [R020909A-06](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R020909A-06.md) 7回
+- 2020-09-10 原田幸廣 一般質問 [R020910A-04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R020910A-04.md) 10回
+- 2020-11-30 鍔木良子 一般質問 [R021130A-05](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R021130A-05.md) 68回
+- 2021-03-05 藤原繁樹 一般質問 [R030305A-05](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R030305A-05.md) 18回
+- 2021-03-08 原田幸廣 一般質問 [R030308A-01](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R030308A-01.md) 67回
+- 2021-06-11 藤原繁樹 一般質問 [R030611A-04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R030611A-04.md) 119回
+- 2021-09-08 山本一郎 代表質問 [R030908A-02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R030908A-02.md) 5回
+- 2021-09-09 織田正樹 一般質問 [R030909A-07](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R030909A-07.md) 68回
+- 2021-12-02 藤原繁樹 一般質問 [R031202A-06](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R031202A-06.md) 13回
+- 2022-03-03 村上孝義 代表質問 [R040303A-03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R040303A-03.md) 3回
+- 2022-03-04 鍔木良子 一般質問 [R040304A-01](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R040304A-01.md) 40回
+- 2022-03-07 織田正樹 一般質問 [R040307A-05](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R040307A-05.md) 38回
+- 2022-05-17 村上孝義 一般質問 [R040517A-05](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/q/R040517A-05.md) 2回
+### 委員会・協議会の記録 13 件
+- 2018-09-07 建設経済常任委員会 [H300907B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/H300907B03.md) 8回(要点筆記)
+- 2018-09-18 建設経済常任委員会 [H300918B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/H300918B03.md) 25回(要点筆記)
+- 2020-03-17 建設経済常任委員会 [R020317B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R020317B03.md) 34回(要点筆記)
+- 2020-06-16 建設経済常任委員会 [R020616B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R020616B03.md) 46回(要点筆記)
+- 2020-07-17 建設経済常任委員会 [R020717B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R020717B03.md) 16回(要点筆記)
+- 2020-09-15 福祉環境常任委員会 [R020915B04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R020915B04.md) 5回(要点筆記)
+- 2020-09-16 建設経済常任委員会 [R020916B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R020916B03.md) 20回(要点筆記) 【この日の資料: [建設経済常任委員会日程表(9月16日)の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_kensetu020916.txt)(3回)】
+- 2020-12-07 建設経済常任委員会 [R021207B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R021207B03.md) 8回(要点筆記)
+- 2021-03-16 建設経済常任委員会 [R030316B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R030316B03.md) 15回(要点筆記) 【この日の資料: [建設経済常任委員会日程表(3月16日)の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_kensetu030316.txt)(1回)】
+- 2021-04-21 建設経済常任委員会 [R030421B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R030421B03.md) 6回(要点筆記) 【この日の資料: [資料1-1の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_0421sangyou01.txt)(1回)、[資料1-2の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_0421sangyou0102.txt)(2回)、[資料1-3の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_0421kensetsu0103_2.txt)(1回)】
+- 2021-09-07 建設経済常任委員会 [R030907B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R030907B03.md) 6回(要点筆記)
+- 2021-09-15 建設経済常任委員会 [R030915B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R030915B03.md) 12回(要点筆記) 【この日の資料: [建設経済常任委員会日程表(9月15日)の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_kensetu030915.txt)(1回)】
+- 2022-03-15 建設経済常任委員会 [R040315B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/committee/R040315B03.md) 20回(要点筆記) 【この日の資料: [建設経済常任委員会日程表(3月15日)の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_kensetu040315.txt)(1回)】
+### 本会議の日(語が多く出る日。一般質問の日は複数の質問を含みます) 11 日
+- 2020-06-09 令和 2年第3回定例会 第1号 [R020609A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R020609A.md) 37回
+- 2020-06-23 令和 2年第3回定例会 第3号 [R020623A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R020623A.md) 49回
+- 2020-09-09 令和 2年第5回定例会 第2号 [R020909A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R020909A.md) 12回
+- 2020-11-30 令和 2年第6回定例会 第2号 [R021130A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R021130A.md) 65回
+- 2021-03-05 令和 3年第2回定例会 第3号 [R030305A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R030305A.md) 18回
+- 2021-03-08 令和 3年第2回定例会 第4号 [R030308A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R030308A.md) 64回
+- 2021-06-11 令和 3年第3回定例会 第1号 [R030611A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R030611A.md) 114回
+- 2021-09-09 令和 3年第5回定例会 第3号 [R030909A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R030909A.md) 63回
+- 2021-12-02 令和 3年第6回定例会 第3号 [R031202A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R031202A.md) 12回
+- 2022-03-04 令和 4年第1回定例会 第3号 [R040304A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R040304A.md) 39回
+- 2022-03-07 令和 4年第1回定例会 第4号 [R040307A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R040307A.md) 37回
+
 ## 前任期(令和4年7月〜令和8年7月)
 
 ### 議題(件名)に出る会議日 7 日
