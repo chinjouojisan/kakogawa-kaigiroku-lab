@@ -248,7 +248,7 @@
 
 ## 委員会の配付資料(PDFから機械的に取り出した文字に、語が出るもの。全期の合計)
 
-資料の本文は表や図が崩れることがあります。数字は元のPDFで確かめてください。語が3回以上出るものを載せています。50 件
+資料の本文は表や図が崩れることがあります。数字は元のPDFで確かめてください。語が3回以上出るものを載せています。51 件
 - 2020-08-19 総務教育常任委員会 資料2 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_0819kikaku02.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/0819kikaku02.pdf) 6回
 - 2021-03-02 総務教育常任委員会 資料1 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_0302kyouiku01.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/0302kyouiku01.pdf) 4回
 - 2021-08-18 総務教育常任委員会 資料2-2 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_0818kikaku0202.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/0818kikaku0202.pdf) 7回
@@ -299,6 +299,7 @@
 - 2026-11-18 総務常任委員会 総務常任委員会日程表(11月18日) [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20261118soumunitteihyou.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20261118soumunitteihyou.pdf) 3回
 - 2026-11-18 総務常任委員会 資料1 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20261118kikakubusiminnkyoudoubu01.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20261118kikakubusiminnkyoudoubu01.pdf) 11回
 - 2026-11-18 総務常任委員会 資料2 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20261118shiminnkyoudoubu02.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20261118shiminnkyoudoubu02.pdf) 3回
+- 2026-12-07 総務常任委員会 資料1 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20261207shiminnkyoudoubu01.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20261207shiminnkyoudoubu01.pdf) 6回
 
 ## 予算・決算の書類(PDFから機械的に取り出した文字に、語が出るもの。全期の合計)
 

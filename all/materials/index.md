@@ -10,4 +10,4 @@
 - [2023年](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/materials/2023.md) 会議日 44 日 / PDF 214 件
 - [2024年](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/materials/2024.md) 会議日 49 日 / PDF 201 件
 - [2025年](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/materials/2025.md) 会議日 42 日 / PDF 174 件
-- [2026年](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/materials/2026.md) 会議日 38 日 / PDF 160 件
+- [2026年](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/materials/2026.md) 会議日 40 日 / PDF 165 件

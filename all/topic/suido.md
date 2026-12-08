@@ -390,7 +390,7 @@
 
 ## 委員会の配付資料(PDFから機械的に取り出した文字に、語が出るもの。全期の合計)
 
-資料の本文は表や図が崩れることがあります。数字は元のPDFで確かめてください。語が3回以上出るものを載せています。152 件
+資料の本文は表や図が崩れることがあります。数字は元のPDFで確かめてください。語が3回以上出るものを載せています。153 件
 - 2020-08-19 総務教育常任委員会 資料2 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_0819kikaku02.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/0819kikaku02.pdf) 15回
 - 2020-08-21 建設経済常任委員会 建設経済常任委員会日程表(8月21日) [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_kensetu020821.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/kensetu020821.pdf) 6回
 - 2020-09-08 建設経済常任委員会 建設経済常任委員会日程表(9月8日) [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_kensetu020908.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/kensetu020908.pdf) 3回
@@ -541,7 +541,7 @@
 - 2026-10-21 産業環境常任委員会 資料1-1 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20261021jyougesuidokyoku0101.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20261021jyougesuidokyoku0101.pdf) 8回
 - 2026-10-21 産業環境常任委員会 資料1-2 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20261021jyougesuidokyoku0102.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20261021jyougesuidokyoku0102.pdf) 12回
 - 2026-10-21 産業環境常任委員会 資料2 [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20261021jyougesuidokyoku02.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20261021jyougesuidokyoku02.pdf) 15回
-(ほか 2 件は省略。資料の索引 materials/ から探してください)
+(ほか 3 件は省略。資料の索引 materials/ から探してください)
 
 ## 予算・決算の書類(PDFから機械的に取り出した文字に、語が出るもの。全期の合計)
 

@@ -186,7 +186,7 @@
 
 ## 委員会の配付資料(PDFから機械的に取り出した文字に、語が出るもの。全期の合計)
 
-資料の本文は表や図が崩れることがあります。数字は元のPDFで確かめてください。語が3回以上出るものを載せています。29 件
+資料の本文は表や図が崩れることがあります。数字は元のPDFで確かめてください。語が3回以上出るものを載せています。31 件
 - 2020-12-03 総務教育常任委員会 総務教育常任委員会日程表(12月3日) [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_soumu021203.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/soumu021203.pdf) 3回
 - 2021-06-17 総務教育常任委員会 総務教育常任委員会日程表(6月17日) [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_soumu030617.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/soumu030617.pdf) 6回
 - 2021-12-06 総務教育常任委員会 総務教育常任委員会日程表(12月6日) [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_soumu031206.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/soumu031206.pdf) 4回
@@ -215,5 +215,7 @@
 - 2025-12-11 産業環境常任委員会 産業環境常任委員会日程表(12月11日) [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20251211sanngyoukannkyounitteihyou.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20251211sanngyoukannkyounitteihyou.pdf) 3回
 - 2026-10-19 総務常任委員会 総務常任委員会日程表(10月19日) [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20261019_soumunittei.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20261019_soumunittei.pdf) 3回
 - 2026-10-20 福祉教育常任委員会 福祉教育常任委員会日程表(10月20日) [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20261020fukushikyouikunitteihyou.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20261020fukushikyouikunitteihyou.pdf) 9回
+- 2026-12-07 総務常任委員会 総務常任委員会日程表(12月7日) [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20261207-2soumunitteihyou.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20261207-2soumunitteihyou.pdf) 5回
 - 2026-12-07 総務常任委員会 総務常任委員会日程表(12月7日) [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20261207soumunitteihyou.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20261207soumunitteihyou.pdf) 5回
+- 2026-12-08 福祉教育常任委員会 福祉教育常任委員会日程表(12月8日) [本文テキスト](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20261208fukushikyouikunitteihyou.txt) / [元のPDF](https://www.city.kakogawa.lg.jp/material/files/group/90/20261208fukushikyouikunitteihyou.pdf) 3回
 
