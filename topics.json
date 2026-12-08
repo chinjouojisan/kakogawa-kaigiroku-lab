@@ -374,6 +374,16 @@
     "陳情"
    ],
    "excerpts": true
+  },
+  {
+   "slug": "chonaikai",
+   "name": "町内会・自治会・自主防災組織",
+   "keywords": [
+    "町内会",
+    "自治会",
+    "自主防災組織"
+   ],
+   "excerpts": true
   }
  ]
 }
