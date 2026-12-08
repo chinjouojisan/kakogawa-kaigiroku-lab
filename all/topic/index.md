@@ -40,3 +40,4 @@
 - [アライグマ・有害鳥獣](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/gaichu.md) (語: アライグマ、有害鳥獣、特定外来生物 / 該当 38 項目)
 - [議会改革・政務活動費・議員](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/gikai.md) (語: 議会改革、政務活動費、議員定数、議会報告会 / 該当 6 項目)
 - [請願・陳情(件名に出るもの)](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/petition.md) (語: 請願、陳情 / 該当 193 項目)
+- [町内会・自治会・自主防災組織](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/chonaikai.md) (語: 町内会、自治会、自主防災組織 / 該当 294 項目)
