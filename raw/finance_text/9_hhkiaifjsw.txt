@@ -2,7 +2,7 @@
 - 種別: 予算 / 見出し: 令和4年度補正予算の状況 令和4年第4回市議会（定例会）提出議案 / 議決状況: 令和4年9月28日原案どおり可決されました。
 - 資料名: 追加補正予算概要（第4回市議会）
 - 元のPDF: https://www.city.kakogawa.lg.jp/material/files/group/9/hhkiaifjsw.pdf
-- ページ数: 5 / 文字数: 55 / 状態: 文字が少ない(画像を含む可能性)
+- ページ数: 5 / 文字数: 55 / 状態: OCRで読み取り(参考。誤りを含みます) / OCRの文字数: 828
 - 注意: 表や図は崩れることがあります。数字は必ず元のPDFで確かめてください。
 
 -----
@@ -26,3 +26,78 @@
 �����
 �����
 
+
+----- 以下はOCR(文字認識)の結果です。誤読を含みます。数字は必ず元のPDFで確かめてください -----
+
+[ページ 1]
+令和4年第4回市議会(定例会)
+予 算 。概 要
+'   令和4年9月28日
+加 古 川 市
+
+[ページ 2]
+令和4年度 各会計別補正予算総括表          |
+(単位:千円)
+「  和夫医業| tipegl 一| megl |
+別
+計
+| 人 | ee | meel |
+業
+。 |『    水道 事 業      15,847,705                    15,847,705
+で
+昌   II      申還0 凍還較
+-ェュー
+
+[ページ 3]
+令和4年度 補正予算 一般会計球別集計表
+(歳入)                          (単位:千円)
+EE 症ほ5胃
+nm mm ssl
+la smsel wl  ] sl
+lermaesl ml  ] 誠
+rewmaes| al  - sd
+| eswaezeede| mel  -| mel |
+raAraezea| sel  -| sed
+razmmezews| sagl  -| ssd
+1ュックwamezee| sgl  -| sgd
+rmewewaea| mel  -| sl |
+razewaes| mel  -| md
+aa sseel sel  -] ssd
+In seesaaweee| sal  -| sgd
+yamearama| mal  -| md
+nearaeresl mal | ml
+yk ame| peal iwa wasl
+nn sm sl wad |] ssl
+ae es ml | ml
+aa wm sl ml | sl
+ae > | mml | md |
+ae sw s| ml | sd
+ass ll sm sw
+EE王国 ET ET還還
+af | peal we aw
+
+[ページ 4]
+(歳出)                                                                                                                  (単位:午円)
+Eo
+ha < 中 sm 本 sm
+es | mel sem
+ns < sl samal imad sssd |
+rm * sl smal  -] smal
+za * ml mml sm
+kazwssl wl | mml
+an ュ 中 al ml
+es < | smal -| ssi
+rm sm sl ssl  -| sel
+ee sm 中 mg | sm中
+EC CT 還還CT還EE
+rs 中 sl sl
+amsr | pas asd wwal |
+
+[ページ 5]
+(議案第100号関係)       令和4年度 一般会計補正予算(第5回)明細
+(歳入歳出予算の補正)
+(歳入)                                                                                                                 (単位:千円)
+| er | re パパ<《6ぞ#ぞ64
+(歳出)                                                                                                                 (単位:千円)
+住民税非課税世帯等に対する臨時特別給付金給付事務事業             36,610
+しgr | 店叶00〈0〈0〈%〈%tよぺパパ|

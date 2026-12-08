@@ -2,7 +2,7 @@
 - 種別: 予算 / 見出し: 令和4年度補正予算の状況 令和4年第5回市議会（臨時会）提出議案 / 議決状況: 令和4年10月31日原案どおり可決されました。
 - 資料名: 予算概要（第5回市議会）
 - 元のPDF: https://www.city.kakogawa.lg.jp/material/files/group/9/gjoifsdhfauhida.pdf
-- ページ数: 5 / 文字数: 20 / 状態: 文字が少ない(画像を含む可能性)
+- ページ数: 5 / 文字数: 20 / 状態: OCRで読み取り(参考。誤りを含みます) / OCRの文字数: 1127
 - 注意: 表や図は崩れることがあります。数字は必ず元のPDFで確かめてください。
 
 -----
@@ -11,3 +11,93 @@
 �����
 �����
 
+
+----- 以下はOCR(文字認識)の結果です。誤読を含みます。数字は必ず元のPDFで確かめてください -----
+
+[ページ 1]
+令和4年第5回市議会(臨時会)
+予算 概 要
+令和4年10月31日
+加 古 川 市
+
+[ページ 2]
+令和4年度 各会計別補正予算総括表
+(単位:千円)
+ 民健康保険事業    zieeml |   zeeal |
+「    提 革 者 と 昌       mwl | sel |
+4   四   暫   の   昌   細       昌明 | -      間組 還還証
+^ 中 四 昌 間 『 細       mel ーー      ml |
+別
+胃 提 四 四 軸 陣 き 細       ml | neel |
+       mel ーー       el |
+計
+業
+下 水道 事 業      15,847,705                  15,847,705
+会
+昌     mmreel |     are| |
+ー 1 ー
+
+[ページ 3]
+令和4年度 10月補正予算 一般会計款別集計表
+(歳入)                        (単位:千円)
+EE
+ュー sl memsl sad
+le asse| ml | sd
+lr rmeesl ml | sd
+re smess| al  ] sd
+| rewwwmesne| el | wed
+reAyswzes| al | sd
+razmrezps| sal | swad
+っcwwmese| ael ssd
+raweewzes| sl  ] ssd
+rezewees| gal | as誠
+ae zeewl meal sssd
+| aweemwsne| ae | smd
+ymeaeaws| mml wl
+nemmayrkel mwl  -| ml
+el mml asl swal
+EPS 還記ETI間昌
+es es | mml | s叶
+aw sl ml sm計
+ae 人 sl om < wl
+ae s* sa| s叶 っ ] sd
+ass] sm
+as
+as | asl wl sead
+
+[ページ 4]
+(歳出)                                                         (単位:千円)
+EE
+ha ss | mw叶 | sm |
+se sa sl nel wl
+s+ sl wed mml aral
+s+ sl woe sd wmal
+2 sl sm叶 | ssl
+rawse| mal al iwal |
+rm 』 sl ml | ml |
+mr + sl mal | 計誠 |
+re ga ks| mal  -| sal |
+ye nr sl se
+ae ws sm 寺計| 結誠
+ers sm| ml | sal
+asr | amd al sal
+
+[ページ 5]
+(議案第101号関係) 令和4年度 一般会計補正予算(第6回)明細
+(歳入歳出予算の補正)
+(歳入)                                                            (単位:千円)
+16 国庫支出金| 599.333|新型コロナウイルス感染症対応地方創生臨時交付金
+17 県 支 出 金| 26,279|保育所等物価高騰対策一時支援金交付事業補助金
+| 20 可 入 金| へ485財政調整基金繰入金
+| sw | 下記 0 WW〔W〔W〔W〔〈〔〈〔〈〔〈〔〈〔{〔{ん|
+(歳出)                                                            (単位:千円)
+ ウェルピーポイント制度運党事業
+3 民  生  費     345,641|住民税非課税世帯等に対する臨時特別給付金給付事業(市拡大分)     320,099
+保育所等物価高騰対策一時支援金交付事業               25,542
+| 3 衛 生 費| 106.375|省エネ家電皿符保進事業
+6 農林水産業費     168,703|農業振興事業                           163,672
+畜産振興事業                                  2,463
+水産振興事業                                  2,568
+| 10 教育 費| " 252|児童クラブ物価高騰対策一時支援金交付事業
+| mes | wl (6{6%t#〈〕パ |
+ー 4 ー
