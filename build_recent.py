@@ -64,37 +64,52 @@ for n in names:
 docs.sort(key=lambda x: x[0])
 if not docs:
     raise SystemExit("文書がありません")
+# 同じ議案が、議事日程・委員会・本会議に何度も出るため、同じ四半期の同じ議題名は1件にまとめる(最初の日付)
+seen_i = set()
+dd_ = []
+for x in docs:
+    if x[1] == "議題":
+        title = re.sub(r"^[^:]*: ", "", x[2])
+        title = re.sub(r"^(議案|報告|請願|陳情|認定|発議案|決議案|意見書案|諮問)\s*第?\s*\d+\s*号\s*", "", nf(title)).lstrip("・ ")
+        key = (title[:40], x[0][:4], (int(x[0][5:7]) - 1) // 3)
+        if key in seen_i:
+            continue
+        seen_i.add(key)
+    dd_.append(x)
+docs = dd_
 latest = datetime.date.fromisoformat(docs[-1][0])
 cut = (latest - datetime.timedelta(days=a.days)).isoformat()
-win = [x for x in docs if x[0] > cut]
-base = [x for x in docs if x[0] <= cut]
-dfb = collections.Counter(w for x in base for w in x[4])
-dfw = collections.Counter(w for x in win for w in x[4])
-dfall = collections.Counter(w for x in docs for w in x[4])
-N = len(docs)
 
 
-def ok(w):
-    if GENERIC.match(w) or w in nameparts or w.endswith(BADEND) or dfall[w] > N * 0.04 or len(w) > 14:
-        return False
-    if w.endswith(("及", "外", "学", "等", "並", "係", "ほ", "市")) or w.startswith(("加古川市", "年度", "令和")) and len(w) <= 6:
-        return False  # ひらがなで切れた語の断片
-    return True
+def analyze(sub):
+    win = [x for x in sub if x[0] > cut]
+    base = [x for x in sub if x[0] <= cut]
+    dfb = collections.Counter(w for x in base for w in x[4])
+    dfw = collections.Counter(w for x in win for w in x[4])
+    dfall = collections.Counter(w for x in sub for w in x[4])
+    N = len(sub)
+
+    def ok(w):
+        if GENERIC.match(w) or w in nameparts or w.endswith(BADEND) or dfall[w] > N * 0.04 or len(w) > 14:
+            return False
+        if w.endswith(("及", "外", "学", "等", "並", "係", "ほ", "市")) or w.startswith(("加古川市", "年度", "令和")) and len(w) <= 6:
+            return False  # ひらがなで切れた語の断片
+        return True
+
+    new = [(w, c) for w, c in dfw.items() if dfb[w] == 0 and c >= 2 and ok(w)]
+    surge = []
+    for w, c in dfw.items():
+        b = dfb[w]
+        if b > 0 and c >= 3 and ok(w):
+            r = (c / max(len(win), 1)) / (b / max(len(base), 1))
+            if r >= 3:
+                surge.append((w, c, b, r))
+    new.sort(key=lambda x: (-x[1], x[0]))
+    surge.sort(key=lambda x: (-x[3], -x[1], x[0]))
+    return win, base, new, surge
 
 
-new = [(w, c) for w, c in dfw.items() if dfb[w] == 0 and c >= 2 and ok(w)]
-surge = []
-for w, c in dfw.items():
-    b = dfb[w]
-    if b > 0 and c >= 3 and ok(w):
-        r = (c / max(len(win), 1)) / (b / max(len(base), 1))
-        if r >= 3:
-            surge.append((w, c, b, r))
-new.sort(key=lambda x: (-x[1], x[0]))
-surge.sort(key=lambda x: (-x[3], -x[1], x[0]))
-
-
-def examples(w, k=3):
+def examples(win, w, k=3):
     out_ = []
     for x in reversed(win):
         if w in x[4]:
@@ -104,23 +119,25 @@ def examples(w, k=3):
     return " / ".join(out_)
 
 
+qd = [x for x in docs if x[1] == "質問"]
+idoc = [x for x in docs if x[1] == "議題"]
 R = ["# 直近の新しい話題(初めて出た語・急に増えた語)\n",
-     f"- 直近: {cut} の翌日〜{latest.isoformat()}(最新の会議日から {a.days} 日)の文書 {len(win)} 件 / それまで: {len(base)} 件(平成30年7月〜)",
-     "- 文書: 一般質問・代表質問(頻出語)と、委員会・本会議の議題名。語の出現を数えただけの機械的な一覧です。要約・評価・AIの解釈は入っていません。",
-     "- 語が増えたことは、その話題の重要さや良し悪しを意味しません。探すきっかけとして使い、必ずリンク先の本文で確かめてください。",
-     "- 人名(市長・職員・参考人など)や、議題名の途中で切れた語が混じることがあります。気になる語は、リンク先で確かめてください。",
-     "- 会議録は、会議の約3か月後に公開されるため、「直近」は、公開済みの最新の会議までです。\n",
-     "## 直近に初めて出た語(それまでの会議録には出ていない。2文書以上)\n"]
-for w, c in new[:80]:
-    R.append(f"- {w} (直近 {c} 件) {examples(w)}")
-if not new:
-    R.append("- (該当なし)")
-R += ["", "## 直近に急に増えた語(それまでの割合の3倍以上、直近3件以上)\n"]
-for w, c, b, r in surge[:80]:
-    R.append(f"- {w} (直近 {c} 件 / それまで {b} 件 / 割合 {r:.1f} 倍) {examples(w)}")
-if not surge:
-    R.append("- (該当なし)")
+     f"- 直近: {cut} の翌日〜{latest.isoformat()}(最新の会議日から {a.days} 日)。それ以前は平成30年7月から。",
+     "- 一般質問・代表質問の頻出語と、委員会・本会議の議題名を、別々に数えています。議題名は、同じ議案が議事日程・委員会・本会議に何度も出るので、同じ四半期の同じ議題名を1件にまとめています。",
+     "- 語の出現を数えただけの機械的な一覧です。要約・評価・AIの解釈は入っていません。語が増えたことは、その話題の重要さや良し悪しを意味しません。探すきっかけとして使い、必ずリンク先の本文で確かめてください。",
+     "- 一般質問は「頻出語」を対象にしているので、「初めて出た語」が、本当に議会で初めて発言された語とは限りません。",
+     "- 人名(市長・職員・参考人など)や、議題名の途中で切れた語が混じることがあります。",
+     "- 会議録は、会議の約3か月後に公開されるため、「直近」は、公開済みの最新の会議までです。\n"]
+tot = []
+for title, sub in (("一般質問・代表質問から", qd), ("委員会・本会議の議題名から", idoc)):
+    win, base, new, surge = analyze(sub)
+    tot.append((title, len(new), len(surge), len(win)))
+    R += [f"## {title}(直近 {len(win)} 件 / それまで {len(base)} 件)\n", "### 直近に初めて出た語(それまでには出ていない。2件以上)\n"]
+    R += [f"- {w} (直近 {c} 件) {examples(win, w)}" for w, c in new[:60]] or ["- (該当なし)"]
+    R += ["", "### 直近に急に増えた語(それまでの割合の3倍以上、直近3件以上)\n"]
+    R += [f"- {w} (直近 {c} 件 / それまで {b} 件 / 割合 {r:.1f} 倍) {examples(win, w)}" for w, c, b, r in surge[:60]] or ["- (該当なし)"]
+    R.append("")
 o = pathlib.Path(a.out) / "recent"
 o.mkdir(parents=True, exist_ok=True)
 (o / "index.md").write_text("\n".join(R) + "\n", encoding="utf-8")
-print(f"直近の新しい話題: 新出 {len(new)} 語 / 増加 {len(surge)} 語(直近の文書 {len(win)} 件)")
+print("直近の新しい話題: " + " / ".join(f"{t}: 新出{n}語・増加{s_}語(直近{w}件)" for t, n, s_, w in tot))
