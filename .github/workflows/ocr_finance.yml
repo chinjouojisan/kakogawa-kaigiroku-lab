@@ -1,0 +1,52 @@
+name: ocr-finance
+# 文字が取れなかった(画像の)予算・決算の書類PDFを、文字認識(OCR)で読みます。結果は参考扱いです。
+# 未処理が無くなるまで自動で繰り返します。途中で止まっても、再実行すると続きから進みます。
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: kakogawa-data
+  cancel-in-progress: false
+jobs:
+  ocr_finance:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - name: install ocr tools
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils tesseract-ocr tesseract-ocr-jpn
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: ocr until done
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          for i in 1 2 3 4 5 6 7 8; do
+            echo "=== OCR $i 回目 ==="
+            set +e
+            python ocr_pdftext.py --dir raw/finance_text --max-files 30 --remaining-exit 10
+            rc=$?
+            set -e
+            git add raw
+            git commit -m "ocr finance ($i)" || echo "no changes"
+            git pull --rebase --autostash || true
+            git push || true
+            if [ "$rc" -eq 0 ]; then echo "完了"; exit 0; fi
+            if [ "$rc" -ne 10 ]; then echo "止まりました(終了コード $rc)"; exit "$rc"; fi
+          done
+          echo "8回繰り返しても終わりませんでした。もう一度実行すると続きから進みます"
+          exit 1
+      - name: build all
+        if: always()
+        run: python build_all.py --repo "${{ github.repository }}"
+      - name: commit
+        if: always()
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add raw all
+          git commit -m "ocr: index" || echo "no changes"
+          git pull --rebase --autostash || true
+          git push
