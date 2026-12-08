@@ -125,6 +125,13 @@ def year_label(y):
     return "平成%2d年" % (y - 1988)
 
 
+def year_labels(y):
+    """2019年は、平成31年(1〜4月)と令和元年(5月〜)に分かれる。システムでの表記が分からないため、複数を試す。"""
+    if y == 2019:
+        return ["平成31年", "令和 元年", "令和元年", "令和 1年"]
+    return [year_label(y)]
+
+
 def treedepths(page):
     out = []
     for v in re.findall(r"treedepth\.value\s*=\s*'([^']*)'", page):
@@ -155,6 +162,34 @@ def kind_of(session, fn):
     return "委員会"
 
 
+def _list_year(label, rows):
+    page = see_post(label)
+    if page is None:
+        return
+    vals = [v for v in treedepths(page) if v.startswith(label) and len(v.strip()) > len(label)]
+    if not vals:
+        # 年タブ経由で開き直す
+        for tab in [v for v in treedepths(see_post("") or "") if re.fullmatch(r"(令和|平成)\s*(\d+|元)年", v)]:
+            see_post(tab)
+            page = see_post(label)
+            vals = [v for v in treedepths(page or "") if v.startswith(label) and len(v.strip()) > len(label)]
+            if vals:
+                break
+    log("%s: 会議の数 %d" % (label, len(vals)))
+    for v in vals:
+        sp = see_post(v)
+        if sp is None:
+            continue
+        n = 0
+        for fn, lab in day_links(sp):
+            dt = file_date(fn)
+            inside = "Y" if dt and D_FROM <= dt <= D_TO else "N"
+            rows[fn] = {"区分": kind_of(v, fn), "会議名": v.strip(), "年": label, "fileName": fn,
+                        "日付": dt.isoformat() if dt else "", "表示ラベル": lab, "範囲内": inside}
+            n += 1
+        log("  %s -> 会議日 %d" % (v.strip(), n))
+
+
 def list_days():
     """期間内の会議日を列挙して meeting_days.csv にまとめる(既存行は残す)。"""
     rows = {}
@@ -164,32 +199,8 @@ def list_days():
                 rows[r["fileName"]] = r
     last = min(D_TO.year, datetime.date.today().year)
     for y in range(D_FROM.year, last + 1):
-        label = year_label(y)
-        page = see_post(label)
-        if page is None:
-            continue
-        vals = [v for v in treedepths(page) if v.startswith(label) and len(v.strip()) > len(label)]
-        if not vals:
-            # 年タブ経由で開き直す
-            for tab in [v for v in treedepths(see_post("") or "") if re.fullmatch(r"(令和|平成)\s*\d+年", v)]:
-                see_post(tab)
-                page = see_post(label)
-                vals = [v for v in treedepths(page or "") if v.startswith(label) and len(v.strip()) > len(label)]
-                if vals:
-                    break
-        log("%s: 会議の数 %d" % (label, len(vals)))
-        for v in vals:
-            sp = see_post(v)
-            if sp is None:
-                continue
-            n = 0
-            for fn, lab in day_links(sp):
-                dt = file_date(fn)
-                inside = "Y" if dt and D_FROM <= dt <= D_TO else "N"
-                rows[fn] = {"区分": kind_of(v, fn), "会議名": v.strip(), "年": label, "fileName": fn,
-                            "日付": dt.isoformat() if dt else "", "表示ラベル": lab, "範囲内": inside}
-                n += 1
-            log("  %s -> 会議日 %d" % (v.strip(), n))
+        for label in year_labels(y):
+            _list_year(label, rows)
     out = sorted(rows.values(), key=lambda r: (r["日付"], r["fileName"]))
     with open(DAYS_CSV, "w", newline="", encoding="utf-8-sig") as f:
         w = csv.DictWriter(f, fieldnames=["区分", "会議名", "年", "fileName", "日付", "表示ラベル", "範囲内"])
