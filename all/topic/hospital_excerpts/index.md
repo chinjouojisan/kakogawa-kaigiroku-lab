@@ -14,7 +14,7 @@
 - [2022-09-14〜2024-03-06](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/hospital_excerpts/05_2022-09-14_2024-03-06.md) 会議 19 件 / 発言 60 件
 - [2024-03-13〜2025-03-24](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/hospital_excerpts/06_2024-03-13_2025-03-24.md) 会議 15 件 / 発言 72 件
 - [2025-08-20〜2026-07-29](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/hospital_excerpts/07_2025-08-20_2026-07-29.md) 会議 14 件 / 発言 81 件
-- [2026-08-20〜2026-09-07](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/hospital_excerpts/08_2026-08-20_2026-09-07.md) 会議 2 件 / 発言 11 件
+- [2026-08-20〜2026-09-07](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/hospital_excerpts/08_2026-08-20_2026-09-07.md) 会議 3 件 / 発言 17 件
 
 ## この話題の語を含む発言の数(議員別。人物ID順。探すための目安で、多い少ないに優劣はありません)
 姓だけで呼ばれる発言は、同じ姓の議員がいる場合は数えていません(橋本・山本・藤原など)。議員でない発言者(市長・職員など)は含みません。

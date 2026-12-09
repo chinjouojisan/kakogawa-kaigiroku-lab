@@ -13,12 +13,12 @@
 - [2023-06-07〜2024-07-19](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/futoko_excerpts/04_2023-06-07_2024-07-19.md) 会議 23 件 / 発言 56 件
 - [2024-09-12〜2024-10-18](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/futoko_excerpts/05_2024-09-12_2024-10-18.md) 会議 5 件 / 発言 61 件
 - [2024-11-20〜2025-09-10](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/futoko_excerpts/06_2024-11-20_2025-09-10.md) 会議 14 件 / 発言 54 件
-- [2025-09-12〜2026-08-20](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/futoko_excerpts/07_2025-09-12_2026-08-20.md) 会議 10 件 / 発言 46 件
+- [2025-09-12〜2026-09-02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/futoko_excerpts/07_2025-09-12_2026-09-02.md) 会議 11 件 / 発言 50 件
 
 ## この話題の語を含む発言の数(議員別。人物ID順。探すための目安で、多い少ないに優劣はありません)
 姓だけで呼ばれる発言は、同じ姓の議員がいる場合は数えていません(橋本・山本・藤原など)。議員でない発言者(市長・職員など)は含みません。
 - 柘植厚人: 17 件
-- 落合誠: 13 件
+- 落合誠: 14 件
 - 木谷万里: 17 件
 - 井上恭子: 8 件
 - 稲次誠: 18 件

@@ -13,7 +13,7 @@
 - [2021-09-13〜2023-03-10](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/musyoka_excerpts/04_2021-09-13_2023-03-10.md) 会議 18 件 / 発言 63 件
 - [2023-03-13〜2024-09-19](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/musyoka_excerpts/05_2023-03-13_2024-09-19.md) 会議 28 件 / 発言 42 件
 - [2024-09-20〜2025-12-19](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/musyoka_excerpts/06_2024-09-20_2025-12-19.md) 会議 19 件 / 発言 48 件
-- [2026-01-19〜2026-09-03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/musyoka_excerpts/07_2026-01-19_2026-09-03.md) 会議 14 件 / 発言 44 件
+- [2026-01-19〜2026-09-03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/musyoka_excerpts/07_2026-01-19_2026-09-03.md) 会議 15 件 / 発言 45 件
 
 ## この話題の語を含む発言の数(議員別。人物ID順。探すための目安で、多い少ないに優劣はありません)
 姓だけで呼ばれる発言は、同じ姓の議員がいる場合は数えていません(橋本・山本・藤原など)。議員でない発言者(市長・職員など)は含みません。

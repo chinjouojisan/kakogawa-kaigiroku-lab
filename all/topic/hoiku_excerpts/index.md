@@ -15,7 +15,7 @@
 - [2023-05-18〜2024-03-15](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/hoiku_excerpts/06_2023-05-18_2024-03-15.md) 会議 16 件 / 発言 70 件
 - [2024-05-20〜2025-09-09](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/hoiku_excerpts/07_2024-05-20_2025-09-09.md) 会議 17 件 / 発言 85 件
 - [2025-09-12〜2026-08-20](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/hoiku_excerpts/08_2025-09-12_2026-08-20.md) 会議 14 件 / 発言 59 件
-- [2026-09-01〜2026-09-01](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/hoiku_excerpts/09_2026-09-01_2026-09-01.md) 会議 1 件 / 発言 1 件
+- [2026-09-01〜2026-09-02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/hoiku_excerpts/09_2026-09-01_2026-09-02.md) 会議 2 件 / 発言 4 件
 
 ## この話題の語を含む発言の数(議員別。人物ID順。探すための目安で、多い少ないに優劣はありません)
 姓だけで呼ばれる発言は、同じ姓の議員がいる場合は数えていません(橋本・山本・藤原など)。議員でない発言者(市長・職員など)は含みません。
@@ -41,7 +41,7 @@
 - 織田正樹: 4 件
 - 藤原みつえ: 9 件
 - 中村亮太: 20 件
-- 玉川英樹: 6 件
+- 玉川英樹: 7 件
 - 立花俊治: 7 件
 - 橋本和彦: 7 件
 - 中山俊明: 20 件

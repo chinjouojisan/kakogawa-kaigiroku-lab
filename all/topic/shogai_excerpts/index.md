@@ -17,7 +17,7 @@
 - [2024-03-13〜2024-12-11](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/shogai_excerpts/08_2024-03-13_2024-12-11.md) 会議 12 件 / 発言 67 件
 - [2025-02-27〜2025-09-10](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/shogai_excerpts/09_2025-02-27_2025-09-10.md) 会議 6 件 / 発言 58 件
 - [2025-09-12〜2026-03-13](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/shogai_excerpts/10_2025-09-12_2026-03-13.md) 会議 10 件 / 発言 57 件
-- [2026-04-20〜2026-09-07](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/shogai_excerpts/11_2026-04-20_2026-09-07.md) 会議 6 件 / 発言 27 件
+- [2026-04-20〜2026-09-07](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/shogai_excerpts/11_2026-04-20_2026-09-07.md) 会議 7 件 / 発言 29 件
 
 ## この話題の語を含む発言の数(議員別。人物ID順。探すための目安で、多い少ないに優劣はありません)
 姓だけで呼ばれる発言は、同じ姓の議員がいる場合は数えていません(橋本・山本・藤原など)。議員でない発言者(市長・職員など)は含みません。

@@ -35,7 +35,7 @@
 - バス (直近 5 件 / それまで 16 件 / 割合 4.4 倍) [2026-09-07 質問 木下清仁 一般質問](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2026-07/q/R080907A-05.md) / [2026-09-07 質問 北利和 一般質問](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2026-07/q/R080907A-02.md) / [2026-09-04 質問 大澤一功 一般質問](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2026-07/q/R080904A-06.md)
 - 自転車 (直近 3 件 / それまで 11 件 / 割合 3.8 倍) [2026-09-07 質問 田中康弘 一般質問](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2026-07/q/R080907A-06.md) / [2026-06-01 質問 柘植厚人 一般質問](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R080601A-06.md) / [2026-05-29 質問 中山俊明 一般質問](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R080529A-04.md)
 
-## 委員会・本会議の議題名から(直近 103 件 / それまで 4130 件)
+## 委員会・本会議の議題名から(直近 110 件 / それまで 4130 件)
 
 ### 直近に初めて出た語(それまでには出ていない。2件以上)
 
@@ -51,6 +51,6 @@
 
 ### 直近に急に増えた語(それまでの割合の3倍以上、直近3件以上)
 
-- 区域 (直近 4 件 / それまで 1 件 / 割合 160.4 倍) [2026-09-02 議題 総務常任委員会: ・議案第91号 字の区域の変更及び字の廃止](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2026-07/committee/R080902B08.md) / [2026-09-02 議題 総務常任委員会: ・議案第90号 字の区域の変更のこと](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2026-07/committee/R080902B08.md) / [2026-09-01 議題 令和 8年第4回定例会: 議案第91号 字の区域の変更及び字](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2026-07/plenary/R080901A.md)
-- 加古川市市税条例 (直近 3 件 / それまで 16 件 / 割合 7.5 倍) [2026-06-02 議題 総務常任委員会: ・議案第47号 加古川市市税条例の一部を改](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R080602B08.md) / [2026-05-29 議題 令和 8年第2回定例会: 議案第47号 加古川市市税条例の一](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R080529A.md) / [2026-05-29 議題 令和 8年第2回定例会: 議案第44号 専決処分の承認を求め](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R080529A.md)
+- 区域 (直近 4 件 / それまで 1 件 / 割合 150.2 倍) [2026-09-02 議題 総務常任委員会: ・議案第91号 字の区域の変更及び字の廃止](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2026-07/committee/R080902B08.md) / [2026-09-02 議題 総務常任委員会: ・議案第90号 字の区域の変更のこと](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2026-07/committee/R080902B08.md) / [2026-09-01 議題 令和 8年第4回定例会: 議案第91号 字の区域の変更及び字](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2026-07/plenary/R080901A.md)
+- 加古川市市税条例 (直近 3 件 / それまで 16 件 / 割合 7.0 倍) [2026-06-02 議題 総務常任委員会: ・議案第47号 加古川市市税条例の一部を改](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R080602B08.md) / [2026-05-29 議題 令和 8年第2回定例会: 議案第47号 加古川市市税条例の一](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R080529A.md) / [2026-05-29 議題 令和 8年第2回定例会: 議案第44号 専決処分の承認を求め](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R080529A.md)
 

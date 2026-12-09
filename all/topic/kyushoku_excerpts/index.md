@@ -17,14 +17,15 @@
 - [2023-03-10〜2024-12-05](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/kyushoku_excerpts/08_2023-03-10_2024-12-05.md) 会議 33 件 / 発言 95 件
 - [2024-12-11〜2025-09-26](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/kyushoku_excerpts/09_2024-12-11_2025-09-26.md) 会議 15 件 / 発言 73 件
 - [2025-11-20〜2026-08-20](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/kyushoku_excerpts/10_2025-11-20_2026-08-20.md) 会議 14 件 / 発言 77 件
+- [2026-09-02〜2026-09-02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/kyushoku_excerpts/11_2026-09-02_2026-09-02.md) 会議 1 件 / 発言 10 件
 
 ## この話題の語を含む発言の数(議員別。人物ID順。探すための目安で、多い少ないに優劣はありません)
 姓だけで呼ばれる発言は、同じ姓の議員がいる場合は数えていません(橋本・山本・藤原など)。議員でない発言者(市長・職員など)は含みません。
 - 柘植厚人: 22 件
 - 落合誠: 20 件
-- 木谷万里: 7 件
+- 木谷万里: 9 件
 - 山本賢吾: 20 件
-- 井上恭子: 16 件
+- 井上恭子: 17 件
 - 大野恭平: 4 件
 - 渡辺征爾: 3 件
 - 岩本泰典: 1 件

@@ -527,8 +527,9 @@
 
 ## 令和8年7月〜(現任期)
 
-### 議題(件名)に出る会議日 2 日
+### 議題(件名)に出る会議日 3 日
 - 2026-09-01 本会議 令和 8年第4回定例会 [R080901A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2026-07/plenary/R080901A.md) 議題: 第 6 認定第 3号 令和7年度加古川市後期高齢者医療事業特別会計歳入歳出決算 / 第 7 認定第 4号 令和7年度加古川市介護保険事業特別会計歳入歳出決算 / 第19 議案第83号 令和8年度加古川市後期高齢者医療事業特別会計補正予算(第1回) / 第20 議案第84号 令和8年度加古川市介護保険事業特別会計補正予算(第1回)
+- 2026-09-02 委員会 福祉教育常任委員会 [R080902B09](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2026-07/committee/R080902B09.md) 議題: ・議案第83号 令和8年度加古川市後期高齢者医療事業特別会計補正予算(第1回) / ・議案第84号 令和8年度加古川市介護保険事業特別会計補正予算(第1回) 【この日の資料: [福祉教育常任委員会日程表(9月2日)の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20260902fukushikyouikunitteihyou.txt)(2回)】
 - 2026-09-24 本会議 令和 8年第4回定例会 [R080924A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2026-07/plenary/R080924A.md) 議題: 第 9 議案第83号 令和8年度加古川市後期高齢者医療事業特別会計補正予算(第1回) 【結果の文: 本案を原案のとおり決定することにご異議ございませんか。 ／ したがって、本案は原案のとおり可決されました。】 / 第10 議案第84号 令和8年度加古川市介護保険事業特別会計補正予算(第1回) 【結果の文: 本案を原案のとおり決定することにご異議ございませんか。 ／ したがって、本案は原案のとおり可決されました。】 / 第18 認定第 3号 令和7年度加古川市後期高齢者医療事業特別会計歳入歳出決算 【結果の文: 本件を原案のとおり認定することに賛成の議員は賛成ボタンを、反対の議員は反対のボタンを押してください。 ／ 賛成多数です。 したがって、本件は原案のとおり認定されました。 ／ したがって、本件は原案のとおり認定されました。】 / 第19 認定第 4号 令和7年度加古川市介護保険事業特別会計歳入歳出決算 【結果の文: 本件を原案のとおり認定することに賛成の議員は賛成ボタンを、反対の議員は反対のボタンを押してください。 ／ 賛成多数です。 したがって、本件は原案のとおり認定されました。 ／ したがって、本件は原案のとおり認定されました。】
 ### 一般質問・代表質問 12 件
 - 2026-09-03 織田正樹 代表質問 [R080903A-01](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2026-07/q/R080903A-01.md) 18回
@@ -543,6 +544,8 @@
 - 2026-09-07 北利和 一般質問 [R080907A-02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2026-07/q/R080907A-02.md) 2回
 - 2026-09-07 木下清仁 一般質問 [R080907A-05](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2026-07/q/R080907A-05.md) 2回
 - 2026-09-07 田中康弘 一般質問 [R080907A-06](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2026-07/q/R080907A-06.md) 13回
+### 委員会・協議会の記録 1 件
+- 2026-09-02 福祉教育常任委員会 [R080902B09](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2026-07/committee/R080902B09.md) 24回(要点筆記) 【この日の資料: [福祉教育常任委員会日程表(9月2日)の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20260902fukushikyouikunitteihyou.txt)(2回)】
 ### 本会議の日(語が多く出る日。一般質問の日は複数の質問を含みます) 4 日
 - 2026-09-03 令和 8年第4回定例会 第2号 [R080903A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2026-07/plenary/R080903A.md) 55回
 - 2026-09-04 令和 8年第4回定例会 第3号 [R080904A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2026-07/plenary/R080904A.md) 132回

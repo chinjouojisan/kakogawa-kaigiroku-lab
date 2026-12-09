@@ -171,6 +171,11 @@
 - 2025-12-03 令和 7年第5回定例会 第1号 [R071203A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R071203A.md) 13回
 - 2026-05-29 令和 8年第2回定例会 第1号 [R080529A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R080529A.md) 13回
 
+## 令和8年7月〜(現任期)
+
+### 委員会・協議会の記録 1 件
+- 2026-09-02 福祉教育常任委員会 [R080902B09](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2026-07/committee/R080902B09.md) 12回(要点筆記)
+
 ## 委員会の配付資料(PDFから機械的に取り出した文字に、語が出るもの。全期の合計)
 
 資料の本文は表や図が崩れることがあります。数字は元のPDFで確かめてください。語が3回以上出るものを載せています。30 件

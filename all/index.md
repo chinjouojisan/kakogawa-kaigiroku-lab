@@ -7,7 +7,7 @@
 |---|---|---|---|---|---|---|
 | 前々任期(平成30年7月〜令和4年7月) | [packs/2018-07](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/index.md) | 2018-07-26〜2022-05-24 | 245 | 89 | 189 | 31 |
 |  前任期(令和4年7月〜令和8年7月) | [packs/2022-07](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/index.md) | 2022-07-26〜2026-06-05 | 286 | 89 | 201 | 31 |
-| 令和8年7月〜(現任期) | [packs/2026-07](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2026-07/index.md) | 2026-07-28〜2026-09-24 | 23 | 8 | 8 | 31 |
+| 令和8年7月〜(現任期) | [packs/2026-07](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2026-07/index.md) | 2026-07-28〜2026-09-24 | 23 | 8 | 9 | 31 |
 
 ## 話題・議案から探す(全期)
 - [委員会の配付資料(PDF)の索引(会議日ごとのリンク。会議録と結びつけてあります。ファイルがあるときだけ作られます)](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/materials/index.md)

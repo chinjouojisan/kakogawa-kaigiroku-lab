@@ -22,7 +22,7 @@
 - [2024-09-11〜2025-03-07](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/doro_excerpts/13_2024-09-11_2025-03-07.md) 会議 24 件 / 発言 79 件
 - [2025-03-11〜2025-09-09](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/doro_excerpts/14_2025-03-11_2025-09-09.md) 会議 15 件 / 発言 86 件
 - [2025-09-10〜2026-03-11](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/doro_excerpts/15_2025-09-10_2026-03-11.md) 会議 22 件 / 発言 63 件
-- [2026-03-13〜2026-09-07](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/doro_excerpts/16_2026-03-13_2026-09-07.md) 会議 14 件 / 発言 75 件
+- [2026-03-13〜2026-09-07](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/doro_excerpts/16_2026-03-13_2026-09-07.md) 会議 15 件 / 発言 76 件
 
 ## この話題の語を含む発言の数(議員別。人物ID順。探すための目安で、多い少ないに優劣はありません)
 姓だけで呼ばれる発言は、同じ姓の議員がいる場合は数えていません(橋本・山本・藤原など)。議員でない発言者(市長・職員など)は含みません。

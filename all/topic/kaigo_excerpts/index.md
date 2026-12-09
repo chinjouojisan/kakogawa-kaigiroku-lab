@@ -37,15 +37,15 @@
 - [2025-09-12〜2025-12-09](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/kaigo_excerpts/28_2025-09-12_2025-12-09.md) 会議 11 件 / 発言 78 件
 - [2025-12-10〜2026-03-05](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/kaigo_excerpts/29_2025-12-10_2026-03-05.md) 会議 15 件 / 発言 66 件
 - [2026-03-11〜2026-05-19](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/kaigo_excerpts/30_2026-03-11_2026-05-19.md) 会議 7 件 / 発言 71 件
-- [2026-05-29〜2026-09-07](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/kaigo_excerpts/31_2026-05-29_2026-09-07.md) 会議 16 件 / 発言 44 件
+- [2026-05-29〜2026-09-07](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/kaigo_excerpts/31_2026-05-29_2026-09-07.md) 会議 17 件 / 発言 59 件
 
 ## この話題の語を含む発言の数(議員別。人物ID順。探すための目安で、多い少ないに優劣はありません)
 姓だけで呼ばれる発言は、同じ姓の議員がいる場合は数えていません(橋本・山本・藤原など)。議員でない発言者(市長・職員など)は含みません。
 - 柘植厚人: 45 件
 - 落合誠: 20 件
-- 木谷万里: 137 件
+- 木谷万里: 138 件
 - 山本賢吾: 30 件
-- 井上恭子: 8 件
+- 井上恭子: 10 件
 - 大野恭平: 11 件
 - 渡辺征爾: 11 件
 - 岩本泰典: 3 件
@@ -53,7 +53,7 @@
 - 清水玲子: 14 件
 - 桃井祥子: 22 件
 - 小林直樹: 29 件
-- 山崎兼次: 14 件
+- 山崎兼次: 16 件
 - 相良大悟: 16 件
 - 岡田妙子: 30 件
 - 藤原繁樹: 15 件
@@ -63,7 +63,7 @@
 - 織田正樹: 22 件
 - 藤原みつえ: 50 件
 - 中村亮太: 24 件
-- 玉川英樹: 26 件
+- 玉川英樹: 27 件
 - 立花俊治: 28 件
 - 橋本和彦: 51 件
 - 中山俊明: 14 件

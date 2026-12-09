@@ -327,3 +327,4 @@ name: 桃井祥子
 - 2026-05-19 委員会 産業環境常任委員会 【所管事務調査　ごみ袋の確保と善処策について】 発言5件 [R080519B10_03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/items/2026/R080519B10_03.md)
 - 2026-07-28 本会議 令和 8年第3回臨時会 【日程第７　加古川市議会副議長選挙のこと】 発言1件 [R080728A_07](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/items/2026/R080728A_07.md)
 - 2026-08-20 委員会 福祉教育常任委員会 【所管事務調査　市立小学校教頭の処分について】 発言8件 [R080820B09_03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/items/2026/R080820B09_03.md)
+- 2026-09-02 委員会 福祉教育常任委員会 【議案第95号　（仮称）加古川市学びの多様化学校新築工事請負契約締結のこと】 発言1件 [R080902B09_02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/items/2026/R080902B09_02.md)

@@ -209,8 +209,9 @@
 
 ## 令和8年7月〜(現任期)
 
-### 議題(件名)に出る会議日 2 日
+### 議題(件名)に出る会議日 3 日
 - 2026-09-01 本会議 令和 8年第4回定例会 [R080901A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2026-07/plenary/R080901A.md) 議題: 第 5 認定第 2号 令和7年度加古川市国民健康保険事業特別会計歳入歳出決算 / 第18 議案第82号 令和8年度加古川市国民健康保険事業特別会計補正予算(第1回)
+- 2026-09-02 委員会 福祉教育常任委員会 [R080902B09](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2026-07/committee/R080902B09.md) 議題: ・議案第82号 令和8年度加古川市国民健康保険事業特別会計補正予算(第1回) 【この日の資料: [福祉教育常任委員会日程表(9月2日)の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20260902fukushikyouikunitteihyou.txt)(1回)】
 - 2026-09-24 本会議 令和 8年第4回定例会 [R080924A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2026-07/plenary/R080924A.md) 議題: 第 8 議案第82号 令和8年度加古川市国民健康保険事業特別会計補正予算(第1回) 【結果の文: 本案を原案のとおり決定することにご異議ございませんか。 ／ したがって、本案は原案のとおり可決されました。】 / 第17 認定第 2号 令和7年度加古川市国民健康保険事業特別会計歳入歳出決算 【結果の文: 委員会は、審査の結果、賛成多数で原案認定と決定しました。 ／ 委員会は、審査の結果、全会一致で原案認定と決定しました。】
 ### 本会議の日(語が多く出る日。一般質問の日は複数の質問を含みます) 1 日
 - 2026-09-24 令和 8年第4回定例会 第5号 [R080924A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2026-07/plenary/R080924A.md) 15回

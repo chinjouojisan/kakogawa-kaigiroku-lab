@@ -575,4 +575,8 @@ name: 木谷万里
 - 2026-08-20 委員会 福祉教育常任委員会 【所管事務調査　かこ☆くらに係る取組について】 発言7件 [R080820B09_05](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/items/2026/R080820B09_05.md)
 - 2026-08-20 委員会 福祉教育常任委員会 【所管事務調査　債権放棄の報告について】 発言3件 [R080820B09_01](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/items/2026/R080820B09_01.md)
 - 2026-08-20 委員会 福祉教育常任委員会 【所管事務調査　加古川市ＤＶ防止・被害者等支援計画の策定について】 発言3件 [R080820B09_02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/items/2026/R080820B09_02.md)
+- 2026-09-02 委員会 福祉教育常任委員会 【議案第81号　令和８年度加古川市一般会計補正予算（第１回）のことのうち本委員会付託部分】 発言3件 [R080902B09_03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/items/2026/R080902B09_03.md)
+- 2026-09-02 委員会 福祉教育常任委員会 【議案第86号　令和８年度加古川市歯科保健センター事業特別会計補正予算（第１回）】 発言3件 [R080902B09_08](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/items/2026/R080902B09_08.md)
+- 2026-09-02 委員会 福祉教育常任委員会 【議案第87号　令和８年度加古川市学校給食費管理事業特別会計補正予算（第１回）】 発言1件 [R080902B09_09](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/items/2026/R080902B09_09.md)
+- 2026-09-02 委員会 福祉教育常任委員会 【議案第95号　（仮称）加古川市学びの多様化学校新築工事請負契約締結のこと】 発言3件 [R080902B09_02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/items/2026/R080902B09_02.md)
 - 2026-09-24 本会議 令和 8年第4回定例会 【日程第１４　認定第１号 〔議事日程の件名: 認定第 1号 令和7年度加古川市一般会計歳入歳出決算〕】 発言1件 [R080924A_05](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/items/2026/R080924A_05.md)

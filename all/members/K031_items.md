@@ -330,3 +330,5 @@ name: 玉川英樹
 - 2026-08-20 委員会 福祉教育常任委員会 【所管事務調査　かこ☆くらに係る取組について】 発言4件 [R080820B09_05](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/items/2026/R080820B09_05.md)
 - 2026-08-20 委員会 福祉教育常任委員会 【所管事務調査　市立小学校教頭の処分について】 発言4件 [R080820B09_03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/items/2026/R080820B09_03.md)
 - 2026-09-01 本会議 令和 8年第4回定例会 【日程第４　認定第１号　～　日程第１６　認定第１１号 〔議事日程の件名: 認定第 1号 令和7年度加古川市一般会計歳入歳出決算 ／ 認定第11号 令和7年度加古川市外2市共有公会堂事務組合一般会計歳入歳出決算〕】 発言2件 [R080901A_04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/items/2026/R080901A_04.md)
+- 2026-09-02 委員会 福祉教育常任委員会 【議案第81号　令和８年度加古川市一般会計補正予算（第１回）のことのうち本委員会付託部分】 発言3件 [R080902B09_03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/items/2026/R080902B09_03.md)
+- 2026-09-02 委員会 福祉教育常任委員会 【議案第86号　令和８年度加古川市歯科保健センター事業特別会計補正予算（第１回）】 発言2件 [R080902B09_08](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/items/2026/R080902B09_08.md)

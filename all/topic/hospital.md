@@ -132,8 +132,9 @@
 
 ### 一般質問・代表質問 1 件
 - 2026-09-07 田中康弘 一般質問 [R080907A-06](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2026-07/q/R080907A-06.md) 3回
-### 委員会・協議会の記録 1 件
+### 委員会・協議会の記録 2 件
 - 2026-08-20 福祉教育常任委員会 [R080820B09](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2026-07/committee/R080820B09.md) 11回(要点筆記) 【この日の資料: [資料1の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20260820kennkouiryou01.txt)(2回)】
+- 2026-09-02 福祉教育常任委員会 [R080902B09](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2026-07/committee/R080902B09.md) 6回(要点筆記)
 
 ## 委員会の配付資料(PDFから機械的に取り出した文字に、語が出るもの。全期の合計)
 

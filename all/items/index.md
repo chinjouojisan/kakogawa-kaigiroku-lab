@@ -38,4 +38,4 @@
 - [2025年 第4四半期](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/items/index_2025Q4.md) 議題 98 件
 - [2026年 第1四半期](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/items/index_2026Q1.md) 議題 100 件
 - [2026年 第2四半期](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/items/index_2026Q2.md) 議題 44 件
-- [2026年 第3四半期](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/items/index_2026Q3.md) 議題 55 件
+- [2026年 第3四半期](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/items/index_2026Q3.md) 議題 64 件

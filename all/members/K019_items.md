@@ -129,3 +129,4 @@ name: 山崎兼次
 - 2026-07-29 委員会 福祉教育常任委員会 【議案第72号　旧上荘小学校解体工事請負契約締結のこと】 発言1件 [R080729B09_02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/items/2026/R080729B09_02.md)
 - 2026-08-20 委員会 福祉教育常任委員会 【その他　委員会行政視察について】 発言1件 [R080820B09_07](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/items/2026/R080820B09_07.md)
 - 2026-08-20 委員会 福祉教育常任委員会 【所管事務調査　かこ☆くらに係る取組について】 発言2件 [R080820B09_05](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/items/2026/R080820B09_05.md)
+- 2026-09-02 委員会 福祉教育常任委員会 【議案第81号　令和８年度加古川市一般会計補正予算（第１回）のことのうち本委員会付託部分】 発言4件 [R080902B09_03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/items/2026/R080902B09_03.md)
