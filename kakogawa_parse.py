@@ -293,7 +293,7 @@ def analyze_plenary(fn, text, reg, roster, w_unm):
             blocks.append({
                 "type": qtype, "name_key": nm, "start": j, "end": end, "method": method,
                 "declared_faction": faction, "member_speeches": len(mine), "official_speeches": len(offi),
-                "chars": sum(len(sp[x]["body"]) for x in blk), "answerers": answerers[:8],
+                "chars": sum(len(sp[x]["body"]) for x in blk), "member_chars": sum(len(sp[x]["body"]) for x in mine), "answerers": answerers[:8],
                 "first80": re.sub(r"\s+", " ", first)[:80], "title_hint": topic_hints(first),
                 "conf": round(max(conf, 0.05), 2), "flags": flags,
             })
@@ -353,17 +353,19 @@ def analyze_committee(fn, text, reg, w_unm):
                 if key:
                     attendees.append({"role": role, "name": key, "id": reg.get(key)})
     counts = Counter()
+    mchars = Counter()
     for s in sp:
         kind, nm = classify(s["label"])
         if kind == "cmember" and reg.get(nm):
             counts[reg.get(nm)] += 1
+            mchars[reg.get(nm)] += len(s["body"])
     mname = head.get("会議名", "")
     nm = re.search(r"年(.+?)（", mname)
     return {
         "fileName": fn, "date": file_date(fn).isoformat() if file_date(fn) else "", "kind": kind_of(fn),
         "meeting": mname, "committee": nm.group(1).strip() if nm else mname,
         "agenda": agenda[:30], "attendees": attendees, "speeches": len(sp),
-        "chars": sum(len(s["body"]) for s in sp), "member_speeches": dict(counts),
+        "chars": sum(len(s["body"]) for s in sp), "member_speeches": dict(counts), "member_chars": dict(mchars),
     }
 
 
