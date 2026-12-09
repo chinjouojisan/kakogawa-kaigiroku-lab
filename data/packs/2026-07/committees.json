@@ -10,7 +10,9 @@
   "speeches": 15,
   "chars": 1775,
   "member_speeches": {},
-  "member_chars": {}
+  "member_chars": {},
+  "chair_speeches": {},
+  "chair_chars": {}
  },
  {
   "fileName": "R080729B08",
@@ -86,6 +88,12 @@
   "member_chars": {
    "K015": 1166,
    "K012": 720
+  },
+  "chair_speeches": {
+   "K015": 12
+  },
+  "chair_chars": {
+   "K015": 1166
   }
  },
  {
@@ -163,6 +171,12 @@
    "K008": 141,
    "K031": 444,
    "K002": 160
+  },
+  "chair_speeches": {
+   "K010": 12
+  },
+  "chair_chars": {
+   "K010": 1120
   }
  },
  {
@@ -231,6 +245,12 @@
    "K026": 321,
    "K014": 311,
    "K017": 150
+  },
+  "chair_speeches": {
+   "K013": 5
+  },
+  "chair_chars": {
+   "K013": 545
   }
  },
  {
@@ -317,6 +337,12 @@
    "K012": 989,
    "K021": 204,
    "K028": 31
+  },
+  "chair_speeches": {
+   "K015": 26
+  },
+  "chair_chars": {
+   "K015": 3025
   }
  },
  {
@@ -408,6 +434,12 @@
    "K007": 133,
    "K031": 860,
    "K019": 501
+  },
+  "chair_speeches": {
+   "K010": 30
+  },
+  "chair_chars": {
+   "K010": 2885
   }
  },
  {
@@ -421,7 +453,9 @@
   "speeches": 7,
   "chars": 822,
   "member_speeches": {},
-  "member_chars": {}
+  "member_chars": {},
+  "chair_speeches": {},
+  "chair_chars": {}
  },
  {
   "fileName": "R080902B08",
@@ -503,6 +537,12 @@
    "K015": 2480,
    "K012": 531,
    "K028": 834
+  },
+  "chair_speeches": {
+   "K015": 23
+  },
+  "chair_chars": {
+   "K015": 2480
   }
  }
 ]
