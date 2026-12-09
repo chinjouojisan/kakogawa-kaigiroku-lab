@@ -11,6 +11,15 @@
 - 語索引の各文字のページ: https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/term/<語の最初の1文字をURLエンコードしたもの>.md (例: 給 → https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/term/%E7%B5%A6.md)
 - 以降の資料内のリンクも、すべて絶対URLです。開けないときは、同じ内容を https://chinjouojisan.github.io/kakogawa-kaigiroku-lab/<同じパス> (GitHub Pages)でも開けます。
 
+## 質問の種類 → 最初に開く場所(迷ったらここを見ます)
+- 「誰が・どの請願や陳情で発言・討論したか」 → https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/petitions/index.md (議員ごとの一覧は https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/petitions/members.md)
+- 「ある議員が何を話してきたか」 → 議員ページ(members/)と、議員別の議題一覧
+- 「発言の回数・文字数」 → https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/stats/index.md (数え方を添えます)
+- 「ある話題が、いつ、どう議論されたか」 → 話題ページ(topic/)、なければ議題別ページ(items/)
+- 「最近出てきた新しい話題」 → https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/recent/index.md
+- 「予算・決算・議案」 → bills/ と finance/
+どの索引にも、拾い漏れがありえます。「ない」と断定せず、見た範囲を示します。
+
 1. 最初に index.md を読みます。期ごと(約4年)にパックが分かれているので、探す期が決まっていなければ、全期を対象にします。
 2. 話題や語で探すとき: まず topic/index.md に、その話題のページがあるか確かめます。あれば、そのページに質問・委員会・請願や議案の件名が日付順に並んでいるので、そこから全文を開きます。ない話題は、term/index.md から、その語の最初の1文字のページ(term/<文字>.md)を開きます。期別に、その語が出る質問が分かります(例:「福祉避難所」なら term/福.md)。見つからなければ、近い語も試します。年別の years/<年>.md は、その年の全質問を1行ずつ(頻出語つき)見渡せます。
 2d. 議員の発言回数・発言文字数(質問・本会議・委員会での発言)を聞かれたら、stats/index.md の表とCSV(期別、全期の年度別 all_members_by_fy.csv、全期合計 all_members_total.csv)を使います。自分で全文を数え直さず、集計済みの数字を使います。数え方(何を数えているか、何を数えていないか)を、答えに必ず添えます。「活動量」として比べるときは、委員長・副委員長・議長・副議長としての発言(議事進行)を除いた区分(質問・本会議その他・委員会)を使います。議員協議会は数えていません。数字は事実で、活発・不活発などの評価はしません。委員会の所属や任期の長さが違うので、人どうしの単純な比較はしません。
