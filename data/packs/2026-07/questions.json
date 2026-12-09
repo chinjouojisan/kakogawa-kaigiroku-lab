@@ -8,6 +8,7 @@
   "member_speeches": 15,
   "official_speeches": 15,
   "chars": 23418,
+  "member_chars": 9345,
   "answerers": [
    "市長"
   ],
@@ -32,6 +33,7 @@
   "member_speeches": 12,
   "official_speeches": 12,
   "chars": 15341,
+  "member_chars": 7369,
   "answerers": [
    "市長",
    "教育長"
@@ -57,6 +59,7 @@
   "member_speeches": 8,
   "official_speeches": 7,
   "chars": 11392,
+  "member_chars": 4264,
   "answerers": [
    "市長"
   ],
@@ -81,6 +84,7 @@
   "member_speeches": 5,
   "official_speeches": 6,
   "chars": 13173,
+  "member_chars": 7034,
   "answerers": [
    "防災監",
    "市民協働部長",
@@ -108,6 +112,7 @@
   "member_speeches": 11,
   "official_speeches": 8,
   "chars": 10108,
+  "member_chars": 4579,
   "answerers": [
    "選挙管理委員会事務局長",
    "教育指導部長"
@@ -133,6 +138,7 @@
   "member_speeches": 6,
   "official_speeches": 8,
   "chars": 8874,
+  "member_chars": 4410,
   "answerers": [
    "都市計画部長",
    "建設部長",
@@ -160,6 +166,7 @@
   "member_speeches": 7,
   "official_speeches": 9,
   "chars": 8791,
+  "member_chars": 5223,
   "answerers": [
    "こども部長",
    "健康医療部長"
@@ -185,6 +192,7 @@
   "member_speeches": 8,
   "official_speeches": 11,
   "chars": 16588,
+  "member_chars": 9394,
   "answerers": [
    "福祉部長",
    "産業経済部長",
@@ -213,6 +221,7 @@
   "member_speeches": 43,
   "official_speeches": 45,
   "chars": 22355,
+  "member_chars": 10124,
   "answerers": [
    "総務部長",
    "市長",
@@ -242,6 +251,7 @@
   "member_speeches": 12,
   "official_speeches": 12,
   "chars": 9693,
+  "member_chars": 4333,
   "answerers": [
    "環境部長",
    "企画部長"
@@ -267,6 +277,7 @@
   "member_speeches": 11,
   "official_speeches": 10,
   "chars": 9677,
+  "member_chars": 5427,
   "answerers": [
    "企画部長"
   ],
@@ -291,6 +302,7 @@
   "member_speeches": 17,
   "official_speeches": 16,
   "chars": 10879,
+  "member_chars": 6262,
   "answerers": [
    "福祉部長"
   ],
@@ -315,6 +327,7 @@
   "member_speeches": 6,
   "official_speeches": 5,
   "chars": 6213,
+  "member_chars": 4297,
   "answerers": [
    "こども部長",
    "福祉部長"
@@ -340,6 +353,7 @@
   "member_speeches": 8,
   "official_speeches": 7,
   "chars": 6829,
+  "member_chars": 3932,
   "answerers": [
    "都市計画部長",
    "教育総務部長"
@@ -365,6 +379,7 @@
   "member_speeches": 13,
   "official_speeches": 19,
   "chars": 14319,
+  "member_chars": 7096,
   "answerers": [
    "総務部長",
    "教育指導部長",
@@ -393,6 +408,7 @@
   "member_speeches": 9,
   "official_speeches": 8,
   "chars": 7648,
+  "member_chars": 4513,
   "answerers": [
    "健康医療部長"
   ],
@@ -417,6 +433,7 @@
   "member_speeches": 9,
   "official_speeches": 8,
   "chars": 7410,
+  "member_chars": 3236,
   "answerers": [
    "産業経済部長"
   ],
@@ -441,6 +458,7 @@
   "member_speeches": 9,
   "official_speeches": 8,
   "chars": 8079,
+  "member_chars": 3829,
   "answerers": [
    "都市計画部長"
   ],
@@ -465,6 +483,7 @@
   "member_speeches": 9,
   "official_speeches": 9,
   "chars": 10710,
+  "member_chars": 6907,
   "answerers": [
    "こども部長",
    "上下水道局長"
@@ -490,6 +509,7 @@
   "member_speeches": 10,
   "official_speeches": 9,
   "chars": 8059,
+  "member_chars": 4065,
   "answerers": [
    "防災監"
   ],
@@ -514,6 +534,7 @@
   "member_speeches": 8,
   "official_speeches": 7,
   "chars": 8157,
+  "member_chars": 4068,
   "answerers": [
    "都市計画部長"
   ],
@@ -538,6 +559,7 @@
   "member_speeches": 6,
   "official_speeches": 5,
   "chars": 7651,
+  "member_chars": 4617,
   "answerers": [
    "建設部長"
   ],
@@ -562,6 +584,7 @@
   "member_speeches": 13,
   "official_speeches": 12,
   "chars": 14823,
+  "member_chars": 9365,
   "answerers": [
    "企画部長"
   ],
