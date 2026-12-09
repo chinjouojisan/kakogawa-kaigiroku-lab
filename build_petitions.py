@@ -40,8 +40,8 @@ def fyname(y):
 
 
 def role_chair(line):
-    head = re.split(r"[\s　]{2,}", nf(line[1:]), 1)[0][:30]
-    return bool(re.match(r"(副委員長|委員長|副議長|議長)", head)) or bool(re.search(r"(副委員長|委員長|議長)(\(|（)", head))
+    head = re.split(r"[\s　]{2,}", nf(line[1:]), maxsplit=1)[0][:30]
+    return bool(re.match(r"(副委員長|委員長|副議長|議長)", head)) or bool(re.search(r"(副委員長|委員長|副議長|議長)($|\(|（)", head))
 
 
 def front(txt):
@@ -75,14 +75,16 @@ for f in files:
         if not nums:
             continue
         spk = collections.OrderedDict()
-        for l in lines:
-            if l.startswith("○") and not role_chair(l):
-                mid = SP.who(l)
-                if mid:
-                    spk[mid] = 1
         dec = ""
+        chair = False
         for l in lines:
-            if l.startswith("○") and role_chair(l):
+            if l.startswith("○"):
+                chair = role_chair(l)
+                if not chair:
+                    mid = SP.who(l)
+                    if mid:
+                        spk[mid] = 1
+            if chair:
                 mm = DECIDE.search(nf(l))
                 if mm:
                     dec = mm.group(0).strip()
@@ -95,20 +97,24 @@ for f in files:
     else:
         cur = None
         segs = collections.OrderedDict()
+        who = None
         for l in lines:
-            if l.startswith("○") and role_chair(l):
+            if l.startswith("○"):
+                if re.match(r"○(議長|副議長)", nf(l)):
+                    who = "gicho"
+                else:
+                    who = SP.who(l) if not role_chair(l) else "other"
+                    if who and who != "other" and cur:
+                        segs[cur]["spk"][who] = 1
+            if who == "gicho":
                 ms = NUM.findall(nf(l))
-                if ms and re.search(r"について|議題|採決|討論", l):
+                if ms and re.search(r"について|を採決|を議題", nf(l)):
                     cur = (ms[-1][0], int(ms[-1][1]))
                     segs.setdefault(cur, {"spk": collections.OrderedDict(), "dec": ""})
-                if cur:
+                elif cur:
                     mm = DECIDE.search(nf(l))
-                    if mm and re.search(r"本請願|本陳情|請願第|陳情第", nf(l)) is not None or (mm and cur):
-                        segs[cur]["dec"] = mm.group(0).strip() if mm else segs[cur]["dec"]
-            elif l.startswith("○") and cur:
-                mid = SP.who(l)
-                if mid:
-                    segs[cur]["spk"][mid] = 1
+                    if mm:
+                        segs[cur]["dec"] = mm.group(0).strip()
         for (t, n), v in segs.items():
             rec((fy(d), t, n))["pl"].append({"date": d, "link": link, "spk": list(v["spk"]), "dec": v["dec"]})
 
@@ -125,6 +131,7 @@ index = ["# 請願・陳情の審議の索引\n",
          "- 決定の文: 会議録にある、委員長や議長の決定の文を、そのまま写しています(拾えないものは空欄)。",
          "- 賛成・反対の立場、採否の評価は、ここにはありません。立場は、リンク先の本文で確かめてください。",
          "- 番号は年度(4月〜翌3月)ごとの番号です。同じ番号が別の年度にあります。件名は、委員会の見出しから拾っているため、委員会の記録がないものは空欄です。",
+         "- 本会議のリンクは、その日の「請願」の審議全体(複数の請願をまとめて審議)の本文です。該当する請願の番号の箇所を探してください。",
          "- 本会議のリンクは、その日の「請願」の審議全体(複数の請願をまとめて審議)の本文です。該当する請願の番号の箇所を探してください。",
          "- 姓だけで呼ばれる発言は、同じ姓の議員がいると判定できず、漏れることがあります。取りこぼしがありえるので、「いない」と断定せず、本文で確かめてください。\n",
          "## 年度別"]
