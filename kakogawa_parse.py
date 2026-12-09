@@ -354,18 +354,23 @@ def analyze_committee(fn, text, reg, w_unm):
                     attendees.append({"role": role, "name": key, "id": reg.get(key)})
     counts = Counter()
     mchars = Counter()
+    cch = Counter()   # 委員長・副委員長としての発言(議事進行を含む)
+    cchars = Counter()
     for s in sp:
         kind, nm = classify(s["label"])
         if kind == "cmember" and reg.get(nm):
             counts[reg.get(nm)] += 1
             mchars[reg.get(nm)] += len(s["body"])
+            if re.search(r"(副委員長|委員長)$", nfkc(s["label"])):
+                cch[reg.get(nm)] += 1
+                cchars[reg.get(nm)] += len(s["body"])
     mname = head.get("会議名", "")
     nm = re.search(r"年(.+?)（", mname)
     return {
         "fileName": fn, "date": file_date(fn).isoformat() if file_date(fn) else "", "kind": kind_of(fn),
         "meeting": mname, "committee": nm.group(1).strip() if nm else mname,
         "agenda": agenda[:30], "attendees": attendees, "speeches": len(sp),
-        "chars": sum(len(s["body"]) for s in sp), "member_speeches": dict(counts), "member_chars": dict(mchars),
+        "chars": sum(len(s["body"]) for s in sp), "member_speeches": dict(counts), "member_chars": dict(mchars), "chair_speeches": dict(cch), "chair_chars": dict(cchars),
     }
 
 
@@ -429,11 +434,22 @@ def main():
                     blocks, info = analyze_plenary(fn, t, reg, roster, w_unm)
                     session = info.get("head", {}).get("会議名", "") if info else ""
                     _l, _h, _sp = split_speeches(t)
+                    pm, pmc, pc, pcc = Counter(), Counter(), Counter(), Counter()
+                    for _s in _sp:
+                        _k, _n = classify(_s["label"])
+                        _id = reg.get(_n) if _n else ""
+                        if _k == "member" and _id:
+                            pm[_id] += 1
+                            pmc[_id] += len(_s["body"])
+                        elif _k == "chair" and _id:
+                            pc[_id] += 1
+                            pcc[_id] += len(_s["body"])
                     pdays.append({
                         "fileName": fn, "date": file_date(fn).isoformat(), "kind": "本会議",
                         "meeting": re.sub(r"[（(].*$", "", nfkc(session)), "number": (re.search(r"第\d+号", nfkc(session)) or [""])[0] if re.search(r"第\d+号", nfkc(session)) else "",
                         "agenda": plenary_agenda_items(_sp[0]["body"]) if _sp and classify(_sp[0]["label"])[0] == "agenda" else [],
                         "speeches": len(_sp), "chars": len(t),
+                        "member_speeches": dict(pm), "member_chars": dict(pmc), "chair_speeches": dict(pc), "chair_chars": dict(pcc),
                     })
                     for b in blocks:
                         key = b["name_key"]
