@@ -14,6 +14,7 @@
 - [予算・決算の書類(PDF)の索引(年度ごと。当初予算・補正予算・予算概要・決算報告書など。「案」と議決後を区別。ファイルがあるときだけ作られます)](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/finance/index.md)
 - [話題ページ(給食・防災・子育てなど、話題ごとに質問・委員会・請願や議案の件名・本会議の日を日付順に並べたもの)](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/index.md)
 - [議題別ページ(委員会・本会議の会議録を、議題ごとに小さく切ったもの。議題名の一覧から探せる)](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/items/index.md)
+- [議員ごとの発言回数・発言文字数(委員会・一般質問。期ごとの表とCSV)](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/stats/index.md)
 - [直近の新しい話題(直近の会議で初めて出た語・急に増えた語。月次更新で自動)](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/recent/index.md)
 - [全期の語索引(語の最初の1文字のページから、その語が出る質問を期別に探す)](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/term/index.md)
 - 年別の一覧(その年の全質問と全会議日)と、議案・報告の一覧(件名と日付):
