@@ -94,7 +94,7 @@
 - 2022-03-04 令和 4年第1回定例会 第3号 [R040304A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R040304A.md) 39回
 - 2022-03-07 令和 4年第1回定例会 第4号 [R040307A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R040307A.md) 37回
 
-## 前任期(令和4年7月〜令和8年7月)
+##  前任期(令和4年7月〜令和8年7月)
 
 ### 議題(件名)に出る会議日 7 日
 - 2022-12-09 委員会 建設経済常任委員会 [R041209B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R041209B03.md) 議題: ・加古川市農業委員会委員候補者の募集について / 【農業委員会事務局】 / ・加古川市農業委員会農地利用最適化推進委員候補者の募集について 【この日の資料: [建設経済常任委員会日程表(12月9日)の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_kensetu041209.txt)(5回)、[資料1の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20221209nougyo01.txt)(10回)、[資料2の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20221209sangyo02.txt)(5回)】

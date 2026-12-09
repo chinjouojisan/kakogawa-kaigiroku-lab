@@ -30,7 +30,7 @@
 - 2021-12-02 令和 3年第6回定例会 第3号 [R031202A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R031202A.md) 16回
 - 2022-03-03 令和 4年第1回定例会 第2号 [R040303A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R040303A.md) 34回
 
-## 前任期(令和4年7月〜令和8年7月)
+##  前任期(令和4年7月〜令和8年7月)
 
 ### 議題(件名)に出る会議日 6 日
 - 2023-07-20 委員会 総務教育常任委員会 [R050720B02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R050720B02.md) 議題: ・部活動の地域移行に向けた本市の取組状況について 【この日の資料: [総務教育常任委員会日程表(7月20日)の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20230720nitteihyou_s2.txt)(2回)、[資料2-1の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20230720kyouiku0201.txt)(9回)、[資料2-2の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20230720kyouiku0202.txt)(21回)】

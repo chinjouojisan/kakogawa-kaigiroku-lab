@@ -66,7 +66,7 @@
 - 2021-09-08 令和 3年第5回定例会 第2号 [R030908A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R030908A.md) 29回
 - 2021-12-01 令和 3年第6回定例会 第2号 [R031201A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R031201A.md) 45回
 
-## 前任期(令和4年7月〜令和8年7月)
+##  前任期(令和4年7月〜令和8年7月)
 
 ### 一般質問・代表質問 16 件
 - 2022-09-08 相良大悟 代表質問 [R040908A-02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R040908A-02.md) 2回

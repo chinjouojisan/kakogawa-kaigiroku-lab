@@ -46,7 +46,7 @@
 - 2020-09-10 令和 2年第5回定例会 第3号 [R020910A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R020910A.md) 42回
 - 2021-09-09 令和 3年第5回定例会 第3号 [R030909A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R030909A.md) 55回
 
-## 前任期(令和4年7月〜令和8年7月)
+##  前任期(令和4年7月〜令和8年7月)
 
 ### 議題(件名)に出る会議日 4 日
 - 2024-09-12 委員会 福祉教育常任委員会 [R060912B09](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R060912B09.md) 議題: ・請願第2号 不登校児童生徒に対して多様な学習機会を確保するための経済的支援制度の 【結果の文: 挙手少数であります。よって、本件は賛成少数で不採択と決定しました。】 / ・請願第3号 民間施設の利用を希望する不登校児童生徒及び保護者への経済的支援を求め 【結果の文: 挙手少数であります。よって、本件は賛成少数で不採択と決定しました。】 【この日の資料: [福祉教育常任委員会日程表(9月12日)の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20240912hukusiyouikunitteihyou_.txt)(2回)】

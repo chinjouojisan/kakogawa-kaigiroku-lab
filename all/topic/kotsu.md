@@ -103,7 +103,7 @@
 - 2022-02-22 令和 4年第1回定例会 第1号 [R040222A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R040222A.md) 12回
 - 2022-05-17 令和 4年第2回定例会 第1号 [R040517A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R040517A.md) 49回
 
-## 前任期(令和4年7月〜令和8年7月)
+##  前任期(令和4年7月〜令和8年7月)
 
 ### 議題(件名)に出る会議日 6 日
 - 2023-07-20 委員会 建設経済常任委員会 [R050720B03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R050720B03.md) 議題: ・かこバスミニ平岡北ルートの運行について / ・平荘地区における公共交通再編について 【この日の資料: [建設経済常任委員会日程表(7月20日)の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20230720nitteihyou_k2.txt)(2回)、[資料1の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20230720toshikeikaku01.txt)(11回)、[資料2の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20230720toshikeikaku02.txt)(15回)】

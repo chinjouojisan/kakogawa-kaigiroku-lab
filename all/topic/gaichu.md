@@ -29,7 +29,7 @@
 - 2019-06-06 令和元年第1回定例会 第1号 [R010606A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R010606A.md) 13回
 - 2020-09-10 令和 2年第5回定例会 第3号 [R020910A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R020910A.md) 22回
 
-## 前任期(令和4年7月〜令和8年7月)
+##  前任期(令和4年7月〜令和8年7月)
 
 ### 一般質問・代表質問 3 件
 - 2024-12-05 落合誠 一般質問 [R061205A-07](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R061205A-07.md) 32回

@@ -29,7 +29,7 @@
 - 2019-06-07 令和元年第1回定例会 第2号 [R010607A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R010607A.md) 14回
 - 2020-09-09 令和 2年第5回定例会 第2号 [R020909A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R020909A.md) 20回
 
-## 前任期(令和4年7月〜令和8年7月)
+##  前任期(令和4年7月〜令和8年7月)
 
 ### 議題(件名)に出る会議日 4 日
 - 2022-09-07 委員会 総務教育常任委員会 [R040907B02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R040907B02.md) 議題: ・請願第2号 少人数学級・教職員定数の改善及び義務教育費国庫負担制度2分の1復元に 【この日の資料: [総務教育常任委員会日程表(9月7日)の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_soumu040907.txt)(1回)】

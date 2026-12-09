@@ -63,7 +63,7 @@
 - 2020-03-05 令和 2年第1回定例会 第2号 [R020305A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R020305A.md) 13回
 - 2021-09-09 令和 3年第5回定例会 第3号 [R030909A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R030909A.md) 16回
 
-## 前任期(令和4年7月〜令和8年7月)
+##  前任期(令和4年7月〜令和8年7月)
 
 ### 議題(件名)に出る会議日 5 日
 - 2022-09-07 委員会 総務教育常任委員会 [R040907B02](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R040907B02.md) 議題: ・請願第3号 小・中学校・養護学校の全児童・生徒の給食費を無償化することを求める請 【結果の文: 挙手少数であります。よって、本請願は、不採択と決定いたしました。理事者入替えのため、しばらくの間、休憩いたします。】 【この日の資料: [総務教育常任委員会日程表(9月7日)の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_soumu040907.txt)(1回)】

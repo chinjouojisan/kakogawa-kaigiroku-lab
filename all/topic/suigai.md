@@ -58,7 +58,7 @@
 - 2021-03-05 令和 3年第2回定例会 第3号 [R030305A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R030305A.md) 28回
 - 2021-06-14 令和 3年第3回定例会 第2号 [R030614A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R030614A.md) 29回
 
-## 前任期(令和4年7月〜令和8年7月)
+##  前任期(令和4年7月〜令和8年7月)
 
 ### 一般質問・代表質問 12 件
 - 2022-09-09 橋本和彦 一般質問 [R040909A-03](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/q/R040909A-03.md) 2回

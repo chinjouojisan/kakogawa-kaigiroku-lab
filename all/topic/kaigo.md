@@ -271,7 +271,7 @@
 - 2022-03-24 令和 4年第1回定例会 第7号 [R040324A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R040324A.md) 17回
 - 2022-05-17 令和 4年第2回定例会 第1号 [R040517A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R040517A.md) 52回
 
-## 前任期(令和4年7月〜令和8年7月)
+##  前任期(令和4年7月〜令和8年7月)
 
 ### 議題(件名)に出る会議日 58 日
 - 2022-07-27 本会議 令和 4年第3回臨時会 [R040727A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R040727A.md) 議題: 第 3 兵庫県後期高齢者医療広域連合議会議員選挙のこと

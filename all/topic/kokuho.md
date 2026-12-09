@@ -106,7 +106,7 @@
 - 2021-03-25 令和 3年第2回定例会 第7号 [R030325A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R030325A.md) 22回
 - 2022-03-24 令和 4年第1回定例会 第7号 [R040324A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R040324A.md) 12回
 
-## 前任期(令和4年7月〜令和8年7月)
+##  前任期(令和4年7月〜令和8年7月)
 
 ### 議題(件名)に出る会議日 54 日
 - 2022-09-06 本会議 令和 4年第4回定例会 [R040906A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R040906A.md) 議題: 第 5 認定第 2号 令和3年度加古川市国民健康保険事業特別会計歳入歳出決算 / 第18 議案第79号 令和4年度加古川市国民健康保険事業特別会計補正予算(第2回)

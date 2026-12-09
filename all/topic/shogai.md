@@ -102,7 +102,7 @@
 - 2021-12-01 令和 3年第6回定例会 第2号 [R031201A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R031201A.md) 26回
 - 2022-03-07 令和 4年第1回定例会 第4号 [R040307A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R040307A.md) 45回
 
-## 前任期(令和4年7月〜令和8年7月)
+##  前任期(令和4年7月〜令和8年7月)
 
 ### 議題(件名)に出る会議日 2 日
 - 2022-09-07 委員会 福祉環境常任委員会 [R040907B04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R040907B04.md) 議題: ・SDGs週間におけるアリオ加古川での障害者施設授産品販売について 【この日の資料: [福祉環境常任委員会日程表(9月7日)の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_fukushi040907.txt)(3回)、[資料1の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20220907fukushi01.txt)(5回)、[資料2の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_20220907fukushi02.txt)(1回)】

@@ -87,7 +87,7 @@
 - 2021-12-16 令和 3年第6回定例会 第5号 [R031216A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R031216A.md) 32回
 - 2022-03-09 令和 4年第1回定例会 第5号 [R040309A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R040309A.md) 14回
 
-## 前任期(令和4年7月〜令和8年7月)
+##  前任期(令和4年7月〜令和8年7月)
 
 ### 議題(件名)に出る会議日 42 日
 - 2022-08-18 委員会 福祉環境常任委員会 [R040818B04](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/committee/R040818B04.md) 議題: 1 陳情審査 / ・陳情第8号 ごみ収集運搬業務に係る加古川市予算拡充と見直しについて 【この日の資料: [福祉環境常任委員会日程表(8月18日)の本文](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/raw/materials_text/90_fukushi040818.txt)(2回)】

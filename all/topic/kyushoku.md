@@ -114,7 +114,7 @@
 - 2021-09-28 令和 3年第5回定例会 第5号 [R030928A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R030928A.md) 24回
 - 2022-03-04 令和 4年第1回定例会 第3号 [R040304A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R040304A.md) 44回
 
-## 前任期(令和4年7月〜令和8年7月)
+##  前任期(令和4年7月〜令和8年7月)
 
 ### 議題(件名)に出る会議日 56 日
 - 2022-07-27 本会議 令和 4年第3回臨時会 [R040727A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R040727A.md) 議題: 第 5 議案第68号 令和4年度加古川市学校給食費管理事業特別会計補正予算(第1回)

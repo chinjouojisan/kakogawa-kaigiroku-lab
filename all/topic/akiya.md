@@ -38,7 +38,7 @@
 - 2019-09-09 令和元年第3回定例会 第4号 [R010909A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R010909A.md) 95回
 - 2021-12-02 令和 3年第6回定例会 第3号 [R031202A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2018-07/plenary/R031202A.md) 13回
 
-## 前任期(令和4年7月〜令和8年7月)
+##  前任期(令和4年7月〜令和8年7月)
 
 ### 議題(件名)に出る会議日 4 日
 - 2023-11-30 本会議 令和 5年第5回定例会 [R051130A](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/packs/2022-07/plenary/R051130A.md) 議題: 第27 議案第123号 加古川市空家等の適正管理に関する条例の一部を改正する条例を定めること
