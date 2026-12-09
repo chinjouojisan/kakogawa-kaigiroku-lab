@@ -14,5 +14,5 @@ AIが数えやすいように、委員会と質問での発言の回数・文字
 
 ## 期ごとの集計
 - 前々任期(平成30年7月〜令和4年7月): [表](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/stats/2018-07.md) / [議員別CSV](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/stats/2018-07_members.csv) / [議員×委員会別CSV](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/stats/2018-07_committee.csv) / [会議ごとCSV](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/stats/2018-07_meetings.csv)
-- 前任期(令和4年7月〜令和8年7月): 文字数の集計は未作成(解析のやり直しが必要)
+- 前任期(令和4年7月〜令和8年7月): [表](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/stats/2022-07.md) / [議員別CSV](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/stats/2022-07_members.csv) / [議員×委員会別CSV](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/stats/2022-07_committee.csv) / [会議ごとCSV](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/stats/2022-07_meetings.csv)
 - 令和8年7月〜(現任期): 文字数の集計は未作成(解析のやり直しが必要)
