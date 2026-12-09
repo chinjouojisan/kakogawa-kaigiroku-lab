@@ -5,3 +5,6 @@ AIは、最初に次のファイルを読み、その指示に従ってくださ
 
 - 入口(AI向けの使い方): https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/README_FOR_AI.md
 - 全期の入口(目次): https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/index.md
+- 権利と出典: https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/RIGHTS.md
+
+非公式・非営利。会議録の著作権は著作者・権利者に帰属し、本プロジェクトは主張しません。公式の用途には原本(会議録検索システム)を確認してください。
