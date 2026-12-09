@@ -8,12 +8,13 @@
 - 賛成・反対の立場、採否の評価は、ここにはありません。立場は、リンク先の本文で確かめてください。
 - 番号は年度(4月〜翌3月)ごとの番号です。同じ番号が別の年度にあります。件名は、委員会の見出しから拾っているため、委員会の記録がないものは空欄です。
 - 本会議のリンクは、その日の「請願」の審議全体(複数の請願をまとめて審議)の本文です。該当する請願の番号の箇所を探してください。
+- 本会議のリンクは、その日の「請願」の審議全体(複数の請願をまとめて審議)の本文です。該当する請願の番号の箇所を探してください。
 - 姓だけで呼ばれる発言は、同じ姓の議員がいると判定できず、漏れることがあります。取りこぼしがありえるので、「いない」と断定せず、本文で確かめてください。
 
 ## 年度別
-- [平成30年度](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/petitions/2018.md) 請願・陳情 9 件
+- [平成30年度](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/petitions/2018.md) 請願・陳情 10 件
 - [令和1年度](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/petitions/2019.md) 請願・陳情 13 件
-- [令和2年度](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/petitions/2020.md) 請願・陳情 8 件
+- [令和2年度](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/petitions/2020.md) 請願・陳情 9 件
 - [令和3年度](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/petitions/2021.md) 請願・陳情 7 件
 - [令和4年度](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/petitions/2022.md) 請願・陳情 8 件
 - [令和5年度](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/petitions/2023.md) 請願・陳情 8 件
