@@ -34,7 +34,7 @@
 - [職員・働き方・人材](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/shokuin.md) (語: 職員採用、会計年度任用、働き方改革、人材確保 / 該当 150 項目)
 - [ヤングケアラー・生活困窮](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/young-carer.md) (語: ヤングケアラー、生活困窮、生活保護 / 該当 126 項目)
 - [熱中症・猛暑対策](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/nesshou.md) (語: 熱中症、猛暑、エアコン / 該当 84 項目)
-- [水道・下水道](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/suido.md) (語: 水道、下水道 / 該当 617 項目)
+- [水道・下水道](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/suido.md) (語: 水道、下水道 / 該当 619 項目)
 - [道路・橋梁・インフラ](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/doro.md) (語: 道路、橋梁、舗装 / 該当 446 項目)
 - [公園・図書館・文化スポーツ](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/park.md) (語: 公園、図書館、スポーツ施設、文化施設 / 該当 595 項目)
 - [アライグマ・有害鳥獣](https://raw.githubusercontent.com/chinjouojisan/kakogawa-kaigiroku-lab/main/all/topic/gaichu.md) (語: アライグマ、有害鳥獣、特定外来生物 / 該当 38 項目)
